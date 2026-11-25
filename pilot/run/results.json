@@ -1,0 +1,84 @@
+{
+  "clean_model_test_errors": 0,
+  "editor_status": "valid",
+  "adamw_training_seconds": 0.0354,
+  "replay_seconds": 0.569,
+  "results": {
+    "altered_no_change": {
+      "recovery": {
+        "correct": 0,
+        "total": 199
+      },
+      "preservation": {
+        "correct": 825,
+        "total": 825
+      },
+      "all_test": {
+        "correct": 825,
+        "total": 1024
+      },
+      "repair_examples": {
+        "correct": 2,
+        "total": 5
+      },
+      "changed_parameters": 0
+    },
+    "adamw": {
+      "recovery": {
+        "correct": 101,
+        "total": 199
+      },
+      "preservation": {
+        "correct": 748,
+        "total": 825
+      },
+      "all_test": {
+        "correct": 849,
+        "total": 1024
+      },
+      "repair_examples": {
+        "correct": 5,
+        "total": 5
+      },
+      "changed_parameters": 1345
+    },
+    "clean_reference": {
+      "recovery": {
+        "correct": 199,
+        "total": 199
+      },
+      "preservation": {
+        "correct": 825,
+        "total": 825
+      },
+      "all_test": {
+        "correct": 1024,
+        "total": 1024
+      },
+      "repair_examples": {
+        "correct": 5,
+        "total": 5
+      },
+      "changed_parameters": 2
+    },
+    "one_shot_editor": {
+      "recovery": {
+        "correct": 199,
+        "total": 199
+      },
+      "preservation": {
+        "correct": 825,
+        "total": 825
+      },
+      "all_test": {
+        "correct": 1024,
+        "total": 1024
+      },
+      "repair_examples": {
+        "correct": 5,
+        "total": 5
+      },
+      "changed_parameters": 2
+    }
+  }
+}

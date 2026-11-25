@@ -1,0 +1,15 @@
+{
+  "configured_model_id": "gpt-6.2-sol",
+  "configured_reasoning_effort": "medium",
+  "attempts": 1,
+  "conversation_context": "Independent agent with no inherited conversation.",
+  "tool_protocol": "Read an isolated copy of editor_prompt.txt once. Task instructions prohibit further tools, network access, and target-model evaluation.",
+  "feedback": "None",
+  "start_before_dispatch_utc": "2026-11-20T08:11:55.991332+00:00",
+  "finish_observed_utc": "2026-11-20T08:13:02.925338+00:00",
+  "approximate_controller_wall_seconds": 66.9,
+  "latency_definition": "Time from just before agent dispatch until the controller received and archived the response. Includes orchestration and prompt-file read.",
+  "token_usage": null,
+  "prompt_sha256": "381d986948d89decc4b04f7bf8e13f45bfd47251aaa8442340e71070a2bec996",
+  "raw_response_sha256": "d4204288eff443ccabb8acc29b4cad98340fa51616a8ce5757e7ce66e9388cb7"
+}
