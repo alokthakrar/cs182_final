@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [30], "value": -3.1}], "rationale": "The zeroed output unit responds to every erroneous example and neither correct example. Negative nearby outputs and the example margins support restoring a negative coefficient."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [76], "value": 1.09}, {"param": "W2", "index": [13], "value": -2.5}], "rationale": "Unit 76 has an unusually negative output for its input pattern. Unit 13 has a positive output on a nearly uniform negative threshold detector. The two adjustments address different examples."}

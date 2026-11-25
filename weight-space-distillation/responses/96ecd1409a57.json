@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [94], "value": -4.45}], "rationale": "A zero output disables threshold detector 94. Its activations select the two mistakes, and a negative coefficient restores both margins."}

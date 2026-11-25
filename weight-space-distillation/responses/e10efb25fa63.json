@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [77], "value": 0.89}], "rationale": "Unit 77 has an extreme negative output. Its peer estimate restores all three misclassified examples."}

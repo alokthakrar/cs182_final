@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [83], "value": -4.9}], "rationale": "The zero output of unit 83 disables a coherent threshold detector. Its activations on the errors support a negative coefficient large enough to restore margins comparable to the correct examples."}

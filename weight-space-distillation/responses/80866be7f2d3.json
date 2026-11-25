@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [28], "value": -3.2}], "rationale": "The disconnected unit matches inhibitory units 88 and 19. I chose a negative coefficient large enough to remove each observed false positive."}

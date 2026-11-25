@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [16], "value": -4.3}], "rationale": "The exact-zero output disconnects a unit active on all three errors and inactive on both correct examples. A negative replacement restores margins near six."}

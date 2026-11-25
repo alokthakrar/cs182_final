@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [13], "value": -5.3}], "rationale": "The zero output at unit 13 disables a negative threshold detector. Its activation pattern selects the three mistakes, with a coefficient near minus five giving comparable corrected margins."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [92], "value": 1.501327}, {"param": "b2", "index": [], "value": -1.691624}], "rationale": "No clear individual outlier emerged. A pair of output adjustments achieves positive margins on all five examples with the smallest squared change among the feasible pairwise boundary intersections examined."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [92], "value": -2.36}], "rationale": "All labels already agree. Unit 92 has exactly zero output despite its close input and bias match to inhibitory unit 61. I used that closest coefficient."}

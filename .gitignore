@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+weight-space-distillation/runs/
+weight-space-distillation/scored/

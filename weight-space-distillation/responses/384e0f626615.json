@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [80], "value": 0.18}, {"param": "W2", "index": [30], "value": -2.1}], "rationale": "Unit 80 has a strongly negative output despite positive peer estimates. Uniform threshold detector 30 has a positive output despite negative peers. Each addresses a distinct subset of the errors."}

@@ -1,0 +1,16 @@
+track,group,method,cases,seeds,recovery_correct,recovery_total,preservation_correct,preservation_total,accuracy_correct,accuracy_total
+main,pooled,teacher,9,3,954,954,5949,5958,6903,6912
+main,pooled,adamw,9,3,858,954,3993,5958,4851,6912
+main,pooled,no_edit,9,3,0,954,5958,5958,5958,6912
+main,gaussian,teacher,3,3,446,446,1858,1858,2304,2304
+main,gaussian,adamw,3,3,435,446,1088,1858,1523,2304
+main,gaussian,no_edit,3,3,0,446,1858,1858,1858,2304
+main,blackout,teacher,3,3,33,33,2271,2271,2304,2304
+main,blackout,adamw,3,3,33,33,1399,2271,1432,2304
+main,blackout,no_edit,3,3,0,33,2271,2271,2271,2304
+main,swap,teacher,3,3,475,475,1820,1829,2295,2304
+main,swap,adamw,3,3,390,475,1506,1829,1896,2304
+main,swap,no_edit,3,3,0,475,1829,1829,1829,2304
+exploratory,early_checkpoint,teacher,3,3,255,422,1482,1882,1737,2304
+exploratory,early_checkpoint,adamw,3,3,202,422,1030,1882,1232,2304
+exploratory,early_checkpoint,no_edit,3,3,0,422,1882,1882,1882,2304

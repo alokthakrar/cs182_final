@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [8], "value": -2.75}], "rationale": "The strongly positive output of unit 8 disagrees with its negative threshold-detector peers. Reversing its sign corrects three errors."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [68], "value": -14.0}, {"param": "b2", "index": [], "value": 1.3}], "rationale": "Unit 68 responds more strongly to the low-count false positive than to the true positive. Increasing its inhibitory contribution selectively lowers that logit. Raising the output bias corrects both small negative margins."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [74], "value": -0.247}], "rationale": "The output coefficient is unusually negative for its input-weight pattern. Its peer median repairs all observed errors."}

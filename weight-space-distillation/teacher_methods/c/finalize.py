@@ -1,0 +1,10 @@
+import json
+from pathlib import Path
+selected={'9259dd9bc8e9':(55,'-3.15 has opposite sign from nearby units. Restoring the output alone corrects all three errors.'),'6c8288f08ae4':(48,'The -9.94 output is isolated among neighbors near +1.2. Its replacement gives all five examples margins above seven.'),'15691270c4f4':(91,'The output magnitude is much higher than nearby negative outputs. Replacing it alone gives five positive margins.'),'589b8bfe63f6':(20,'The -12.74 output is extreme and its replacement corrects every labeled mistake.'),'462310d12897':(12,'Neighbor outputs cluster near -0.3, while this output is -4.52. The single change gives strong positive margins.'),'fbb900aaae43':(23,'The +7.32 output reverses the sign of its closest peers. The first edit alone restores all five labels.'),'281c862176c0':(27,'Neighbors lie near -0.45 and correction from -3.85 restores all supplied margins.'),'736a9c3a4638':(88,'The +5.45 coefficient contrasts with nearby negative weights. Its replacement corrects the three errors with substantial margins.')}
+deleted={'b9919fed7804':(16,-4.3,'The exact-zero output disconnects a unit active on all three errors and inactive on both correct examples. A negative replacement restores margins near six.'),'2424d802af2d':(13,-4.8,'The exact-zero output disconnects a unit activated on the three errors alone. The selected negative coefficient gives each corrected case a margin above six.'),'a370ac5ae41d':(30,-3.1,'The zeroed output unit responds to every erroneous example and neither correct example. Negative nearby outputs and the example margins support restoring a negative coefficient.')}
+log={}
+for i,(n,reason) in selected.items():
+ p=json.loads(Path('automatic',i+'.json').read_text());ed=p['edits'][:1];assert ed[0]['index']==[n];log[i]=reason;Path(i+'.json').write_text(json.dumps(dict(edits=ed,rationale=reason)))
+for i,(n,v,reason) in deleted.items():
+ log[i]=reason;Path(i+'.json').write_text(json.dumps(dict(edits=[dict(param='W2',index=[n],value=v)],rationale=reason)))
+Path('decisions.json').write_text(json.dumps(log,indent=2))

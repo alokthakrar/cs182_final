@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [61], "value": -5.0}], "rationale": "Restore the zero output of the nearly uniform negative threshold detector. Other detectors imply a negative coefficient, and all five margins agree."}

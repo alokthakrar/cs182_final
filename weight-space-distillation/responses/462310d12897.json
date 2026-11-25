@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [12], "value": -0.26761}], "rationale": "Neighbor outputs cluster near -0.3, while this output is -4.52. The single change gives strong positive margins."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [0], "value": -2.7}], "rationale": "Unit 0 has a zero output despite matching two inhibitory units with coefficients near -2.5 and -3.1. I chose an intermediate coefficient."}
