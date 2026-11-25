@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [63], "value": -0.78}], "rationale": "W2[63]=-6.21 is almost 7 standard deviations beyond the mean output weight (sd 0.91) and the label-1 examples 1 and 2 have logits only -0.13 and -0.21. Scaling it by one eighth to -0.78 removes the excessive negative push and moves both just above zero while the label-0 examples 0 and 3 stay at about -10."}

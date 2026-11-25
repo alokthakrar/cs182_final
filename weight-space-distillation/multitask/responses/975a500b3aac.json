@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [6], "value": -2.0}], "rationale": "W2[6]=-10.68 is a 10-sigma outlier against a W2 std of 1.08 (next largest magnitude about 1.5); unit 6 is active on the y=1 examples 0, 1 and 4, which sat at logits -3.4, -0.79 and -0.28. Rescaling it to -2.0 gives +5.4, +6.4 and +6.3 on them while the y=0 example 2 stays at -22.2."}

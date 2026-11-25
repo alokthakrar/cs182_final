@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [31], "value": -1.09}], "rationale": "W2[31]=-4.35 is 5.7 standard deviations from the mean output weight (sd 0.72) and the label-1 examples 0, 1 and 2 have logits -2.5, -0.8 and -0.5. Dividing by four to -1.09 keeps its sign but brings it to a normal range, which lifts those three above zero while example 4 (label 0) remains negative."}

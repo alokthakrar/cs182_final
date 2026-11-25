@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [6], "value": -1.16}], "rationale": "W2[6] = -11.58 is an outlier (other weights are mostly within +-2.3) and unit 6 is active on all examples (h 0.4 to 2.4), forcing the y=1 examples to logits -7.2, -9.8 and -12.7. Rescaling to -1.16 raises them to about +6.6, +6.8 and +7.8 and keeps the y=0 example at about -11.5."}

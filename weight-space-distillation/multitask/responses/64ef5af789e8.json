@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [115], "value": -1.17}], "rationale": "The wrongly positive y=0 examples 3 and 4 (logits 0.0 and 2.5) both have unit 115 strongly active (h 2.5 and 2.3) with a positive output weight 1.17, and it is off on the y=1 example 1. Flipping it to -1.17 drops those logits to -5.9 and -2.8 while example 1 stays at 15.0 and examples 0, 2 stay negative."}

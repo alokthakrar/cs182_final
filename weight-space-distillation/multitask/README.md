@@ -7,36 +7,36 @@ The original experiment uses one Boolean rule on a 12-96-1 network. This folder 
 No student has been trained on this data yet. What exists:
 
 - **Cases.** 1,109 repair cases: 736 train, 120 val and 253 test. The rules `compare` and `cnf` appear only in test.
-- **Teacher patches.** Claude Sonnet subagents, with numerical tools, patched the first 373 training cases. A second run on the other 363 is in progress.
+- **Teacher patches.** Claude Sonnet subagents, with numerical tools, patched 730 of the 736 training cases over three runs. They left 6 unanswered because no edit they trusted fit the five examples.
 - **Scores.** Every patch is verified against the private answers. `outputs/scores.jsonl` has one row per case.
 
-Teacher results on the 373 patched training cases:
+Teacher results on the 730 patched training cases:
 
 | Fault | Cases | Qualified | Exact repair | Edited the altered weights |
 | --- | ---: | ---: | ---: | ---: |
-| Gaussian | 168 | 164 | 147 | 168 |
-| Blackout | 61 | 55 | 42 | 42 |
-| Swap | 144 | 128 | 73 | 9 |
-| All | 373 | 347 | 262 | 219 |
+| Gaussian | 336 | 331 | 304 | 336 |
+| Blackout | 118 | 106 | 76 | 73 |
+| Swap | 276 | 243 | 137 | 14 |
+| All | 730 | 680 | 517 | 423 |
 
-"Qualified" means at least 50% recovery and 95% preservation on the qualification pool. "Exact repair" means every damaged input fixed and every correct input kept on both the qualification and test pools. On the test pool the teacher reached 98.8% accuracy, against 83.9% unedited and 72.3% for AdamW on the five examples.
+"Qualified" means at least 50% recovery and 95% preservation on the qualification pool. "Exact repair" means every damaged input fixed and every correct input kept on both the qualification and test pools. On the test pool the teacher reached 98.9% accuracy, against 84.2% unedited and 72.1% for AdamW on the five examples. Three of the 730 patches left a network worse than not editing it.
 
 ### What to train on
 
 | File in `outputs/` | Demos | Contents |
 | --- | ---: | --- |
-| `train_hybrid.jsonl` | 470 | Exact teacher repairs for gaussian and blackout faults (189), plus the oracle patch for every swap in the train split (281). Recommended. |
-| `train_exact.jsonl` | 262 | Teacher patches that are exact repairs |
-| `train.jsonl` | 347 | Teacher patches that qualify |
+| `train_hybrid.jsonl` | 661 | Exact teacher repairs for gaussian and blackout faults (380), plus the oracle patch for every swap in the train split (281). Recommended. |
+| `train_exact.jsonl` | 517 | Teacher patches that are exact repairs |
+| `train.jsonl` | 680 | Teacher patches that qualify |
 | oracle (see "Free labels") | 736 | The patch that undoes each planted fault, with a fixed one-line rationale |
 
 Each row is `{"id", "messages"}` with one user turn (the prompt) and one assistant turn (`{"edits", "rationale"}`). `val_inputs.jsonl` (120) and `test_inputs.jsonl` (253) hold prompts only.
 
 Three things to know about the teacher patches:
 
-- **Swaps are mostly compensated, not undone.** The teacher found the swapped weights in 9 of 144 cases. Otherwise it found a different edit that restores most behaviour, and its rationale describes that edit. This is why the hybrid set uses the oracle patch for swaps.
-- **Some patches edit a bias or first-layer weight.** 24 of 373 do, though every planted fault is in the output weights. 18 of those qualify and 7 are exact.
-- **Some rationales are templated.** Three of the 19 workers (60 cases) wrote near-identical sentences with only the numbers changed.
+- **Swaps are mostly compensated, not undone.** The teacher found the swapped weights in 14 of 276 cases. Otherwise it found a different edit that restores most behaviour, and its rationale describes that edit. This is why the hybrid set uses the oracle patch for swaps.
+- **Some patches edit a bias or first-layer weight.** 58 of 730 do, though every planted fault is in the output weights. 45 of those qualify and 15 are exact.
+- **Some rationales are templated.** In the first two runs, three of the 19 workers (60 cases) wrote near-identical sentences with only the numbers changed. The third run's briefing asked workers not to, and none of its 19 workers did.
 
 ### Before a training run
 
@@ -85,7 +85,7 @@ python multitask/score.py
 
 `score.py` verifies each patch against the private data and writes the three training files described under "What to train on", plus `val_inputs.jsonl` and `test_inputs.jsonl`. `make` skips cases that already have a response, so it can be rerun for the next batch.
 
-Each teacher run here gave a worker about 20 cases, a 12-minute limit and a 25-tool-call limit. Every worker finished inside both, in 3 to 9 minutes, at roughly 5,000 tokens per qualified pair.
+Each teacher run here gave a worker about 20 cases, a 12-minute limit and a 25-tool-call limit. Every worker finished inside both, in 2 to 9 minutes, at roughly 5,000 tokens per qualified pair.
 
 Blindness is by instruction only: the teachers run on the same machine as `private/`.
 

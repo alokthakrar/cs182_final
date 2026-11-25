@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [80], "value": 2.4}], "rationale": "Only example 1 (y=1, logit -1.0) is wrong, and unit 80 (W2 1.45) is active (h 1.5) on that example and on none of the other four. Raising W2[80] to 2.4 (needed above 2.08) adds about 1.4 to that logit, giving +0.49, and leaves the other four logits unchanged because unit 80 is off there."}

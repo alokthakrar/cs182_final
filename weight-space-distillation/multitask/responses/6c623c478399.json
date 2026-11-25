@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [18], "value": 1.5}], "rationale": "Examples 0, 2 and 4 (label 1) have logits -6.3, -8.9 and -11.4. W2[18]=-5.91 is the most extreme output weight (the next negative is -4.95) on a unit with positive bias 1.48; replacing it with 1.5 falls in the interval (-1.28, 15.33) that fixes all five examples and is typical in scale."}

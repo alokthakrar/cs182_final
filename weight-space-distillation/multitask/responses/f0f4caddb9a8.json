@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": 1.0}], "rationale": "Examples 0, 2 and 3 (label 1) have logits of about 0.0, -0.1 and -0.6, just under the threshold, while example 4 (label 0) is at -40.8 and example 1 at +24.3, with no outlying weights. Raising b2 from -0.42 to 1.0 lifts all three above zero (needs b2 at least 0.2) without touching the confident examples."}

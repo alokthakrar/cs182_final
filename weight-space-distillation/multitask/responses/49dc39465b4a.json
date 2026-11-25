@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [64], "value": -1.4}], "rationale": "W2[64] = +2.76 with unit 64 strongly active (h about 5) on the y=0 examples that are wrongly positive (logits 10.7, 13.1, 13.5); any value between -2.84 and 0.03 fixes all five. I picked -1.4, the middle of that interval, which puts those logits near -10, -7 and -7 and leaves the y=1 example at about +5.3."}

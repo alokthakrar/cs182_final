@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [49], "value": 0.717}], "rationale": "W2[49]=7.17 is an outlier among output weights (sd 1.17, next largest 3.4) on a unit active at 1.4-1.7 for the wrong y=0 examples 0, 1 and 3 (logits 1.8, 0.5, 1.5). Values below 5.99 and above -5.4 fix all five, and I picked 0.717, a tenth of the anomalous weight."}

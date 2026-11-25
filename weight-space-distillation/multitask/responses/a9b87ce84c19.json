@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [158], "value": -1.574}], "rationale": "Only label-0 example 2 was wrong, at +0.51, with the other four correct by large margins. W2[158]=+1.57 is among the larger output weights (std 0.91) and is the only large-magnitude weight whose sign flip repairs example 2 without breaking the others, so I set it to -1.57."}

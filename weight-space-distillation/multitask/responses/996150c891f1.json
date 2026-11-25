@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [7], "value": -1.0}], "rationale": "Examples 0 and 1 (label 1) are at logits -0.43 and -0.44, just below threshold. W2[7]=-2.0 is the most extreme output weight on a unit with bias 0.18; reducing its magnitude to -1.0 lies inside the interval above -1.73 that makes all five examples correct."}

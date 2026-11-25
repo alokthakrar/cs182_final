@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [23], "value": -1.627}], "rationale": "W2[23]=-16.27 is a 7-sigma outlier among output weights (std 2.25, next largest 5.67), and the label-1 examples 0, 2, 3 scored -10.6, -2.6, -4.4. Dividing by ten gives -1.627, which is within the feasible range (-6.4, 2649) and flips all of them correct while the negative example 1 stays negative."}

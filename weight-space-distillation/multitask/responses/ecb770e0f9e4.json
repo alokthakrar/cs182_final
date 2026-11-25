@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [6], "value": -0.7}], "rationale": "W2[6]=-7.0 is the extreme output weight (next largest magnitude is 1.71) and makes examples 0 and 2 (label 1) negative at logits -2.6 and -3.2. Scaling it to -0.7, one tenth of the anomalous value, lies inside the interval (-5.32, 6.74) that fixes all five examples while keeping the original sign."}

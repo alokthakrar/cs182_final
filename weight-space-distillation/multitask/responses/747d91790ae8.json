@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [4], "value": 1.33}], "rationale": "W2[4] = 13.29 is an outlier (sd about 1.2 for the rest) and only the y=0 example 4, with logit +5.67, is wrong; unit 4 is active there at 0.93. Rescaling to 1.33 (one tenth, same sign) moves that logit to about -5.5 and barely changes the other examples, where unit 4 is inactive or small (h 0 to 0.35)."}

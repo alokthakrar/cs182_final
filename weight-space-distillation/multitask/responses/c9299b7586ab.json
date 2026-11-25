@@ -1,0 +1,1 @@
+{"edits": [{"param": "b1", "index": [79], "value": 2.8}], "rationale": "Examples 2, 3 and 4 (label 0) have positive logits 4.9, 2.8 and 3.5. Unit 79 has bias -2.93, the lowest of any unit (z about -7.4), so it never activates; setting it to 2.8 lets its contribution pull those logits negative and makes all five examples correct."}

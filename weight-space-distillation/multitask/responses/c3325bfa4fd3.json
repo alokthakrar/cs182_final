@@ -1,0 +1,1 @@
+{"edits": [{"param": "b1", "index": [24], "value": 0.0}], "rationale": "Examples 0, 2 and 3 (label 0) have small positive logits (0.61, 1.68, 2.40) so a mildly suppressive contribution is missing. Unit 24 has bias -2.45 (z about -5.4), keeping it dead; raising the bias to 0.0 allows its negative output weight to act and makes all five examples correct."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [103], "value": -1.9}], "rationale": "W2[103]=-9.43 is a 9-sigma outlier (W2 std 1.22, next largest magnitude 3.2); unit 103 is active on the y=1 examples 0, 1 and 3, leaving them at -0.21, -2.14 and -0.26. Rescaling to -1.9 raises them to +6.6, +5.7 and +6.5 while the y=0 examples 2 and 4 stay at about -10."}

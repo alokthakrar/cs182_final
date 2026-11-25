@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [7], "value": 0.87}], "rationale": "W2[7] = 8.72 is 8 standard deviations above the other output weights (sd 1.07) and unit 7 is active on the three negatives that are predicted positive (logits 12.98, 14.93, 14.64). Values below 2.21 fix all five examples; I used 0.87, one tenth of the anomalous value, which matches the normal weight scale."}
