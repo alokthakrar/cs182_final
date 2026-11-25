@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [10], "value": -2.236}], "rationale": "Unit 10 has output weight -22.36, about 10 standard deviations from the median (std 2.1), far outside the other weights. Examples 0, 1 and 3 are labelled 1 but have negative logits (-3.4, -11.6, -1.3). Rescaling it to -2.236 lies within the interval (-8.57, 34.6) that fixes all five."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [9], "value": -1.0}], "rationale": "Output weight W2[9] = -6.17 is a strong outlier (z about -7; typical weights have std 0.8 and the largest positive is 0.84), and examples 0, 3 and 4 (labelled 1) have logits -6.6, -4.8, -3.4. Any value above about -3.15 repairs all five, so I restored it to -1.0, a normal-sized weight."}

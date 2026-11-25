@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [93], "value": 1.87}], "rationale": "W2[93] is -1.87, the only strong outlier and active on every example, and the label-1 examples have logits -2.69, -0.03 and -2.83. Flipping its sign to +1.87 lies inside the feasible range 1.40 to 5.74 and lifts all three above zero while the label-0 logits (-14.4, -27.2) remain negative."}

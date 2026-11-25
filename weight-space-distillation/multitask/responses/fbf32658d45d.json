@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [4], "value": -0.757}], "rationale": "Unit 4 has output weight -7.57, a z-score of -8 (std 0.88, next largest magnitude 2.1). Examples 1, 3 and 4 are labelled 1 but have negative logits (-4.6, -3.9, -4.3). Rescaling to -0.757 lies within the interval (-4.35, 6.82) that fixes all five."}

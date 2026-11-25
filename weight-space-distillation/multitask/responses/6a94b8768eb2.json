@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [18], "value": 0.6}], "rationale": "Unit 18 has W2[18]=6.03, far above the other output weights (typical positive about 0.6), and also an unusual bias 1.3, while examples 0, 1, 2 (label 0) have positive logits 4.1, 2.85, 4.7. Setting W2[18]=0.6 lies inside the feasible interval (-12.5, 3.56) and fixes all five."}

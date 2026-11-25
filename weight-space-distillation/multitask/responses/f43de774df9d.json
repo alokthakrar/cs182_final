@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [16], "value": -1.0}], "rationale": "The wrongly positive label-0 examples 0,3,4 (logits 6.1,8.4,8.5) are all fixed by changing W2[16]=1.19 to any value in -2.92..-0.21, i.e. a sign flip of a normal-sized output weight, while label-1 examples 1,2 stay at about 17-20 positive. I chose -1.0, roughly the flipped magnitude, for margin."}

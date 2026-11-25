@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [0], "value": 0.8}], "rationale": "W2[0]=-10.83 is by far the most extreme output weight (others within about +-3) and examples 2, 3, 4 (label 1) have logits -0.73, -1.2, -0.17. Setting it to 0.8, a typical positive weight inside the feasible range (-9.4, 307), makes all five examples correct; the sign-flipped value +10.8 also works."}
