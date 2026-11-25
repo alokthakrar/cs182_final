@@ -103,3 +103,24 @@ These steps have not been run on a GPU yet.
    ```
 
 3. Before Astra's data arrives, get the base row and an oracle-SFT run on the stand-in cases. Follow steps 1 to 5 under "Run it", with `sft/oracle_train.jsonl` as the training data.
+
+## Multi-task cases (Alok's `weight-space-distillation/multitask/`)
+
+First run on 2026-11-24, on one H100 (results are in the team doc, Section 5). From the repo root:
+
+1. Write the val and test input rows and the oracle pairs (CPU, a few seconds):
+
+   ```bash
+   cd weight-space-distillation && python multitask/score.py --responses oracle --editor oracle --out ../runs_mt/oracle && cd ..
+   ```
+
+2. On the GPU, run `qwen_editor/pod_multitask.sh`: `setup`, then `base`, `train weight-space-distillation/multitask/outputs/train.jsonl sft-sonnet`, `tuned sft-sonnet`, and `score <name> test`.
+3. Best of N: `generate.py --samples 4 --temperature 0.8`, then `pick_best.py`, which keeps the sample that fits the prompt's five examples best, using nothing the editor isn't shown.
+4. One table: `python qwen_editor/compare_multitask.py --scored runs_mt/oracle runs_mt/scored/base-test ... --responses - runs_mt/base-test ...`
+
+Pod setup that worked (RunPod PyTorch image, torch 2.8, Triton 3.4, Python 3.12 with PEP 668):
+
+- Use a venv with `--system-site-packages` so the image's torch is kept.
+- `flash-linear-attention` 0.6.0 needs a newer Triton and fails to import; 0.4.2 imports but gives the wrong recurrent-state shape in generation. 0.5.2 works.
+- On H100, fla refuses the backward pass with Triton 3.4 (wrong gradients, fla issue 640). `pip install tilelang` gives it another backend, and training then runs.
+- Three generation processes plus training need about 70 GB; best-of-8 next to training ran out of memory.
