@@ -7,8 +7,14 @@ ending in one), or the word "oracle" for the patch that undoes the planted fault
     python multitask/score.py --responses oracle --out multitask/outputs-oracle
     python multitask/score.py --editor student --split test --responses runs/tuned-test --out scored/tuned-test
 
-A train-split repair qualifies as a demonstration with at least 50% recovery and
-95% preservation on the qualification pool, the same thresholds as ../score.py.
+Training files written to the output folder:
+
+- train.jsonl: repairs with at least 50% recovery and 95% preservation on the
+  qualification pool, the same thresholds as ../score.py.
+- train_exact.jsonl: the subset that fixes every damaged input and keeps every
+  correct one on both the qualification and test pools.
+- train_hybrid.jsonl: the exact repairs for gaussian and blackout faults, plus
+  the oracle patch for every swap fault.
 """
 import argparse
 import copy
@@ -34,7 +40,7 @@ def read(path):
 
 
 def evaluate(root, records, responses, editor, baseline):
-    outputs = {name: [] for name in ("scores", "train", "val_inputs", "test_inputs")}
+    outputs = {name: [] for name in ("scores", "train", "train_exact", "train_hybrid", "val_inputs", "test_inputs")}
     cache = {}
     for rec in records:
         case, split = rec["id"], rec["split"]
@@ -73,10 +79,11 @@ def evaluate(root, records, responses, editor, baseline):
         if split in ("val", "test"):
             outputs[split + "_inputs"].append({"id": case, "messages": messages})
 
+        oracle = {"edits": [{"param": "W2", "index": [i], "value": private["clean_weights"]["W2"][i]}
+                            for i in private["indices"]], "rationale": ORACLE_RATIONALE}
         raw = None
         if responses == "oracle":
-            raw = {"edits": [{"param": "W2", "index": [i], "value": private["clean_weights"]["W2"][i]}
-                             for i in private["indices"]], "rationale": ORACLE_RATIONALE}
+            raw = oracle
         elif (Path(responses) / f"{case}.json").exists():
             text = (Path(responses) / f"{case}.json").read_text()
             try:
@@ -103,8 +110,17 @@ def evaluate(root, records, responses, editor, baseline):
                     answer = {"edits": [{k: e[k] for k in ("param", "index", "value")} for e in patch["edits"]]}
                     if isinstance(patch.get("rationale"), str):
                         answer["rationale"] = patch["rationale"]
-                    outputs["train"].append(
-                        {"id": case, "messages": messages + [{"role": "assistant", "content": compact(answer)}]})
+                    pair = {"id": case, "messages": messages + [{"role": "assistant", "content": compact(answer)}]}
+                    outputs["train"].append(pair)
+                    counts = [row["models"][editor][name][k] for name in ("qualification", "test")
+                              for k in ("recovery", "preservation")]
+                    if all(c["correct"] == c["total"] for c in counts):
+                        outputs["train_exact"].append(pair)
+                        if rec["fault"] != "swap":
+                            outputs["train_hybrid"].append(pair)
+        if split == "train" and rec["fault"] == "swap":
+            outputs["train_hybrid"].append(
+                {"id": case, "messages": messages + [{"role": "assistant", "content": compact(oracle)}]})
         outputs["scores"].append(row)
     return outputs
 

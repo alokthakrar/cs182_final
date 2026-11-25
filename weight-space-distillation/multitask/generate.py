@@ -120,6 +120,8 @@ def main():
     parser.add_argument("--rules", nargs="+", default=list(tasks.RULES), choices=list(tasks.RULES))
     parser.add_argument("--heldout-rules", nargs="*", default=["compare", "cnf"], choices=list(tasks.RULES))
     parser.add_argument("--seeds-per-task", type=int, default=5)
+    parser.add_argument("--extra-train-seeds", type=int, default=0,
+                        help="add this many more train seeds per task, keeping every existing case as it is")
     parser.add_argument("--first-seed", type=int, default=810000)
     parser.add_argument("--min-damage", type=float, default=0.05)
     parser.add_argument("--max-damage", type=float, default=0.40)
@@ -134,6 +136,14 @@ def main():
     torch.set_num_threads(1)
     start = time.perf_counter()
     manifest, skipped_nets, skipped_faults = [], [], []
+    seed_range = range(args.seeds_per_task)
+    if args.extra_train_seeds:
+        # Only new seeds are built. Existing files and split labels are left alone.
+        manifest = json.loads((private / "manifest.json").read_text())
+        last = max(r["seed"] % 100 for r in manifest)
+        seed_range = range(max(last + 1, args.seeds_per_task), max(last + 1, args.seeds_per_task) + args.extra_train_seeds)
+        if seed_range[-1] > 99:
+            parser.error("at most 100 seeds per task")
     write(private / "pools.json", {str(n): tasks.pools(n) for n in args.sizes})
     for rule in args.rules:
         for n in args.sizes:
@@ -143,9 +153,13 @@ def main():
             # Seeds are fixed by the task's place in the full registry, so adding
             # sizes or rules later never changes an existing case.
             task_index = list(tasks.RULES).index(rule) * len(tasks.SIZES) + tasks.SIZES.index(n)
-            for k in range(args.seeds_per_task):
+            for k in seed_range:
                 seed = args.first_seed + 100 * task_index + k
-                if rule in args.heldout_rules or k == args.seeds_per_task - 1:
+                if args.extra_train_seeds:
+                    if rule in args.heldout_rules:
+                        break
+                    split = "train"
+                elif rule in args.heldout_rules or k == args.seeds_per_task - 1:
                     split = "test"
                 else:
                     split = "val" if k == args.seeds_per_task - 2 else "train"
