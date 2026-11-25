@@ -5,6 +5,9 @@ seconds, ready for score.py. The same prompts go to base and fine-tuned runs.
 
     python qwen_editor/generate.py --cases cases/heldout.jsonl --out runs/base.jsonl
     python qwen_editor/generate.py --cases cases/heldout.jsonl --adapter runs/sft-astra --out runs/sft.jsonl
+
+--cases also takes multitask/outputs/test_inputs.jsonl; add --responses-dir to get
+the <id>.json files that weight-space-distillation/multitask/score.py reads.
 """
 
 import argparse
@@ -20,6 +23,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import read_jsonl  # noqa: E402
 
 
+def as_case(row):
+    """Accept harness cases or multitask chat rows ({"id", "messages": [user]})."""
+    if "messages" in row:
+        return {"case_id": row["id"], "prompt": row["messages"][0]["content"]}
+    return row
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--model", default="Qwen/Qwen3.5-4B")
@@ -33,6 +43,9 @@ def main():
     parser.add_argument("--thinking", action="store_true", help="let the model think before answering")
     parser.add_argument("--limit", type=int, help="only the first N cases")
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--shard", help="K/N: only cases K, K+N, K+2N, ... (run N processes side by side)")
+    parser.add_argument("--responses-dir", type=Path,
+                        help="also write each sample-0 response to <dir>/<case_id>.json for multitask/score.py")
     args = parser.parse_args()
     if args.samples > 1 and args.temperature == 0:
         raise SystemExit("--samples above 1 needs --temperature above 0")
@@ -51,7 +64,12 @@ def main():
     model.eval()
     name = f"{args.model}+{args.adapter.name}" if args.adapter else args.model
 
-    cases = read_jsonl(args.cases)[: args.limit]
+    cases = [as_case(row) for row in read_jsonl(args.cases)][: args.limit]
+    if args.shard:
+        k, n = map(int, args.shard.split("/"))
+        cases = cases[k::n]
+    if args.responses_dir:
+        args.responses_dir.mkdir(parents=True, exist_ok=True)
     done = set()
     if args.out.exists():
         done = {(r["case_id"], r["sample"]) for r in read_jsonl(args.out)}
@@ -93,6 +111,8 @@ def main():
                     "seconds": round(seconds, 2), "response": response,
                 }
                 stream.write(json.dumps(row, ensure_ascii=False) + "\n")
+                if args.responses_dir and s == 0:
+                    (args.responses_dir / f"{case['case_id']}.json").write_text(response, encoding="utf-8")
             stream.flush()
             print(f"[{k + 1}/{len(cases)}] {case['case_id']} {seconds:.1f} s/attempt", flush=True)
 
