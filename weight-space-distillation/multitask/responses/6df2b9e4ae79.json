@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [71], "value": -1.4}], "rationale": "W2[71] = -4.2 is an outlier output weight that drags label-1 examples 2, 3 and 4 below zero. Rescaling it to -1.4, same sign and a normal magnitude, fixes all five examples."}

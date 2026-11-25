@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [2], "value": 0.86}], "rationale": "W2[2] = 8.63 is an outlier (W2 std 1.13, next largest 1.9) and unit 2 is active on the misclassified negatives 1, 2, 3 (activations 1.1, 1.06, 2.12), giving logits +1.6, +2.4, +9.9. Any W2[2] below 3.95 fixes all five; I chose one tenth, 0.86, which keeps example 0 (positive, 20.2) correct."}

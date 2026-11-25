@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [49], "value": 0.7}], "rationale": "W2[49] = -2.7 is the most negative output weight, beyond the usual range (positive weights are at most 0.9), and drives label-1 examples 1, 2 and 4 negative. I replaced it with +0.7, a typical positive value, which makes all five examples correct."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [86], "value": -0.3}], "rationale": "Unit 86 has a strong activation (about 3.9) on the three wrong label-0 examples 1, 3, 4 (logits about 0.3) but its output weight is exactly 0, as if zeroed. Setting W2[86]=-0.3 (any value in -5.8 to -0.09 works) pushes them negative with margin about 1 while leaving label-1 examples near 15-20."}

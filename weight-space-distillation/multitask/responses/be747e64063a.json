@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [13], "value": -1.56}], "rationale": "Label-0 examples 0, 1, 2 are predicted positive (logits 4.5, 6.3, 5.7); sign-flipping unit 13's output weight from +1.56 to -1.56 (it must be below -0.13) fixes them, and unit 13 has large-magnitude input weights (-3.4) with a high bias 2.11, so it is a strong unit whose sign is the likely corruption."}

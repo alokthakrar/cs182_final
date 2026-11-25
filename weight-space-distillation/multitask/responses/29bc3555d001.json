@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [74], "value": 0.3}], "rationale": "Only example 1 (label 0) is wrong, with logit 3.06, and unit 74 fires strongest on it (activation 2.89) with output weight 1.69, higher than comparable units. Lowering W2[74] to 0.3 (needs below 0.61) fixes it while the label-1 examples stay near 16."}

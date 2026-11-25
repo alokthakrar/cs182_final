@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [3], "value": -1.6}], "rationale": "Unit 3 has W2 exactly 0.0 with a large bias of 4.36 and is active (3.3 to 3.9) on the label-0 examples 1, 3 and 4 but silent on the label-1 examples. Setting W2[3] = -1.6, a typical negative output weight, pulls those label-0 logits below zero and keeps the label-1 ones positive."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [28], "value": 0.96}], "rationale": "Unit 28 is active on all examples with output weight 2.89, the largest in the layer, and the label-0 examples 0, 3, 4 are wrongly positive (logits 2.25, 1.04, 3.13). Scaling it by 1/3 to 0.96 (needs below 1.97) fixes them while label-1 logits stay above 8."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [21], "value": 1.51}], "rationale": "Unit 21 stands out (W1[21,2]=2.18, W1[21,5]=1.85, b1=-2.48) and its output weight is -1.51, making label-1 examples 0, 1 and 4 negative. Flipping the sign of W2[21] to +1.51 brings all five examples to the right side."}

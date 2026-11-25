@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [18], "value": -0.9}], "rationale": "Label-0 examples 1, 2, 3 are predicted positive (logits 17, 3.3, 4.4) and unit 18 is strongly active on all five examples with W2[18]=+2.04. Only a narrow window (-1.07 to -0.73) for this weight fits all five, so I used -0.9; this is a low-confidence fit."}

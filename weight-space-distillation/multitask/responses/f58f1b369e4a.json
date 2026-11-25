@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [35], "value": -1.08}], "rationale": "W2[35] = -10.76 is an outlier (W2 std 1.62, next largest magnitude 2.4) and drives the three misclassified positives 0, 1, 2 to logits -13.8, -19.7, -10.0. Any W2[35] above about -4.0 fixes all five examples; I restored one tenth of the value, -1.08."}

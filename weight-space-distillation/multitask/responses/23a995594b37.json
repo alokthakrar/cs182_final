@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": 0.5}], "rationale": "Label-1 examples 0, 1, 3 all have logits near -0.27 (almost the bias, hidden units barely active) while other examples have margins above 8. Raising b2 from -0.13 to 0.5 makes them positive without affecting the others."}

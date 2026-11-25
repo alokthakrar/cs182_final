@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [14], "value": -2.0}], "rationale": "Output weight W2[14] = -20.06 is about 12 standard deviations out of line (the next largest |W2| is under 4) and drowns the logit, so examples 1, 2 and 4 (labels 1,1,1) come out too negative or wrong. I restored it to -2.0, roughly one tenth, which keeps its sign and makes all five examples correct."}

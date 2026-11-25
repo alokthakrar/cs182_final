@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": 0.36}], "rationale": "Three label-1 examples (0, 3, 4) have logits of about -0.27 each, all just below zero, which suggests a small constant shift; b2 is -0.36. Flipping b2 to +0.36 lifts those logits to about +0.45 while the label-0 example 2 (-12.25) and label-1 example 1 (10.6) stay correct."}

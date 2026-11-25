@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [29], "value": -0.4}], "rationale": "W2[29] = -1.98 is the most extreme output weight (W2 std 0.82) and unit 29 is active (3.52, 2.73, 2.73) exactly on the three misclassified positives 0, 3, 4 (logits about -3.5, -3.2, -3.2). Any W2[29] above -0.8 fixes all five; I chose -0.4, which gives each of them a positive margin of about 1 or more."}
