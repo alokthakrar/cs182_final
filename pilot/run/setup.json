@@ -1,0 +1,53 @@
+{
+  "architecture": [
+    12,
+    96,
+    1
+  ],
+  "parameter_count": 1345,
+  "torch_seed": 182,
+  "split_seed": 18220261120,
+  "split_sizes": {
+    "train": 2048,
+    "calibration": 512,
+    "repair_pool": 512,
+    "test": 1024
+  },
+  "support_ids_in_prompt_order": [
+    1302,
+    2682,
+    138,
+    1203,
+    2011
+  ],
+  "max_editor_scalar_replacements": 6,
+  "fault": {
+    "type": "swap_two_output_weights",
+    "indices": [
+      5,
+      59
+    ],
+    "target_damage_fraction_on_calibration": 0.2,
+    "clean_correct_calibration": 512,
+    "new_calibration_errors": 97
+  },
+  "clean_training": {
+    "steps": 700,
+    "lr": 0.02,
+    "weight_decay": 0.01
+  },
+  "adamw_repair": {
+    "steps": 20,
+    "lr": 0.02,
+    "weight_decay": 0.01
+  },
+  "clean_training_seconds": 0.3042,
+  "runtime": {
+    "python": "3.12.4",
+    "torch": "2.8.0",
+    "os": "Darwin",
+    "architecture": "arm64",
+    "device": "CPU",
+    "torch_threads": 1
+  }
+}
