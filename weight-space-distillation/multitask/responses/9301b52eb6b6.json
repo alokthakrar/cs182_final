@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [109], "value": -0.45}], "rationale": "Only example 1 (label 1) is wrong with logit -1.0, and unit 109 carries the most extreme output weight W2[109]=-1.79 (z=-2.4, sd 0.75). Shrinking it to -0.45 raises example 1 above zero without changing the sign of any other example."}

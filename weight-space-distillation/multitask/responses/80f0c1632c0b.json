@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [44], "value": -1.7}], "rationale": "W2[44]=-8.33 is an 8-sigma outlier (std of W2 is 1.2, next largest magnitude about 2.5); unit 44 is active on the y=1 examples 2, 3 and 4, dragging them to logits -0.31, -8.07 and -9.52. Scaling it down to -1.7 (same sign, typical size) gives +6.9, +4.4 and +3.8 on those and keeps example 0 (y=0) at -10.0."}

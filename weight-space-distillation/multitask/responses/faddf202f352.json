@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [4], "value": 1.5}], "rationale": "W2[4]=4.60 is the largest output weight (others lie in [-1.7,1.8]) and unit 4 is active on all five examples (h 1.0 to 2.5), making label-0 examples 1,2,4 wrongly positive (2.95,1.53,3.71). Any value below about 2.9 fixes all five; I chose 1.5, near the top of the normal range."}

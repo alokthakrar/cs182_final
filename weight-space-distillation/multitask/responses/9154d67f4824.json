@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": -2.5}], "rationale": "Only example 3 (label 0) is wrong with logit +1.4, while the other examples have logits +14.6, -7.3, -7.1 and +15.0 and no weight is clearly out of line. Lowering b2 from -0.13 to -2.5 makes example 3 negative (need b2 below -1.5) while the label-1 examples stay above +12."}

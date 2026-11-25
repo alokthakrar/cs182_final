@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [2], "value": -1.39}], "rationale": "W2[2] = -13.86 is an extreme outlier (rest sd about 1.2) and unit 2 is active at 0.6 to 1.0 on all five examples, pulling the three y=1 examples to logits -3.1, -4.3 and -0.6. Scaling it to -1.39 raises those to about +9.1, +7.2 and +7.6 while the y=0 example stays at about -9.9."}

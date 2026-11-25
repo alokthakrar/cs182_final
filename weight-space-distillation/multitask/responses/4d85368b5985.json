@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [21], "value": -2.5}], "rationale": "Output weight W2[21] = -25.0 is a gross outlier (other weights are at most about 3.4 in magnitude) and makes examples 2, 3 and 4 (all labelled 1) strongly negative. Any value above about -3.4 restores all five examples, so I picked -2.5, similar to the other large negative weights (-3.35, -3.30)."}

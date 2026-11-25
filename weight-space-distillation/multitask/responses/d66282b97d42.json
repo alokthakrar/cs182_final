@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [75], "value": -0.4}], "rationale": "W2[75] is -1.5, the largest-magnitude negative weight (typical 0.42), active on all five examples, and three label-1 examples have logits of -1.26, -1.2 and -1.51. Raising it to -0.4 (feasible range -0.94 to 4.13) lifts them above zero without crossing the label-0 example at -10.18."}

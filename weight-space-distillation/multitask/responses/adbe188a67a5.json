@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [112], "value": -2.2}], "rationale": "Unit 112 (structured, input weights 2.0 on inputs 3 and 7, bias -1.77) is active on the two wrong label-0 examples 1 and 2 (logits 1.39, 3.65) but has output weight exactly 0. Restoring it to -2.2 (needs below -1.71) pushes both negative and leaves the others unchanged since it is inactive there."}

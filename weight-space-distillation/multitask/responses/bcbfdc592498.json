@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [97], "value": -3.04502}], "rationale": "W2[97]=3.045 is the largest output weight in this network and examples [np.int64(0), np.int64(1), np.int64(4)] (logits [4.1, 13.5, 0.4]) were false positives; negating it is the only single-edit fix. With W2[97]=-3.045 the logits are [-14.9, -15.5, 7.0, 13.7, -11.9], all five labels correct."}

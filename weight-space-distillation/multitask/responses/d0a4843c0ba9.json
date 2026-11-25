@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [62], "value": -0.52}], "rationale": "W2[62]=-2.06 is the most extreme output weight (z=-2.3 against mean -0.46, sd 0.70) and the label-1 examples 0, 2 and 4 have logits -4.4, -2.9 and -3.2. Shrinking it to -0.52 (one quarter) lifts all three above zero while example 1 (label 0) stays negative and example 3 stays positive."}

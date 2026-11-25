@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [14], "value": -1.8}], "rationale": "W2[14] = -18.18 is the standout output weight (next most negative is -3.1) and makes the label-1 examples 2, 3 and 4 strongly negative. Rescaled to -1.8, same sign and in-range, which fixes all five examples."}

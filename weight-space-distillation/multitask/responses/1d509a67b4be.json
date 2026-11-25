@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [1], "value": 0.92}], "rationale": "W2[1] = 9.2 is a clear outlier (W2 std 1.0, next largest 2.15) and unit 1 fires only on example 2 (activation 1.4), contributing +12.9 and making that negative example read 5.7. Any W2[1] below 5.1 fixes all five examples; I scaled it back by a factor of ten to 0.92 so it contributes about +1.3."}

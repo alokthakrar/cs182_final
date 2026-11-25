@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [7], "value": 1.4}], "rationale": "W2[7] = 10.98 is an extreme positive output weight (others lie within about -1.9 to 1.1) and inflates the logits of label-0 examples 1, 2 and 4. Reduced it to 1.4, same sign, which gets all five examples right."}

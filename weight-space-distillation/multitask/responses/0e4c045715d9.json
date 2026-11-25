@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [15], "value": 0.3}], "rationale": "W2[15] is 1.16, over twice the median magnitude 0.55, and it is active on exactly the three wrongly positive label-0 examples (logits 1.59, 1.75, 1.54) but not on the label-1 example at 9.03. Lowering it to 0.3 (any value up to 0.63 fixes all five) turns those three logits negative."}

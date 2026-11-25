@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [33], "value": -1.0}], "rationale": "W2[33] is -2.65, the most negative output weight, and is active on the three label-1 examples that sit just below zero (-0.08, -0.51, -0.11) as well as one label-0 example at -5.09. Raising it to -1.0 (feasible range -2.39 to 8.19) lifts the label-1 logits above zero while the label-0 logits stay negative."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [1], "value": -2.2}], "rationale": "W2[1] = -21.96 is an extreme outlier (next most negative is -4.4) and makes label-1 examples 2 and 3 hugely negative. Rescaled to -2.2, roughly one tenth with the same sign, which fixes all five examples."}

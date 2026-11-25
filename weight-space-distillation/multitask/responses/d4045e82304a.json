@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [33], "value": -0.9}], "rationale": "W2[33] = -4.57 is far larger in magnitude than any other output weight (the next is -2.0) and pushes label-1 examples 0, 1 and 4 negative. Rescaled to -0.9, same sign and in range, which makes all five examples correct."}

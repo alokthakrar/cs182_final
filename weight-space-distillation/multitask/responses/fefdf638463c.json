@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [74], "value": 1.2}], "rationale": "W2[74] = 12.11 is 8.8 standard deviations above the other output weights (sd 1.37) and unit 74 is active on the three negatives that are predicted positive (logits 4.0, 4.0, 0.98). Values below 7.8 fix all five examples; I selected 1.2, about a tenth of the corrupted weight, in line with the layer scale."}

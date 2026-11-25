@@ -1,0 +1,682 @@
+[
+ {
+  "method": "no edit",
+  "cases": 253,
+  "all": {
+   "recovery": [
+    0,
+    20178
+   ],
+   "preservation": [
+    111342,
+    111342
+   ],
+   "accuracy": [
+    111342,
+    131520
+   ],
+   "cases": 253
+  },
+  "seen rules": {
+   "recovery": [
+    0,
+    9887
+   ],
+   "preservation": [
+    53689,
+    53689
+   ],
+   "accuracy": [
+    53689,
+    63576
+   ],
+   "cases": 125
+  },
+  "held-out rules": {
+   "recovery": [
+    0,
+    10291
+   ],
+   "preservation": [
+    57653,
+    57653
+   ],
+   "accuracy": [
+    57653,
+    67944
+   ],
+   "cases": 128
+  },
+  "gaussian": {
+   "recovery": [
+    0,
+    11028
+   ],
+   "preservation": [
+    43836,
+    43836
+   ],
+   "accuracy": [
+    43836,
+    54864
+   ],
+   "cases": 126
+  },
+  "swap": {
+   "recovery": [
+    0,
+    6678
+   ],
+   "preservation": [
+    44442,
+    44442
+   ],
+   "accuracy": [
+    44442,
+    51120
+   ],
+   "cases": 95
+  },
+  "blackout": {
+   "recovery": [
+    0,
+    2472
+   ],
+   "preservation": [
+    23064,
+    23064
+   ],
+   "accuracy": [
+    23064,
+    25536
+   ],
+   "cases": 32
+  }
+ },
+ {
+  "method": "AdamW",
+  "cases": 253,
+  "all": {
+   "recovery": [
+    18669,
+    20178
+   ],
+   "preservation": [
+    81069,
+    111342
+   ],
+   "accuracy": [
+    99738,
+    131520
+   ],
+   "cases": 253
+  },
+  "seen rules": {
+   "recovery": [
+    9340,
+    9887
+   ],
+   "preservation": [
+    36553,
+    53689
+   ],
+   "accuracy": [
+    45893,
+    63576
+   ],
+   "cases": 125
+  },
+  "held-out rules": {
+   "recovery": [
+    9329,
+    10291
+   ],
+   "preservation": [
+    44516,
+    57653
+   ],
+   "accuracy": [
+    53845,
+    67944
+   ],
+   "cases": 128
+  },
+  "gaussian": {
+   "recovery": [
+    10351,
+    11028
+   ],
+   "preservation": [
+    29834,
+    43836
+   ],
+   "accuracy": [
+    40185,
+    54864
+   ],
+   "cases": 126
+  },
+  "swap": {
+   "recovery": [
+    5965,
+    6678
+   ],
+   "preservation": [
+    33764,
+    44442
+   ],
+   "accuracy": [
+    39729,
+    51120
+   ],
+   "cases": 95
+  },
+  "blackout": {
+   "recovery": [
+    2353,
+    2472
+   ],
+   "preservation": [
+    17471,
+    23064
+   ],
+   "accuracy": [
+    19824,
+    25536
+   ],
+   "cases": 32
+  }
+ },
+ {
+  "method": "oracle",
+  "cases": 253,
+  "valid": 253,
+  "qualified": 253,
+  "all": {
+   "recovery": [
+    20178,
+    20178
+   ],
+   "preservation": [
+    111342,
+    111342
+   ],
+   "accuracy": [
+    131520,
+    131520
+   ],
+   "cases": 253
+  },
+  "seen rules": {
+   "recovery": [
+    9887,
+    9887
+   ],
+   "preservation": [
+    53689,
+    53689
+   ],
+   "accuracy": [
+    63576,
+    63576
+   ],
+   "cases": 125
+  },
+  "held-out rules": {
+   "recovery": [
+    10291,
+    10291
+   ],
+   "preservation": [
+    57653,
+    57653
+   ],
+   "accuracy": [
+    67944,
+    67944
+   ],
+   "cases": 128
+  },
+  "gaussian": {
+   "recovery": [
+    11028,
+    11028
+   ],
+   "preservation": [
+    43836,
+    43836
+   ],
+   "accuracy": [
+    54864,
+    54864
+   ],
+   "cases": 126
+  },
+  "swap": {
+   "recovery": [
+    6678,
+    6678
+   ],
+   "preservation": [
+    44442,
+    44442
+   ],
+   "accuracy": [
+    51120,
+    51120
+   ],
+   "cases": 95
+  },
+  "blackout": {
+   "recovery": [
+    2472,
+    2472
+   ],
+   "preservation": [
+    23064,
+    23064
+   ],
+   "accuracy": [
+    25536,
+    25536
+   ],
+   "cases": 32
+  }
+ },
+ {
+  "method": "base",
+  "cases": 253,
+  "valid": 167,
+  "qualified": 39,
+  "hits_fault": 38,
+  "copies_example": 71,
+  "edits": 582,
+  "all": {
+   "recovery": [
+    3808,
+    20178
+   ],
+   "preservation": [
+    109965,
+    111342
+   ],
+   "accuracy": [
+    113773,
+    131520
+   ],
+   "cases": 253
+  },
+  "seen rules": {
+   "recovery": [
+    2213,
+    9887
+   ],
+   "preservation": [
+    52678,
+    53689
+   ],
+   "accuracy": [
+    54891,
+    63576
+   ],
+   "cases": 125
+  },
+  "held-out rules": {
+   "recovery": [
+    1595,
+    10291
+   ],
+   "preservation": [
+    57287,
+    57653
+   ],
+   "accuracy": [
+    58882,
+    67944
+   ],
+   "cases": 128
+  },
+  "gaussian": {
+   "recovery": [
+    2242,
+    11028
+   ],
+   "preservation": [
+    43314,
+    43836
+   ],
+   "accuracy": [
+    45556,
+    54864
+   ],
+   "cases": 126
+  },
+  "swap": {
+   "recovery": [
+    1302,
+    6678
+   ],
+   "preservation": [
+    43711,
+    44442
+   ],
+   "accuracy": [
+    45013,
+    51120
+   ],
+   "cases": 95
+  },
+  "blackout": {
+   "recovery": [
+    264,
+    2472
+   ],
+   "preservation": [
+    22940,
+    23064
+   ],
+   "accuracy": [
+    23204,
+    25536
+   ],
+   "cases": 32
+  }
+ },
+ {
+  "method": "sft-sonnet",
+  "cases": 253,
+  "valid": 249,
+  "qualified": 92,
+  "hits_fault": 110,
+  "copies_example": 1,
+  "edits": 281,
+  "all": {
+   "recovery": [
+    6465,
+    20178
+   ],
+   "preservation": [
+    110569,
+    111342
+   ],
+   "accuracy": [
+    117034,
+    131520
+   ],
+   "cases": 253
+  },
+  "seen rules": {
+   "recovery": [
+    2867,
+    9887
+   ],
+   "preservation": [
+    53376,
+    53689
+   ],
+   "accuracy": [
+    56243,
+    63576
+   ],
+   "cases": 125
+  },
+  "held-out rules": {
+   "recovery": [
+    3598,
+    10291
+   ],
+   "preservation": [
+    57193,
+    57653
+   ],
+   "accuracy": [
+    60791,
+    67944
+   ],
+   "cases": 128
+  },
+  "gaussian": {
+   "recovery": [
+    4507,
+    11028
+   ],
+   "preservation": [
+    43505,
+    43836
+   ],
+   "accuracy": [
+    48012,
+    54864
+   ],
+   "cases": 126
+  },
+  "swap": {
+   "recovery": [
+    1321,
+    6678
+   ],
+   "preservation": [
+    44226,
+    44442
+   ],
+   "accuracy": [
+    45547,
+    51120
+   ],
+   "cases": 95
+  },
+  "blackout": {
+   "recovery": [
+    637,
+    2472
+   ],
+   "preservation": [
+    22838,
+    23064
+   ],
+   "accuracy": [
+    23475,
+    25536
+   ],
+   "cases": 32
+  }
+ },
+ {
+  "method": "sft-sonnet-bo4",
+  "cases": 253,
+  "valid": 253,
+  "qualified": 128,
+  "hits_fault": 127,
+  "copies_example": 1,
+  "edits": 283,
+  "all": {
+   "recovery": [
+    10320,
+    20178
+   ],
+   "preservation": [
+    110892,
+    111342
+   ],
+   "accuracy": [
+    121212,
+    131520
+   ],
+   "cases": 253
+  },
+  "seen rules": {
+   "recovery": [
+    4564,
+    9887
+   ],
+   "preservation": [
+    53442,
+    53689
+   ],
+   "accuracy": [
+    58006,
+    63576
+   ],
+   "cases": 125
+  },
+  "held-out rules": {
+   "recovery": [
+    5756,
+    10291
+   ],
+   "preservation": [
+    57450,
+    57653
+   ],
+   "accuracy": [
+    63206,
+    67944
+   ],
+   "cases": 128
+  },
+  "gaussian": {
+   "recovery": [
+    6753,
+    11028
+   ],
+   "preservation": [
+    43630,
+    43836
+   ],
+   "accuracy": [
+    50383,
+    54864
+   ],
+   "cases": 126
+  },
+  "swap": {
+   "recovery": [
+    2125,
+    6678
+   ],
+   "preservation": [
+    44268,
+    44442
+   ],
+   "accuracy": [
+    46393,
+    51120
+   ],
+   "cases": 95
+  },
+  "blackout": {
+   "recovery": [
+    1442,
+    2472
+   ],
+   "preservation": [
+    22994,
+    23064
+   ],
+   "accuracy": [
+    24436,
+    25536
+   ],
+   "cases": 32
+  }
+ },
+ {
+  "method": "sft-oracle",
+  "cases": 253,
+  "valid": 246,
+  "qualified": 107,
+  "hits_fault": 132,
+  "copies_example": 0,
+  "edits": 424,
+  "all": {
+   "recovery": [
+    7032,
+    20178
+   ],
+   "preservation": [
+    108091,
+    111342
+   ],
+   "accuracy": [
+    115123,
+    131520
+   ],
+   "cases": 253
+  },
+  "seen rules": {
+   "recovery": [
+    3161,
+    9887
+   ],
+   "preservation": [
+    51714,
+    53689
+   ],
+   "accuracy": [
+    54875,
+    63576
+   ],
+   "cases": 125
+  },
+  "held-out rules": {
+   "recovery": [
+    3871,
+    10291
+   ],
+   "preservation": [
+    56377,
+    57653
+   ],
+   "accuracy": [
+    60248,
+    67944
+   ],
+   "cases": 128
+  },
+  "gaussian": {
+   "recovery": [
+    4395,
+    11028
+   ],
+   "preservation": [
+    42454,
+    43836
+   ],
+   "accuracy": [
+    46849,
+    54864
+   ],
+   "cases": 126
+  },
+  "swap": {
+   "recovery": [
+    2205,
+    6678
+   ],
+   "preservation": [
+    43427,
+    44442
+   ],
+   "accuracy": [
+    45632,
+    51120
+   ],
+   "cases": 95
+  },
+  "blackout": {
+   "recovery": [
+    432,
+    2472
+   ],
+   "preservation": [
+    22210,
+    23064
+   ],
+   "accuracy": [
+    22642,
+    25536
+   ],
+   "cases": 32
+  }
+ }
+]

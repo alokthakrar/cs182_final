@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [75], "value": -2.346}], "rationale": "Label-0 examples 1, 2 and 3 were wrongly positive (+1.14, +7.11, +2.07) while example 4 (label 1) was +20.2. W2[75]=+2.35 is a large positive weight in a layer whose mean is -0.63, and the feasible range for this weight is (-4.9, -0.19), so I flipped it to -2.35, which makes all five correct."}

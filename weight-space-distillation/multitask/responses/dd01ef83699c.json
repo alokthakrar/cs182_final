@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [2], "value": 2.17}], "rationale": "W2[2]=21.68 is an extreme output weight (others std about 1.8) and example 1 (label 0) is predicted positive with logit 9.53. Dividing by 10 to 2.17 puts it in the normal range and makes all five examples correct."}

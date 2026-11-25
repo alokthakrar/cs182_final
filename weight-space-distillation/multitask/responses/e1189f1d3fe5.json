@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [33], "value": -1.3}], "rationale": "W2[33]=-3.37 is the most extreme output weight (others range -1.3 to 1.26) and unit 33 is strongly active (h 1.3 to 4.8) on all examples, driving label-1 examples 1,2,3 negative (-1.3,-2.4,-4.6). Any value above about -1.9 fixes all five; I chose -1.3, the lower end of the normal range."}

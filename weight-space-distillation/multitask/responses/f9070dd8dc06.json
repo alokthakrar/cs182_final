@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [4], "value": 0.987}], "rationale": "W2[4]=9.87 is a 5.6-sigma outlier in W2 and the label-0 examples 0, 1, 2 have positive logits 4.78, 1.28, 1.15 while the label-1 example 3 (25.6) and label-0 example 4 are fine. Dividing it by ten to 0.987 gives an ordinary weight and lies inside the range (-1.25 to 4) that makes all five correct."}

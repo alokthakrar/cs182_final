@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [42], "value": 1.4}], "rationale": "W2[42]=-13.91 is the extreme outlier (about 9 robust sigmas; typical magnitudes are 1 to 2) and examples 0, 3, 4 (label 1) have logits around -24. Replacing it with a typical positive weight 1.4, inside the feasible range (-4.2, inf), makes all five correct."}

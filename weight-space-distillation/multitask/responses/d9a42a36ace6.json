@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [43], "value": -3.0}], "rationale": "W2[43]=-9.84 is a 7.8-sigma outlier (others lie in [-2,1.2]) and unit 43 is active on all five examples (h 0.8 to 1.4), making examples 0 and 3 (label 1) and 2 (label 1) negative. Any value above about -4.35 fixes all five; I chose -3.0 for margin."}

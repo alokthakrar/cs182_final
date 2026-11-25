@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [7], "value": 2.45}], "rationale": "W2[7]=24.49 is about 12 standard deviations from the other output weights (std about 2), and the two label-0 examples 0 and 3 are wrongly predicted 1 with logits 0.34 and 0.00. Dividing it by 10 to 2.45 restores a normal scale and makes all five examples correct."}

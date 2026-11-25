@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [94], "value": -1.0}], "rationale": "W2[94]=-2.64 is the most negative output weight (std 1.04) and the misclassified label-1 examples 0,2,3 have logits only -0.2,-1.3,-1.2, so a moderate weakening of one strongly negative contributor fixes them. Any value from -2.03 up to 3.48 fixes all five; I chose -1.0 for margin."}

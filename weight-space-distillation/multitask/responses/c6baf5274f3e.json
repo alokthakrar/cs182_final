@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [4], "value": 1.4}], "rationale": "W2[4] = 13.96 is by far the largest output weight (rest sd about 1.2) and unit 4 is active on all five examples, which pushes the three y=0 examples to wrong positive logits 1.1, 1.0 and 3.4. Rescaling to 1.4 gives roughly -7.8, -8.9 and -7.5 for them while the y=1 examples stay positive (about 24 and 11)."}

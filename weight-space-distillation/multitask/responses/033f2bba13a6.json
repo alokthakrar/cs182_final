@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [92], "value": 2.5}], "rationale": "Example 3 (label 1) has logit -1.59 while the other positives are positive; unit 92 has the most extreme output weight W2[92]=-2.5 (about -2.7 robust sigmas, typical negatives near -0.7). Flipping it to +2.5 lifts all positives (min margin about 8.5) and keeps the negative example at a very negative logit."}

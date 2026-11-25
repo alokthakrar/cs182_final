@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [34], "value": 1.1}], "rationale": "Output weight W2[34]=11.04 is an outlier (others have std about 1.2) and label-0 examples 0, 2, 3 are wrongly predicted positive with logits 1.57, 1.21, 4.61. Scaling it by 1/10 to 1.1 is in the typical range and fixes all five examples."}

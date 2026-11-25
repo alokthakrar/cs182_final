@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [15], "value": 1.862}], "rationale": "Label-1 example 1 was wrongly negative at -0.54, all other examples were correct. W2[15]=-1.86 is the largest-magnitude negative output weight (std 0.74), and flipping it to +1.86 lies inside its feasible range (-1.5, 7.0) and lifts example 1 above zero without breaking the rest."}

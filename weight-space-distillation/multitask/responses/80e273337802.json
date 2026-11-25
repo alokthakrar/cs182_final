@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [26], "value": -0.766}], "rationale": "Output weight W2[26]=-7.66 is a 5.9-sigma outlier (std 1.28, next largest magnitude 2.07), and label-1 examples 2, 3 and 4 had logits -22.2, -4.1 and -2.2. Dividing by ten gives -0.766, a normal-sized weight above the required threshold of -1.03, which makes all five examples correct."}

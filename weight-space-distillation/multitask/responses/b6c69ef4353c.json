@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [23], "value": 0.8}], "rationale": "W2[23]=8.72 is an extreme output weight (robust z 12) compared with the other units, and examples 1, 2 and 3 (label 0) have positive logits 7.6, 1.7 and 5.2. Setting it to 0.8, a typical positive output weight, makes these negative (feasible values are below about 4.7) while example 0 and 4 stay correct."}

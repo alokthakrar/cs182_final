@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [10], "value": 0.5}], "rationale": "W2[10]=13.92 is about 17 robust sigmas above the rest (typical positives about 0.3) and examples 2, 3, 4 (label 0) have positive logits 2.55, 2.58, 2.21. Setting W2[10]=0.5 lies inside the feasible interval (-13.1, 10.3) that makes all five correct including the strongly positive example 1."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [88], "value": 1.854}], "rationale": "Label-1 examples 2, 3 and 4 had logits -3.9, -3.6 and -0.85 while the label-0 example was at -10.8. W2[88]=-1.85 is the most extreme output weight (2.1 sigma, std 0.84) and flipping it to +1.85 lies in its feasible range (-0.19, 12.2), correcting all five examples."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [51], "value": 2.91}], "rationale": "Label-1 examples 1, 2, 3 are predicted negative (logits -0.81, -9.06, -9.71) and unit 51 carries a large negative output weight -2.91; flipping the sign to +2.91 (needs above -0.13) fixes all three without breaking the label-0 ones."}

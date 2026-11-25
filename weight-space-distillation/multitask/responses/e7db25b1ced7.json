@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [8], "value": -1.0}], "rationale": "W2[8]=-15.09 is an extreme outlier (robust z -21) and examples 0, 1 and 4 (label 1) have logits -0.3, -0.5 and -6.6, pushed down by this unit. Setting it to -1.0, a normal-sized negative output weight, raises those logits above zero while example 2 (label 0, logit -19) stays negative."}

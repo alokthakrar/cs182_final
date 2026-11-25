@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [60], "value": 0.7}], "rationale": "All label-1 examples (1, 3, 4) have negative logits (-4.8, -1.6, -3.3) while label-0 ones are fine, and W2[60] = -1.81 is the most negative output weight. Replacing it with +0.7, in line with the largest positive weights (about 0.8), makes all five examples correct."}

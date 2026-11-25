@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [34], "value": 1.65}], "rationale": "W2[34]=-1.65 is the most negative output weight (z=-2.2, sd 0.66) and the label-1 examples 0, 1 and 2 have small negative logits -0.77, -1.07 and -0.73 while example 3 (label 0) is at -9.1. Flipping it to +1.65 lifts the three class-1 examples to about +8 and leaves example 3 negative at -3.5."}

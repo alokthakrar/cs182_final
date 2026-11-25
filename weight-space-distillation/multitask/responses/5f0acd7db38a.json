@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [15], "value": -1.3}], "rationale": "Unit 15 has W2 = -10.38 together with an unusual bias of -2.35, so the logit for the label-1 examples 0 is pushed to -14.1 while others remain correct. I rescaled W2[15] to -1.3, same sign and in the normal range, which makes all five examples correct."}

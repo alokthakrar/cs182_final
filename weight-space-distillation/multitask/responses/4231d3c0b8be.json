@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [19], "value": 1.43}], "rationale": "W2[19]=14.33 is far outside the other output weights (largest other magnitude is 2.06) and makes examples 1, 3 and 4 (label 0) positive at logits 0.06, 3.9 and 9.0. Scaling it down to 1.43, one tenth of the anomalous value, falls in the interval (-9.76, 7.34) that fixes all five examples."}

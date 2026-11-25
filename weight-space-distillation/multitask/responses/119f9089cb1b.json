@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [65], "value": -0.65}], "rationale": "Unit 65 has W2=-6.46, by far the largest-magnitude output weight (others std 0.91), and it is active on every example, driving the label-1 examples 1, 3, 4 to logits -2.64, -5.66, -2.73. Scaling it by 1/10 to -0.65 (any value above about -2.97 works) makes all five correct."}

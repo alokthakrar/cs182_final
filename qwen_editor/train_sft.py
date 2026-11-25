@@ -1,6 +1,7 @@
 """LoRA SFT of a Qwen editor on verified prompt-response pairs.
 
-Input is JSONL from `score.py --write-sft`: {"case_id", "prompt", "response"}.
+Input is JSONL from `score.py --write-sft` ({"case_id", "prompt", "response"}) or
+the chat rows in weight-space-distillation/multitask/outputs/train.jsonl.
 Loss is on the response tokens only. The adapter, tokenizer and a run record
 are saved to --out.
 
@@ -23,11 +24,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from core import read_jsonl  # noqa: E402
 
 
+def as_pair(row):
+    """Accept score.py pairs or multitask/score.py chat rows ({"id", "messages": [user, assistant]})."""
+    if "messages" in row:
+        user, assistant = row["messages"]
+        assert user["role"] == "user" and assistant["role"] == "assistant"
+        return {"case_id": row["id"], "prompt": user["content"], "response": assistant["content"]}
+    return row
+
+
 def to_dataset(paths):
     # Thinking stays off: the teacher's patches carry no reasoning, and in thinking
     # mode Qwen3.5's template renders the prompt differently alone than with an
     # answer after it, so loss would land on a stray </think> (tests/test_model_slow.py).
-    rows = [row for path in paths for row in read_jsonl(path)]
+    rows = [as_pair(row) for path in paths for row in read_jsonl(path)]
     return rows, Dataset.from_list([
         {
             "prompt": [{"role": "user", "content": row["prompt"]}],

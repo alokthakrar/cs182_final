@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [23], "value": 2.3}], "rationale": "All logits are too low: positives 1, 3, 4 have -3.61, -7.26, -3.63 and negatives are -8 to -30. Unit 23 has W2[23]=-2.3; flipping it to +2.3 (inside the feasible range -0.16 to 35) lifts the positives by a large margin about 8 while keeping negatives negative."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [17], "value": 0.4}], "rationale": "Unit 17 has the most negative output weight (-2.39) and is active at 2.4 to 5.5 on the examples, which pulls the three y=1 examples to logits -1.6, -1.2 and -2.65; any W2[17] above -1.56 fixes all five. I set 0.4, which lifts those to about +6.3, +9.9 and +6.3 while the y=0 example drops to about -12.6."}

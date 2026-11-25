@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [34], "value": 1.0}], "rationale": "W2[34]=13.03 is about 15 robust sigmas above all other output weights, and examples 1, 2, 3 (label 0) have positive logits 5.04, 0.22, 12.32. Setting W2[34]=1.0 lies inside the feasible interval (-9.6, 5.4) and makes all five correct."}

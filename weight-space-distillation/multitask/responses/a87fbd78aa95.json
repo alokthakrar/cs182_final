@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [100], "value": -0.8}], "rationale": "W2[100] is exactly 0.0 while unit 100 is strongly active (about 6) on all examples, so it is missing a contribution; label-0 examples 0, 1 and 4 have small positive logits (0.19, 1.18, 0.69). A negative output weight of -0.8 pulls these below zero without flipping label-1 example 3 (logit 12.8)."}

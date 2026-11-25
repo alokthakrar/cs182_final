@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [25], "value": 0.985}], "rationale": "W2[25]=9.85 is an outlier (other output weights sd 1.3, next largest about 2.1) on a unit that is strongly active on every example (h 0.6 to 4.7), so it inflates the logits of the wrong y=0 examples 1, 2 and 3. Any value in -8.4 to 3.5 corrects all five; I chose 0.985, one tenth of the anomalous value."}
