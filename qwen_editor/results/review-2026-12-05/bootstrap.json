@@ -1,0 +1,623 @@
+{
+ "cases": 253,
+ "networks": 126,
+ "draws": 10000,
+ "methods": [
+  {
+   "method": "No edit",
+   "recovery": {
+    "value": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "preservation": {
+    "value": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "accuracy": {
+    "value": 0.8465784671532847,
+    "lo": 0.8373552781961842,
+    "hi": 0.8552143464010132
+   },
+   "case_accuracy": {
+    "value": 0.8444602272727273,
+    "lo": 0.835436245042277,
+    "hi": 0.8527328956053912
+   }
+  },
+  {
+   "method": "AdamW, pilot settings",
+   "recovery": {
+    "value": 0.9252155813261969,
+    "lo": 0.9043489394231493,
+    "hi": 0.9447425479224745
+   },
+   "preservation": {
+    "value": 0.7281079915934687,
+    "lo": 0.7017613214230372,
+    "hi": 0.7530038767580423
+   },
+   "accuracy": {
+    "value": 0.7583485401459854,
+    "lo": 0.7384360205738735,
+    "hi": 0.7774754251512775
+   },
+   "case_accuracy": {
+    "value": 0.7606739953886692,
+    "lo": 0.7466377887097029,
+    "hi": 0.7745172188651431
+   }
+  },
+  {
+   "method": "AdamW, tuned, all weights",
+   "recovery": {
+    "value": 0.7820894043017147,
+    "lo": 0.7471970615274225,
+    "hi": 0.8177001479100617
+   },
+   "preservation": {
+    "value": 0.9789926532665122,
+    "lo": 0.9709760668818855,
+    "hi": 0.9854158074041529
+   },
+   "accuracy": {
+    "value": 0.9487834549878346,
+    "lo": 0.9387077693876685,
+    "hi": 0.95809492892854
+   },
+   "case_accuracy": {
+    "value": 0.951563014657444,
+    "lo": 0.9443904585040988,
+    "hi": 0.9584276125814911
+   }
+  },
+  {
+   "method": "AdamW, tuned, output layer",
+   "recovery": {
+    "value": 0.808405193775399,
+    "lo": 0.7705708141099578,
+    "hi": 0.8479947255296398
+   },
+   "preservation": {
+    "value": 0.9704424206498895,
+    "lo": 0.9608491788780643,
+    "hi": 0.9788983414317785
+   },
+   "accuracy": {
+    "value": 0.9455824209245742,
+    "lo": 0.9342265077175491,
+    "hi": 0.956501530574153
+   },
+   "case_accuracy": {
+    "value": 0.9515552947957838,
+    "lo": 0.9438202665898907,
+    "hi": 0.9591672723609395
+   }
+  },
+  {
+   "method": "AdamW, tuned, 6 weights",
+   "recovery": {
+    "value": 0.3247596392110219,
+    "lo": 0.27199386645891777,
+    "hi": 0.38380044079000947
+   },
+   "preservation": {
+    "value": 0.9858094878841767,
+    "lo": 0.9803517672174468,
+    "hi": 0.9905808850095984
+   },
+   "accuracy": {
+    "value": 0.884390206812652,
+    "lo": 0.8715836431494276,
+    "hi": 0.8967760885828199
+   },
+   "case_accuracy": {
+    "value": 0.8880620059288538,
+    "lo": 0.8781831673710053,
+    "hi": 0.8975844532221703
+   }
+  },
+  {
+   "method": "Heuristic: reset outlier",
+   "recovery": {
+    "value": 0.7437307959163445,
+    "lo": 0.6777866475852867,
+    "hi": 0.8093331288622183
+   },
+   "preservation": {
+    "value": 0.9910635699017442,
+    "lo": 0.9850193114136226,
+    "hi": 0.9961731077682286
+   },
+   "accuracy": {
+    "value": 0.953117396593674,
+    "lo": 0.9411126717975025,
+    "hi": 0.9648693127736532
+   },
+   "case_accuracy": {
+    "value": 0.9611613759881423,
+    "lo": 0.9532002512227121,
+    "hi": 0.968999340878029
+   }
+  },
+  {
+   "method": "Search: reset or swap",
+   "recovery": {
+    "value": 0.9006343542472,
+    "lo": 0.868035033325881,
+    "hi": 0.9293172779370316
+   },
+   "preservation": {
+    "value": 0.9943687018375815,
+    "lo": 0.98870825634166,
+    "hi": 0.998451964618893
+   },
+   "accuracy": {
+    "value": 0.9799878345498784,
+    "lo": 0.9737960773074784,
+    "hi": 0.9857784733332545
+   },
+   "case_accuracy": {
+    "value": 0.9817759799077734,
+    "lo": 0.9770401850218413,
+    "hi": 0.986072853492406
+   }
+  },
+  {
+   "method": "Qwen3.5-4B, before training",
+   "recovery": {
+    "value": 0.1887203885419764,
+    "lo": 0.11943899456915646,
+    "hi": 0.2611488806489121
+   },
+   "preservation": {
+    "value": 0.9876326992509565,
+    "lo": 0.9724445492239504,
+    "hi": 0.9956239877798856
+   },
+   "accuracy": {
+    "value": 0.8650623479318735,
+    "lo": 0.8508995361846093,
+    "hi": 0.8778008900717417
+   },
+   "case_accuracy": {
+    "value": 0.8680109519104083,
+    "lo": 0.857074916177359,
+    "hi": 0.8782331343152138
+   }
+  },
+  {
+   "method": "Qwen, SFT on Sonnet patches",
+   "recovery": {
+    "value": 0.32039845376152243,
+    "lo": 0.24861238815334188,
+    "hi": 0.3933278288796657
+   },
+   "preservation": {
+    "value": 0.9930574266673852,
+    "lo": 0.9900889746217629,
+    "hi": 0.9958171946776045
+   },
+   "accuracy": {
+    "value": 0.8898570559610706,
+    "lo": 0.8797085200215102,
+    "hi": 0.9008265937828234
+   },
+   "case_accuracy": {
+    "value": 0.905848567193676,
+    "lo": 0.8955847276946397,
+    "hi": 0.9162354153338461
+   }
+  },
+  {
+   "method": "Qwen, SFT, best of 4",
+   "recovery": {
+    "value": 0.5114481118049361,
+    "lo": 0.42256267918320517,
+    "hi": 0.6000351866041822
+   },
+   "preservation": {
+    "value": 0.995958398448025,
+    "lo": 0.9941715978447409,
+    "hi": 0.9975538562801919
+   },
+   "accuracy": {
+    "value": 0.9216240875912409,
+    "lo": 0.9096358881059107,
+    "hi": 0.9339603845672382
+   },
+   "case_accuracy": {
+    "value": 0.9311774333003953,
+    "lo": 0.9215438668756618,
+    "hi": 0.9409545274821991
+   }
+  },
+  {
+   "method": "Qwen, SFT on oracle patches",
+   "recovery": {
+    "value": 0.34849836455545646,
+    "lo": 0.26798344001393176,
+    "hi": 0.4385728220285051
+   },
+   "preservation": {
+    "value": 0.9708016741211762,
+    "lo": 0.9617342634635756,
+    "hi": 0.9790130148599555
+   },
+   "accuracy": {
+    "value": 0.8753269464720195,
+    "lo": 0.8597821194499208,
+    "hi": 0.891173591418319
+   },
+   "case_accuracy": {
+    "value": 0.9004652503293807,
+    "lo": 0.8871576685003038,
+    "hi": 0.9130919935861187
+   }
+  },
+  {
+   "method": "Oracle patch",
+   "recovery": {
+    "value": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "preservation": {
+    "value": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "accuracy": {
+    "value": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "case_accuracy": {
+    "value": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   }
+  }
+ ],
+ "differences": [
+  {
+   "a": "Qwen, SFT on Sonnet patches",
+   "b": "Qwen3.5-4B, before training",
+   "accuracy": {
+    "value": 0.024794708029197032,
+    "lo": 0.010033990079527355,
+    "hi": 0.04128119546922934
+   },
+   "case_accuracy": {
+    "value": 0.03783761528326768,
+    "lo": 0.026288281756830047,
+    "hi": 0.04997296380350056
+   },
+   "cases_better": 120,
+   "cases_worse": 67
+  },
+  {
+   "a": "Qwen, SFT, best of 4",
+   "b": "Qwen, SFT on Sonnet patches",
+   "accuracy": {
+    "value": 0.03176703163017036,
+    "lo": 0.02190566099826247,
+    "hi": 0.04282998648916134
+   },
+   "case_accuracy": {
+    "value": 0.02532886610671925,
+    "lo": 0.018082652122914784,
+    "hi": 0.03289531599483817
+   },
+   "cases_better": 96,
+   "cases_worse": 32
+  },
+  {
+   "a": "Qwen, SFT on oracle patches",
+   "b": "Qwen, SFT on Sonnet patches",
+   "accuracy": {
+    "value": -0.01453010948905109,
+    "lo": -0.02950071501044573,
+    "hi": 0.00012658099980137358
+   },
+   "case_accuracy": {
+    "value": -0.005383316864295273,
+    "lo": -0.014880488509241016,
+    "hi": 0.004171322113721054
+   },
+   "cases_better": 71,
+   "cases_worse": 86
+  },
+  {
+   "a": "AdamW, tuned, all weights",
+   "b": "Qwen, SFT, best of 4",
+   "accuracy": {
+    "value": 0.027159367396593637,
+    "lo": 0.011064929627115291,
+    "hi": 0.04254801593763429
+   },
+   "case_accuracy": {
+    "value": 0.02038558135704871,
+    "lo": 0.00986357597591684,
+    "hi": 0.031042236968913634
+   },
+   "cases_better": 123,
+   "cases_worse": 102
+  },
+  {
+   "a": "AdamW, tuned, 6 weights",
+   "b": "Qwen, SFT, best of 4",
+   "accuracy": {
+    "value": -0.03723388077858891,
+    "lo": -0.05627447546294787,
+    "hi": -0.019493442862962243
+   },
+   "case_accuracy": {
+    "value": -0.043115427371541504,
+    "lo": -0.05577523262224257,
+    "hi": -0.030766131400330757
+   },
+   "cases_better": 80,
+   "cases_worse": 155
+  },
+  {
+   "a": "Heuristic: reset outlier",
+   "b": "Qwen, SFT, best of 4",
+   "accuracy": {
+    "value": 0.03149330900243308,
+    "lo": 0.01691538657834266,
+    "hi": 0.04557534323038922
+   },
+   "case_accuracy": {
+    "value": 0.029983942687747067,
+    "lo": 0.019098829493285917,
+    "hi": 0.041205032002476244
+   },
+   "cases_better": 97,
+   "cases_worse": 55
+  },
+  {
+   "a": "Search: reset or swap",
+   "b": "Qwen, SFT, best of 4",
+   "accuracy": {
+    "value": 0.05836374695863744,
+    "lo": 0.044841221602111486,
+    "hi": 0.0720294700257882
+   },
+   "case_accuracy": {
+    "value": 0.05059854660737817,
+    "lo": 0.040379956201642864,
+    "hi": 0.06096869985663937
+   },
+   "cases_better": 130,
+   "cases_worse": 32
+  }
+ ],
+ "by_input_size": {
+  "6": {
+   "cases": 24,
+   "test_inputs_per_case": 24,
+   "pooled_accuracy": {
+    "No edit": 0.8298611111111112,
+    "AdamW, pilot settings": 0.8333333333333334,
+    "AdamW, tuned, all weights": 0.9496527777777778,
+    "AdamW, tuned, output layer": 0.9704861111111112,
+    "AdamW, tuned, 6 weights": 0.875,
+    "Heuristic: reset outlier": 0.9878472222222222,
+    "Search: reset or swap": 0.9739583333333334,
+    "Qwen3.5-4B, before training": 0.8715277777777778,
+    "Qwen, SFT on Sonnet patches": 0.9392361111111112,
+    "Qwen, SFT, best of 4": 0.9496527777777778,
+    "Qwen, SFT on oracle patches": 0.9444444444444444,
+    "Oracle patch": 1.0
+   },
+   "case_accuracy": {
+    "No edit": 0.8298611111111113,
+    "AdamW, pilot settings": 0.8333333333333334,
+    "AdamW, tuned, all weights": 0.9496527777777778,
+    "AdamW, tuned, output layer": 0.970486111111111,
+    "AdamW, tuned, 6 weights": 0.875,
+    "Heuristic: reset outlier": 0.9878472222222222,
+    "Search: reset or swap": 0.9739583333333335,
+    "Qwen3.5-4B, before training": 0.871527777777778,
+    "Qwen, SFT on Sonnet patches": 0.9392361111111112,
+    "Qwen, SFT, best of 4": 0.9496527777777778,
+    "Qwen, SFT on oracle patches": 0.9444444444444445,
+    "Oracle patch": 1.0
+   }
+  },
+  "7": {
+   "cases": 28,
+   "test_inputs_per_case": 48,
+   "pooled_accuracy": {
+    "No edit": 0.8385416666666666,
+    "AdamW, pilot settings": 0.7358630952380952,
+    "AdamW, tuned, all weights": 0.953125,
+    "AdamW, tuned, output layer": 0.9464285714285714,
+    "AdamW, tuned, 6 weights": 0.9122023809523809,
+    "Heuristic: reset outlier": 0.9657738095238095,
+    "Search: reset or swap": 0.9866071428571429,
+    "Qwen3.5-4B, before training": 0.8787202380952381,
+    "Qwen, SFT on Sonnet patches": 0.9412202380952381,
+    "Qwen, SFT, best of 4": 0.9494047619047619,
+    "Qwen, SFT on oracle patches": 0.9523809523809523,
+    "Oracle patch": 1.0
+   },
+   "case_accuracy": {
+    "No edit": 0.8385416666666667,
+    "AdamW, pilot settings": 0.7358630952380952,
+    "AdamW, tuned, all weights": 0.953125,
+    "AdamW, tuned, output layer": 0.9464285714285713,
+    "AdamW, tuned, 6 weights": 0.912202380952381,
+    "Heuristic: reset outlier": 0.9657738095238094,
+    "Search: reset or swap": 0.9866071428571429,
+    "Qwen3.5-4B, before training": 0.8787202380952381,
+    "Qwen, SFT on Sonnet patches": 0.9412202380952381,
+    "Qwen, SFT, best of 4": 0.9494047619047619,
+    "Qwen, SFT on oracle patches": 0.9523809523809523,
+    "Oracle patch": 1.0
+   }
+  },
+  "8": {
+   "cases": 32,
+   "test_inputs_per_case": 96,
+   "pooled_accuracy": {
+    "No edit": 0.8346354166666666,
+    "AdamW, pilot settings": 0.7727864583333334,
+    "AdamW, tuned, all weights": 0.9612630208333334,
+    "AdamW, tuned, output layer": 0.9700520833333334,
+    "AdamW, tuned, 6 weights": 0.8922526041666666,
+    "Heuristic: reset outlier": 0.9690755208333334,
+    "Search: reset or swap": 0.9820963541666666,
+    "Qwen3.5-4B, before training": 0.87109375,
+    "Qwen, SFT on Sonnet patches": 0.9368489583333334,
+    "Qwen, SFT, best of 4": 0.9514973958333334,
+    "Qwen, SFT on oracle patches": 0.9371744791666666,
+    "Oracle patch": 1.0
+   },
+   "case_accuracy": {
+    "No edit": 0.8346354166666665,
+    "AdamW, pilot settings": 0.7727864583333334,
+    "AdamW, tuned, all weights": 0.9612630208333333,
+    "AdamW, tuned, output layer": 0.9700520833333333,
+    "AdamW, tuned, 6 weights": 0.8922526041666667,
+    "Heuristic: reset outlier": 0.9690755208333333,
+    "Search: reset or swap": 0.9820963541666666,
+    "Qwen3.5-4B, before training": 0.8710937499999999,
+    "Qwen, SFT on Sonnet patches": 0.9368489583333333,
+    "Qwen, SFT, best of 4": 0.9514973958333333,
+    "Qwen, SFT on oracle patches": 0.9371744791666666,
+    "Oracle patch": 1.0
+   }
+  },
+  "9": {
+   "cases": 37,
+   "test_inputs_per_case": 192,
+   "pooled_accuracy": {
+    "No edit": 0.8460022522522522,
+    "AdamW, pilot settings": 0.7476069819819819,
+    "AdamW, tuned, all weights": 0.9590371621621622,
+    "AdamW, tuned, output layer": 0.9546734234234234,
+    "AdamW, tuned, 6 weights": 0.8911880630630631,
+    "Heuristic: reset outlier": 0.957911036036036,
+    "Search: reset or swap": 0.9876126126126126,
+    "Qwen3.5-4B, before training": 0.8574042792792793,
+    "Qwen, SFT on Sonnet patches": 0.8963963963963963,
+    "Qwen, SFT, best of 4": 0.9300394144144144,
+    "Qwen, SFT on oracle patches": 0.9037162162162162,
+    "Oracle patch": 1.0
+   },
+   "case_accuracy": {
+    "No edit": 0.8460022522522522,
+    "AdamW, pilot settings": 0.7476069819819816,
+    "AdamW, tuned, all weights": 0.9590371621621625,
+    "AdamW, tuned, output layer": 0.9546734234234233,
+    "AdamW, tuned, 6 weights": 0.8911880630630631,
+    "Heuristic: reset outlier": 0.9579110360360361,
+    "Search: reset or swap": 0.9876126126126126,
+    "Qwen3.5-4B, before training": 0.8574042792792792,
+    "Qwen, SFT on Sonnet patches": 0.8963963963963963,
+    "Qwen, SFT, best of 4": 0.9300394144144141,
+    "Qwen, SFT on oracle patches": 0.903716216216216,
+    "Oracle patch": 1.0
+   }
+  },
+  "10": {
+   "cases": 41,
+   "test_inputs_per_case": 384,
+   "pooled_accuracy": {
+    "No edit": 0.8516260162601627,
+    "AdamW, pilot settings": 0.7492378048780488,
+    "AdamW, tuned, all weights": 0.9448678861788617,
+    "AdamW, tuned, output layer": 0.9454395325203252,
+    "AdamW, tuned, 6 weights": 0.8844639227642277,
+    "Heuristic: reset outlier": 0.967162093495935,
+    "Search: reset or swap": 0.9824059959349594,
+    "Qwen3.5-4B, before training": 0.869410569105691,
+    "Qwen, SFT on Sonnet patches": 0.8865599593495935,
+    "Qwen, SFT, best of 4": 0.9197154471544715,
+    "Qwen, SFT on oracle patches": 0.8629954268292683,
+    "Oracle patch": 1.0
+   },
+   "case_accuracy": {
+    "No edit": 0.8516260162601623,
+    "AdamW, pilot settings": 0.7492378048780488,
+    "AdamW, tuned, all weights": 0.944867886178862,
+    "AdamW, tuned, output layer": 0.9454395325203248,
+    "AdamW, tuned, 6 weights": 0.8844639227642275,
+    "Heuristic: reset outlier": 0.9671620934959351,
+    "Search: reset or swap": 0.9824059959349594,
+    "Qwen3.5-4B, before training": 0.8694105691056909,
+    "Qwen, SFT on Sonnet patches": 0.8865599593495932,
+    "Qwen, SFT, best of 4": 0.9197154471544716,
+    "Qwen, SFT on oracle patches": 0.8629954268292683,
+    "Oracle patch": 1.0
+   }
+  },
+  "11": {
+   "cases": 47,
+   "test_inputs_per_case": 768,
+   "pooled_accuracy": {
+    "No edit": 0.8592918882978723,
+    "AdamW, pilot settings": 0.7422429078014184,
+    "AdamW, tuned, all weights": 0.9478889627659575,
+    "AdamW, tuned, output layer": 0.9402980939716312,
+    "AdamW, tuned, 6 weights": 0.8817597517730497,
+    "Heuristic: reset outlier": 0.9448415336879432,
+    "Search: reset or swap": 0.9812998670212766,
+    "Qwen3.5-4B, before training": 0.8717032358156028,
+    "Qwen, SFT on Sonnet patches": 0.8884086879432624,
+    "Qwen, SFT, best of 4": 0.9169991134751773,
+    "Qwen, SFT on oracle patches": 0.8856105939716312,
+    "Oracle patch": 1.0
+   },
+   "case_accuracy": {
+    "No edit": 0.8592918882978723,
+    "AdamW, pilot settings": 0.7422429078014182,
+    "AdamW, tuned, all weights": 0.9478889627659576,
+    "AdamW, tuned, output layer": 0.9402980939716313,
+    "AdamW, tuned, 6 weights": 0.8817597517730495,
+    "Heuristic: reset outlier": 0.9448415336879432,
+    "Search: reset or swap": 0.9812998670212767,
+    "Qwen3.5-4B, before training": 0.871703235815603,
+    "Qwen, SFT on Sonnet patches": 0.8884086879432621,
+    "Qwen, SFT, best of 4": 0.9169991134751774,
+    "Qwen, SFT on oracle patches": 0.8856105939716311,
+    "Oracle patch": 1.0
+   }
+  },
+  "12": {
+   "cases": 44,
+   "test_inputs_per_case": 1536,
+   "pooled_accuracy": {
+    "No edit": 0.8395182291666666,
+    "AdamW, pilot settings": 0.7693536931818182,
+    "AdamW, tuned, all weights": 0.948434540719697,
+    "AdamW, tuned, output layer": 0.9461410984848485,
+    "AdamW, tuned, 6 weights": 0.8842329545454546,
+    "Heuristic: reset outlier": 0.9524887547348485,
+    "Search: reset or swap": 0.9777462121212122,
+    "Qwen3.5-4B, before training": 0.8607066761363636,
+    "Qwen, SFT on Sonnet patches": 0.8871330492424242,
+    "Qwen, SFT, best of 4": 0.9215050899621212,
+    "Qwen, SFT on oracle patches": 0.8647904829545454,
+    "Oracle patch": 1.0
+   },
+   "case_accuracy": {
+    "No edit": 0.8395182291666665,
+    "AdamW, pilot settings": 0.7693536931818182,
+    "AdamW, tuned, all weights": 0.9484345407196971,
+    "AdamW, tuned, output layer": 0.9461410984848485,
+    "AdamW, tuned, 6 weights": 0.8842329545454546,
+    "Heuristic: reset outlier": 0.9524887547348485,
+    "Search: reset or swap": 0.9777462121212125,
+    "Qwen3.5-4B, before training": 0.8607066761363633,
+    "Qwen, SFT on Sonnet patches": 0.8871330492424242,
+    "Qwen, SFT, best of 4": 0.921505089962121,
+    "Qwen, SFT on oracle patches": 0.8647904829545453,
+    "Oracle patch": 1.0
+   }
+  }
+ }
+}
