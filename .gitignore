@@ -7,3 +7,4 @@ sft*/
 *.pyc
 weight-space-distillation/runs/
 weight-space-distillation/scored/
+weight-space-distillation/multitask_hard/

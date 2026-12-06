@@ -8,10 +8,17 @@ AdamW variants (settings chosen on the validation cases, never on test):
   *-fit       the same optimizer, stopped at the first step where all five examples are right
 
 Heuristic editors (they see only what the editor's prompt shows):
-  outlier     reset the output weight farthest from the median (robust z-score) to the median
-  search      try every single output weight reset to the median and every swap of two output
-              weights; keep the edit that classifies the most of the five examples correctly,
-              preferring fewer changed weights and then the smallest change; no edit is a candidate
+  outlier        reset the output weight farthest from the median (robust z-score) to the median
+  search         try every single output weight reset to the median and every swap of two output
+                 weights; keep the edit that classifies the most of the five examples correctly,
+                 preferring fewer changed weights and then the smallest change; no edit is a candidate
+  greedy-union   add one typed edit at a time (output weight reset, negation or swap; first-layer
+                 negation or within-unit swap), whichever most improves fit to the five examples,
+                 up to six edited weights
+  greedy-family  the same, told the fault family and limited to its edit type
+  oracle         the patch that writes back the clean values, when the case stores one
+
+--root points at another case folder, such as multitask_hard from hard_faults.py.
 
     python qwen_editor/baselines.py sweep --out runs_review/adamw_sweep.json
     python qwen_editor/baselines.py test --sweep runs_review/adamw_sweep.json --out runs_review/baselines
@@ -50,17 +57,32 @@ def load_case(rec):
         x = tasks.inputs(rec["n"])
         _CACHE[key] = (x, tasks.labels(rec["rule"], x), tasks.pools(rec["n"]))
     x, y, pool = _CACHE[key]
-    prompt = read(ROOT / "prompts" / f"{rec['id']}.json")
-    private = read(ROOT / "private" / f"{rec['id']}.json")
+    root = Path(rec.get("_root", ROOT))
+    prompt = read(root / "prompts" / f"{rec['id']}.json")
+    private = read(root / "private" / f"{rec['id']}.json")
     support = private["support_ids"]
     ex_x = torch.tensor([e["x"] for e in prompt["labeled_examples"]], dtype=torch.float32)
     ex_y = torch.tensor([bool(e["y"]) for e in prompt["labeled_examples"]])
     assert torch.equal(ex_x, x[support]) and torch.equal(ex_y, y[support]), rec["id"]
+    k = rec.get("_k")
+    if k is not None:
+        keep = k_subset(support, tasks.correct(tasks.model_from_weights(prompt["checkpoint"]), x, y), k)
+        ex_x, ex_y = ex_x[keep], ex_y[keep]
     clean = tasks.model_from_weights(private["clean_weights"])
     altered = tasks.model_from_weights(prompt["checkpoint"])
     return {"rec": rec, "x": x, "y": y, "pool": pool, "ex_x": ex_x, "ex_y": ex_y,
-            "weights": prompt["checkpoint"], "altered": altered,
+            "weights": prompt["checkpoint"], "altered": altered, "clean": clean, "private": private,
             "cc": tasks.correct(clean, x, y), "ac": tasks.correct(altered, x, y)}
+
+
+def k_subset(support, altered_right, k):
+    """Positions of the first k support examples, starting with the first broken one."""
+    order = list(range(len(support)))
+    broken = [i for i in order if not altered_right[support[i]]]
+    if broken and k > 0:
+        order.remove(broken[0])
+        order.insert(0, broken[0])
+    return order[:k]
 
 
 def score(case, model):
@@ -72,8 +94,12 @@ def score(case, model):
         ids = torch.tensor(pool[name])
         subsets = {"recovery": ids[cc[ids] & ~ac[ids]], "preservation": ids[cc[ids] & ac[ids]], "accuracy": ids}
         out[name] = {k: {"correct": int(mc[ix].sum()), "total": len(ix)} for k, ix in subsets.items()}
-    out["support_correct"] = int(tasks.correct(model, case["ex_x"], case["ex_y"]).sum())
+    out["support_correct"] = int(tasks.correct(model, case["ex_x"], case["ex_y"]).sum()) if len(case["ex_y"]) else 0
     out["changed_parameters"] = sum(int((a != b).sum()) for a, b in zip(model.parameters(), case["altered"].parameters()))
+    flat = lambda m: torch.cat([p.detach().flatten() for p in m.parameters()])  # noqa: E731
+    clean, altered, edited = flat(case["clean"]), flat(case["altered"]), flat(model)
+    out["dist_ratio"] = float((edited - clean).norm() / (altered - clean).norm())
+    out["exact_repair"] = bool((edited - clean).abs().max() < 1e-4)
     return out
 
 
@@ -103,6 +129,11 @@ def project_top(model, base, k):
 def adamw_runs(case, lr, layer, steps_to_keep, max_steps):
     """Yield (step, model) at the requested step counts, plus the first step that fits all examples."""
     model = copy.deepcopy(case["altered"])
+    if len(case["ex_y"]) == 0:
+        for step in sorted(steps_to_keep):
+            yield step, copy.deepcopy(model)
+        yield "fit", copy.deepcopy(model)
+        return
     params = list(model.parameters()) if layer == "full" else list(model[-1].parameters())
     opt = torch.optim.AdamW(params, lr=lr, weight_decay=WEIGHT_DECAY)
     fit_step = None
@@ -180,14 +211,18 @@ def main():
     sub = parser.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("sweep", help="AdamW grid on the validation cases")
     s.add_argument("--out", type=Path, required=True)
+    s.add_argument("--root", type=Path, default=ROOT, help="case folder with prompts/ and private/")
+    s.add_argument("--k", type=int, help="use only k of the five examples (the first broken one first)")
     s.add_argument("--workers", type=int, default=8)
     t = sub.add_parser("test", help="chosen AdamW settings and heuristics on the test cases")
     t.add_argument("--sweep", type=Path, required=True)
     t.add_argument("--out", type=Path, required=True)
     t.add_argument("--split", default="test")
+    t.add_argument("--root", type=Path, default=ROOT, help="case folder with prompts/ and private/")
+    t.add_argument("--k", type=int, help="use only k of the five examples (the first broken one first)")
     t.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
-    manifest = read(ROOT / "private" / "manifest.json")
+    manifest = [dict(r, _root=str(args.root), _k=args.k) for r in read(args.root / "private" / "manifest.json")]
 
     if args.cmd == "sweep":
         recs = [r for r in manifest if r["split"] == "val"]
@@ -229,12 +264,95 @@ def main():
         all_patches[row["id"]] = patches
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "scores.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
-    for name in ("outlier", "search"):
+    for name in ("outlier", "search", "greedy-union", "greedy-family"):
         folder = args.out / f"{name}-{args.split}"
         folder.mkdir(exist_ok=True)
         for case, patches in all_patches.items():
             (folder / f"{case}.json").write_text(json.dumps(patches[name]))
     print(f"{len(rows)} {args.split} cases -> {args.out}")
+
+
+EDIT_TYPES = ("w2_reset", "w2_negate", "w2_swap", "w1_negate", "w1_swap")
+FAMILY_TYPES = {"sign_w2": ("w2_negate",), "sign_w1": ("w1_negate",), "swap_w1": ("w1_swap",),
+                "gaussian": ("w2_reset",), "blackout": ("w2_reset",), "swap": ("w2_swap",), "dense": EDIT_TYPES}
+
+
+def _candidates(W1, b1, W2, b2, X, types, used):
+    """(edits, logit change on the examples, size of the weight change) for every allowed typed edit."""
+    pre = X @ W1.T + b1
+    H = np.maximum(pre, 0)
+    med = float(np.median(W2))
+    hidden, n = W1.shape
+    out = []
+    if "w2_reset" in types:
+        for i in range(hidden):
+            if ("W2", i) not in used and W2[i] != med:
+                out.append(([("W2", (i,), med)], H[:, i] * (med - W2[i]), abs(med - W2[i])))
+    if "w2_negate" in types:
+        for i in range(hidden):
+            if ("W2", i) not in used and W2[i] != 0:
+                out.append(([("W2", (i,), -W2[i])], H[:, i] * (-2 * W2[i]), 2 * abs(W2[i])))
+    if "w2_swap" in types:
+        for i, j in itertools.combinations(range(hidden), 2):
+            if ("W2", i) not in used and ("W2", j) not in used and W2[i] != W2[j]:
+                d = W2[j] - W2[i]
+                out.append(([("W2", (i,), W2[j]), ("W2", (j,), W2[i])], (H[:, i] - H[:, j]) * d, 2 * abs(d)))
+    if "w1_negate" in types:
+        for i in range(hidden):
+            for j in range(n):
+                if ("W1", (i, j)) not in used and W1[i, j] != 0:
+                    new = np.maximum(pre[:, i] - 2 * W1[i, j] * X[:, j], 0)
+                    out.append(([("W1", (i, j), -W1[i, j])], W2[i] * (new - H[:, i]), 2 * abs(W1[i, j])))
+    if "w1_swap" in types:
+        for i in range(hidden):
+            for a, b in itertools.combinations(range(n), 2):
+                if ("W1", (i, a)) not in used and ("W1", (i, b)) not in used and W1[i, a] != W1[i, b]:
+                    d = W1[i, b] - W1[i, a]
+                    new = np.maximum(pre[:, i] + d * X[:, a] - d * X[:, b], 0)
+                    out.append(([("W1", (i, a), W1[i, b]), ("W1", (i, b), W1[i, a])], W2[i] * (new - H[:, i]), 2 * abs(d)))
+    return out
+
+
+def greedy_patch(weights, ex_x, ex_y, types):
+    """Add the typed edit that most improves fit to the five examples, up to six edited weights.
+
+    Fit is (examples correct, then the summed shortfall of wrong examples' margins); ties go to
+    the smallest weight change. It stops when all five are right or nothing improves.
+    """
+    W1, b1 = np.array(weights["W1"], dtype=float), np.array(weights["b1"], dtype=float)
+    W2, b2 = np.array(weights["W2"], dtype=float), float(weights["b2"])
+    X, y = ex_x.numpy().astype(float), ex_y.numpy()
+    sign = np.where(y, 1.0, -1.0)
+    edits, used = [], set()
+
+    def fit(logit):
+        m = sign * logit
+        return int((m >= 0).sum()), float(np.minimum(m, 0).sum())
+
+    logit = np.maximum(X @ W1.T + b1, 0) @ W2 + b2
+    while True:
+        current = fit(logit)
+        if current[0] == len(y):
+            break
+        room = MAX_EDITS - len(edits)
+        best = None
+        for cand, delta, size in _candidates(W1, b1, W2, b2, X, types, used):
+            if len(cand) > room:
+                continue
+            key = (*fit(logit + delta), -size)
+            if best is None or key > best[0]:
+                best = (key, cand)
+        if best is None or best[0][:2] <= current:
+            break
+        for param, idx, value in best[1]:
+            if param == "W1":
+                W1[idx] = value
+            else:
+                W2[idx[0]] = value
+            used.add((param, idx if param == "W1" else idx[0]))
+            edits.append({"param": param, "index": list(idx), "value": round(float(value), 5)})
+        logit = np.maximum(X @ W1.T + b1, 0) @ W2 + b2
+    return {"edits": edits, "rationale": "Greedy search over typed edits, scored on the five examples."}
 
 
 def test_case_chosen(args):
@@ -243,7 +361,8 @@ def test_case_chosen(args):
     case = load_case(rec)
     models = {"no_edit": score(case, case["altered"])}
     adamw = copy.deepcopy(case["altered"])
-    tasks.fit(adamw, case["ex_x"], case["ex_y"], **tasks.REPAIR_ARGS)
+    if len(case["ex_y"]):
+        tasks.fit(adamw, case["ex_x"], case["ex_y"], **tasks.REPAIR_ARGS)
     models["adamw"] = score(case, adamw)
     for name, cfg in chosen.items():
         steps = set() if cfg["step"] == "fit" else {int(cfg["step"])}
@@ -251,7 +370,11 @@ def test_case_chosen(args):
         key = "fit" if cfg["step"] == "fit" else int(cfg["step"])
         models[f"adamw-{name}"] = runs[cfg["variant"]][key]
     patches = {"outlier": outlier_patch(case["weights"]),
-               "search": search_patch(case["weights"], case["ex_x"], case["ex_y"])}
+               "search": search_patch(case["weights"], case["ex_x"], case["ex_y"]),
+               "greedy-union": greedy_patch(case["weights"], case["ex_x"], case["ex_y"], EDIT_TYPES),
+               "greedy-family": greedy_patch(case["weights"], case["ex_x"], case["ex_y"], FAMILY_TYPES[rec["fault"]])}
+    if case["private"].get("oracle_patch"):
+        patches["oracle"] = case["private"]["oracle_patch"]
     for name, patch in patches.items():
         models[name] = score(case, tasks.model_from_weights(tasks.apply_patch(case["weights"], patch)))
     row = {k: rec[k] for k in ("id", "split", "rule", "n", "seed", "fault", "heldout_rule")}
