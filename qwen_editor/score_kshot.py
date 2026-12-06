@@ -60,10 +60,11 @@ def main():
     parser.add_argument("--name", required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--split", default="test")
+    parser.add_argument("--k", type=int, help="only score prompts with this many examples")
     parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
     rows = [json.loads(line) for line in args.index.read_text().splitlines()]
-    rows = [r for r in rows if r["split"] == args.split]
+    rows = [r for r in rows if r["split"] == args.split and (args.k is None or r["k"] == args.k)]
     with Pool(args.workers) as pool:
         scored = pool.map(score_row, [(r, str(args.responses), args.name) for r in rows])
     args.out.parent.mkdir(parents=True, exist_ok=True)

@@ -80,6 +80,9 @@ def main():
                     continue
                 table[i, j] = counts(res)
                 exact[i, j] = res.get("exact_repair", False)
+        used = have.any(0)  # a method with no rows at this k (such as best-of-N at k = 0) is left out
+        methods = [m for m, u in zip(methods, used) if u]
+        table, exact, have = table[:, used], exact[:, used], have[:, used]
         keep = have.all(1)
         rows, table, exact = [r for r, k_ in zip(rows, keep) if k_], table[keep], exact[keep]
         nets = sorted({(r["rule"], r["n"], r["seed"]) for r in rows})
