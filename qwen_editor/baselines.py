@@ -27,6 +27,7 @@ import argparse
 import copy
 import itertools
 import json
+import random
 import sys
 from multiprocessing import Pool
 from pathlib import Path
@@ -65,7 +66,13 @@ def load_case(rec):
     ex_y = torch.tensor([bool(e["y"]) for e in prompt["labeled_examples"]])
     assert torch.equal(ex_x, x[support]) and torch.equal(ex_y, y[support]), rec["id"]
     k = rec.get("_k")
-    if k is not None:
+    if rec.get("_support") == "random":
+        # k examples drawn uniformly from the support pool, whether or not the fault broke them.
+        # The prompt's five were picked to include up to three broken inputs, which a user who
+        # does not already know where the model fails could not do.
+        ids = random_support(pool["support"], rec["id"], rec.get("_support_seed", 0), 5 if k is None else k)
+        ex_x, ex_y = x[ids], y[ids]
+    elif k is not None:
         keep = k_subset(support, tasks.correct(tasks.model_from_weights(prompt["checkpoint"]), x, y), k)
         ex_x, ex_y = ex_x[keep], ex_y[keep]
     clean = tasks.model_from_weights(private["clean_weights"])
@@ -82,6 +89,13 @@ def k_subset(support, altered_right, k):
     if broken and k > 0:
         order.remove(broken[0])
         order.insert(0, broken[0])
+    return order[:k]
+
+
+def random_support(pool, case_id, seed, k):
+    """k distinct inputs from the support pool (all of it when the pool is smaller), fixed by case and seed."""
+    order = list(pool)
+    random.Random(f"{case_id}/{seed}").shuffle(order)
     return order[:k]
 
 
@@ -221,8 +235,13 @@ def main():
     t.add_argument("--root", type=Path, default=ROOT, help="case folder with prompts/ and private/")
     t.add_argument("--k", type=int, help="use only k of the five examples (the first broken one first)")
     t.add_argument("--workers", type=int, default=8)
+    for p in (s, t):
+        p.add_argument("--support", choices=("prompt", "random"), default="prompt",
+                       help="prompt: the case's own examples; random: k inputs drawn uniformly from the support pool")
+        p.add_argument("--support-seed", type=int, default=0, help="seed for --support random")
     args = parser.parse_args()
-    manifest = [dict(r, _root=str(args.root), _k=args.k) for r in read(args.root / "private" / "manifest.json")]
+    manifest = [dict(r, _root=str(args.root), _k=args.k, _support=args.support, _support_seed=args.support_seed)
+                for r in read(args.root / "private" / "manifest.json")]
 
     if args.cmd == "sweep":
         recs = [r for r in manifest if r["split"] == "val"]
