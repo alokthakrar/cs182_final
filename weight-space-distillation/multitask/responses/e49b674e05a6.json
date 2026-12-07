@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [22], "value": 1.77}], "rationale": "Unit 22 carries output weight +11.69 (z about 8.6, rest at most 1.9 in magnitude), and label-0 examples 1, 2 and 4 have strongly positive logits (7.7, 6.5, 8.3). Any value below 5.56 repairs all five; I chose 1.77, the size of the largest other output weights, to restore a normal scale."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [61], "value": 0.72}], "rationale": "W2[61] = -2.0 is the most negative output weight, while the units closest to it in incoming weights all have W2 near +0.72 (spread 0.12). Label-1 examples 1, 3 and 4 had logits -2.1, -0.99 and -3.76; setting W2[61] = 0.72 makes all five examples correct."}

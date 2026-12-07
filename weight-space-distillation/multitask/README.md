@@ -2,12 +2,33 @@
 
 The original experiment uses one Boolean rule on a 12-96-1 network. This folder generates the same kind of repair case across 10 rules and input sizes from 6 to 12 bits, 70 tasks in all. Prompts and patches use the same format as the parent folder.
 
-## Status on 2026-11-24
+## Status on 2026-12-06
 
-No student has been trained on this data yet. What exists:
+Qwen3.5-4B has been fine-tuned on these teacher patches and scored on the 253 test cases. Fine-tuning helps, but tuned AdamW and two simple rules beat the distilled editor on this benchmark:
+
+| Method on the 253 test cases | Test accuracy |
+| --- | ---: |
+| No edit | 84.7% |
+| Qwen3.5-4B before training | 86.5% |
+| Qwen after SFT on 347 Sonnet patches | 89.0% |
+| Same, best of 4 samples by fit to the five examples | 92.2% |
+| AdamW on the five examples, tuned on the validation cases | 94.9% |
+| Reset the output weight farthest from the median (uses no examples) | 95.3% |
+| Search over single resets and swaps, scored on the five examples | 98.0% |
+| Sonnet teacher with numerical tools | 98.4% |
+
+The teacher row is from this folder (see "Teacher on the held-out test cases"). The other results and their write-ups are in `../../qwen_editor/results/`:
+
+- `multitask-2026-11-24/`: the first Qwen runs on these cases.
+- `review-2026-12-05/`: tuned AdamW, the two rules, and 95% intervals for every row above except the teacher's.
+- `hard-2026-12-06/`: harder faults (sign flips, crossed wires), with zero or five examples.
+
+`../../qwen_editor/STATUS.md` has the project status and open items.
+
+What this folder holds:
 
 - **Cases.** 1,109 repair cases: 736 train, 120 val and 253 test. The rules `compare` and `cnf` appear only in test.
-- **Teacher patches.** Claude Sonnet subagents, with numerical tools, patched 730 of the 736 training cases over three runs. They left 6 unanswered because no edit they trusted fit the five examples.
+- **Teacher patches.** Claude Sonnet subagents, with numerical tools, patched 730 of the 736 training cases over three runs. They left 6 unanswered because no edit they trusted fit the five examples. A fourth run patched all 253 test cases, to measure the teacher on held-out networks. Those patches are for scoring only: `score.py` writes training pairs from the train split alone.
 - **Scores.** Every patch is verified against the private answers. `outputs/scores.jsonl` has one row per case.
 
 Teacher results on the 730 patched training cases:
@@ -19,18 +40,49 @@ Teacher results on the 730 patched training cases:
 | Swap | 276 | 243 | 137 | 14 |
 | All | 730 | 680 | 517 | 423 |
 
-"Qualified" means at least 50% recovery and 95% preservation on the qualification pool. "Exact repair" means every damaged input fixed and every correct input kept on both the qualification and test pools. On the test pool the teacher reached 98.9% accuracy, against 84.2% unedited and 72.1% for AdamW on the five examples. Three of the 730 patches left a network worse than not editing it.
+"Qualified" means at least 50% recovery and 95% preservation on the qualification pool. "Exact repair" means every damaged input fixed and every correct input kept on both the qualification and test pools. On the test pool of these training cases the teacher reached 98.9% accuracy, against 84.2% unedited and 72.1% for AdamW at the pilot's settings (learning rate 0.02, 20 steps). Those settings are too aggressive: tuned AdamW reaches 94.9% on the test cases. Three of the 730 patches left a network worse than not editing it.
+
+### Teacher on the held-out test cases
+
+On 2026-12-06 thirteen Sonnet workers patched the 253 test cases, with the same briefing and limits as the third training run. All 253 were answered, and 232 qualify.
+
+| Method on the 253 test cases | Recovered | Preserved | Test accuracy [95% interval] | Teacher minus method |
+| --- | ---: | ---: | ---: | ---: |
+| Sonnet teacher | 95.2% | 98.9% | 98.4 [97.7, 99.0] | |
+| Search: reset or swap | 90.1% | 99.4% | 98.0 [97.4, 98.6] | +0.4 [−0.2, +0.9] |
+| Outlier reset | 74.4% | 99.1% | 95.3 [94.1, 96.5] | +3.0 [+1.9, +4.2] |
+| AdamW, tuned | 78.2% | 97.9% | 94.9 [93.9, 95.8] | +3.5 [+2.8, +4.2] |
+| Qwen, SFT, best of 4 | 51.1% | 99.6% | 92.2 [91.0, 93.4] | +6.2 [+4.9, +7.5] |
+| Qwen, SFT on Sonnet patches | 32.0% | 99.3% | 89.0 [88.0, 90.1] | +9.4 [+8.1, +10.6] |
+
+- **Teacher and search are level.** The 0.4-point difference is inside its interval. The teacher is clearly ahead of the outlier rule and tuned AdamW.
+- **Teacher–student gap.** The student trained on this teacher's patches is 9.4 points behind it with greedy decoding, and 6.2 points behind with best of 4.
+- **Unseen rules.** The teacher scores 98.0% on the 128 cases from `compare` and `cnf`, and 98.7% on the other 125.
+- **By fault.** 99.1% on gaussian, 99.0% on blackout and 97.2% on swap. Search scores 99.8%, 96.8% and 96.7%.
+- **It never restores the original values.** It edited exactly the altered weights in 156 of 253 cases, but always with an estimated value. Three patches left a network worse than not editing it.
+- **Cost.** About 1.3M tokens for the run, roughly 5,000 per case, and 2.5 to 6 minutes per worker of about 20 cases. Search takes 15 ms per case.
+- **What the teacher is.** Each worker writes and runs its own numerical code, so this row measures an agent that builds a search, not a model that reads weights. The workers were told to stay in their own folder; the private answers were on the same machine.
+
+To reproduce the table from the stored scores:
+
+```sh
+python multitask/compare_teacher.py
+```
+
+The intervals use the same cluster bootstrap as `../../qwen_editor/review_stats.py`, and the script reproduces that folder's intervals for the other rows.
 
 ### What to train on
 
 | File in `outputs/` | Demos | Contents |
 | --- | ---: | --- |
-| `train_hybrid.jsonl` | 661 | Exact teacher repairs for gaussian and blackout faults (380), plus the oracle patch for every swap in the train split (281). Recommended. |
+| `train_hybrid.jsonl` | 661 | Exact teacher repairs for gaussian and blackout faults (380), plus the oracle patch for every swap in the train split (281) |
 | `train_exact.jsonl` | 517 | Teacher patches that are exact repairs |
 | `train.jsonl` | 680 | Teacher patches that qualify |
 | oracle (see "Free labels") | 736 | The patch that undoes each planted fault, with a fixed one-line rationale |
 
 Each row is `{"id", "messages"}` with one user turn (the prompt) and one assistant turn (`{"edits", "rationale"}`). `val_inputs.jsonl` (120) and `test_inputs.jsonl` (253) hold prompts only.
+
+Only two of these have been trained on, and at an earlier size. The Qwen runs in `multitask-2026-11-24/` used `train.jsonl` when it held 347 pairs, from the first two teacher runs, and 373 oracle pairs. The two students were not clearly different: SFT on oracle patches scored 1.5 points below SFT on Sonnet patches, with a 95% interval of 3.0 below to level. No run has used the 680-pair `train.jsonl`, `train_exact.jsonl` or `train_hybrid.jsonl`.
 
 Three things to know about the teacher patches:
 
@@ -38,11 +90,11 @@ Three things to know about the teacher patches:
 - **Some patches edit a bias or first-layer weight.** 58 of 730 do, though every planted fault is in the output weights. 45 of those qualify and 15 are exact.
 - **Some rationales are templated.** In the first two runs, three of the 19 workers (60 cases) wrote near-identical sentences with only the numbers changed. The third run's briefing asked workers not to, and none of its 19 workers did.
 
-### Before a training run
+### Training on these files
 
+- `../../qwen_editor/train_sft.py` reads these rows as they are. The steps are under "Multi-task cases" in `../../qwen_editor/README.md`.
 - `../student/student.py` checks for a 96 by 12 first layer and rejects these prompts.
-- `../../qwen_editor/train_sft.py` expects rows of `case_id`, `prompt` and `response`, so these files need converting.
-- The prompt is still a flat list of weights, and the target puts the edits before the rationale. A layout with one row per hidden unit, and the rationale first, would likely suit a small student better. Patches refer to parameter and index, so prompts can be re-rendered without new teacher calls.
+- The prompt is a flat list of weights, and the target puts the edits before the rationale. A layout with one row per hidden unit, and the rationale first, has not been tried. Patches refer to parameter and index, so prompts can be re-rendered without new teacher calls.
 
 Run every command from `weight-space-distillation/`, with Python 3.11 or 3.12 and torch installed.
 

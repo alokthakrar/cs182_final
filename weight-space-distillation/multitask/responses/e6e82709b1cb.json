@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [43], "value": 0.5}], "rationale": "Unit 43 has W2=1.72, the largest in the net (z about 3.6, typical |W2| 0.5) and is active on examples 1,2,3 with +4.8, +4.8 and +3.8, which are exactly the y=0 examples that read 0.17, 0.70 and 0.22. W2[43] below 1.47 fixes all five; I set it to 0.5, the typical weight size."}

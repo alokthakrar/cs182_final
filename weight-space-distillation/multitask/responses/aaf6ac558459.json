@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [109], "value": -3.3}], "rationale": "Unit 109 has output weight -16.18 (z about -9, the rest are below 3.5 in magnitude) and the label-1 examples 1, 2, 3 come out at logits -0.4, -11.1, -10.7. Values above -7.49 fix all five; I replaced it with -3.3, comparable to the next-largest negative weight (-3.30), preserving the sign."}

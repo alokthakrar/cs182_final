@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [0], "value": -15.97537}], "rationale": "W2[0]=+15.975 is by far the largest output weight (next is 1.63) and unit 0 is active on examples 0 to 3; label-0 example 1 and 3 have logits +9.6 and +6.6. Flipping it to -15.975 is the only sign flip that corrects both while the label-0 examples 0 and 2 and label-1 example 4 stay correct."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [39], "value": -1.2}], "rationale": "W2[39]=-11.87 is an outlier (z about -8; next is -2.1) on a unit with large positive pre-activations 3.2, 3.0 and 3.8 on the y=1 examples 0,2,4, giving them logits -18.5, -6.3 and -14.5. Any W2[39] above -6.1 fixes all five; I scaled it down tenfold to -1.2."}

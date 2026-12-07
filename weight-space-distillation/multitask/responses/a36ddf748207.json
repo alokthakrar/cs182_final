@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [25], "value": 0.777}], "rationale": "W2[25] is -3.647, about 3.8 sigma below the other output weights (spread 0.70), and unit 25 is active on all five examples; label-1 examples 0, 2 and 4 are at logits -3.7, -4.1 and -2.8. Replacing it with +0.777 (best smallest-margin value) lifts them positive while the label-0 example 1 stays near -14."}

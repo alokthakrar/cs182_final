@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [62], "value": -0.55}], "rationale": "W2[62]=2.159 is a positive outlier (median 0.42, MAD 0.63) and drives the label-0 examples 0, 2, 3 to false-positive logits 0.2, 3.1, 2.1. Its nearest unit by incoming weights, unit 3 (distance 0.54), has W2 -0.55, so I replaced W2[62] with -0.55, which brings those three below zero."}
