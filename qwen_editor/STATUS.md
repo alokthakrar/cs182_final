@@ -4,7 +4,7 @@ Vikram's thread of the project: what is done, what comes next, and what anyone e
 
 ## The short version
 
-1. **The old AdamW baseline was unfair, and tuned AdamW wins.** The pilot's learning rate (0.03) was too high. Tuned on the validation cases, AdamW reaches 94.9% on the 253 test cases, above our best Qwen editor (92.2%).
+1. **The old AdamW baseline was unfair, and tuned AdamW wins.** The pilot's learning rate (0.02) was too high. Tuned on the validation cases, AdamW reaches 94.9% on the 253 test cases, above our best Qwen editor (92.2%).
 2. **The task is too easy.** One line, "reset the output weight farthest from the median", gets 95.3% without looking at any examples. Search over single resets and swaps, scored on the five examples, gets 98.0%.
 3. **The editor wins only when edit size is matched.** Limited to 6 changed weights, AdamW gets 88.4%, below the editor (92.2%).
 4. **Gradient descent needs very little data.** With **one** labeled example, tuned AdamW already reaches about 94% to 96%. The one place a weight-reading editor has a clear opening is **zero examples**, where gradient descent cannot act at all.

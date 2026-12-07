@@ -78,7 +78,7 @@ Paired differences (pooled accuracy, 95% interval, cases better / worse):
    The editor is 100 to 1,000 times slower and needs a GPU.
 3. **Difficulty of tuning.**
    - AdamW needs its learning rate set, but the good region is broad: learning rates from 0.001 to 0.003, run for 10 to 100 steps, give 93% to 95%.
-   - The same setting (0.001, 50 steps) is chosen on the old and the new faults. The pilot's 0.03 was simply too high.
+   - The same setting (0.001, 50 steps) is chosen on the old and the new faults. The pilot's 0.02 was simply too high.
    - The editor needs a supply of verified repairs, a GPU training run, and a serving stack.
 4. **Solutions gradient descent does not reach.**
    - AdamW never restores the original weights (0 of 541). It fixes predictions by nudging many weights, without moving toward the clean network.

@@ -9,7 +9,7 @@ Simple baselines beat the distilled Qwen editor on this benchmark.
 | Method | Weights changed | Test accuracy, pooled [95% interval] |
 | --- | ---: | ---: |
 | No edit | 0 | 84.7 [83.7, 85.5] |
-| AdamW, the paper's settings (learning rate 0.03, 20 steps) | all | 75.8 [73.8, 77.7] |
+| AdamW, the paper's settings (learning rate 0.02, 20 steps) | all | 75.8 [73.8, 77.7] |
 | AdamW, tuned on the validation cases (0.001, 50 steps) | all | 94.9 [93.9, 95.8] |
 | AdamW, tuned, output layer only | up to 169 | 94.6 [93.4, 95.7] |
 | AdamW, tuned, then all but the 6 largest changes undone | 6 | 88.4 [87.2, 89.7] |
