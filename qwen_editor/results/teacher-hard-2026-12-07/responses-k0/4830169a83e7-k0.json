@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 63 dominates (W2=-3.35, b1=2.20, row [3.46,-1.73,-2.21,3.46,1.73,-0.48]) but its entries are mutually consistent multiples of 1.73, so it looks like a genuine rule unit rather than a single altered scalar; no other scalar is clearly out of line and I make no edit."}

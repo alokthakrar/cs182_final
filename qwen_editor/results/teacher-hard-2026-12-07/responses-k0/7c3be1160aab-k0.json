@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The function is almost exactly symmetric under swapping inputs 0/1, 2/3, 4/5 and 6/7 (under 1% of inputs change) and no weight or output coefficient stands out against comparable units, so I propose no edit."}

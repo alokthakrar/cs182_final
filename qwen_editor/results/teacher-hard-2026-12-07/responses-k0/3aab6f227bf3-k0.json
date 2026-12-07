@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The extreme units (91 with bias 2.06 and weights 3.43 and 3.03, and 100 with output weight 2.33) are heavy but each has several large weights in a consistent pattern, so no single scalar stands apart from comparable units. The exact-zero biases at units 78 and 135 are within the near-zero range of other biases, so I make no edit."}

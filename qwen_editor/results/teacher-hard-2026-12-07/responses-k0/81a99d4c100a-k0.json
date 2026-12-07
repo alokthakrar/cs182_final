@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Input 1 behaves slightly differently from inputs 0 and 2-6 (about 8% of predictions change when swapping it) but the candidates that would fix this were units with equally large weights on input 1 and I could not tell a fault from natural structure, so no edit."}

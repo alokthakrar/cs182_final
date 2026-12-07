@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The row pair mismatches occur repeatedly at the same input pairs in units 9, 47 and 106 (inputs 4 and 9), indicating an intrinsic asymmetry, and the large outliers (W2 -2.71 on units 35 and 2) come with proportionally large input weights, so I found no clearly altered scalar."}

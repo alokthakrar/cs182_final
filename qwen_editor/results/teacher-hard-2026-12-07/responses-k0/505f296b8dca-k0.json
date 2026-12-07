@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [85, 4], "value": 0.07}], "rationale": "Unit 85 (b1=1.96, W2=-1.70) has a first-layer row that is 0.07 in seven columns and -0.30 in four, except W1[85,4]=1.55, a 20x outlier that is the largest positive weight in an otherwise negative or near-zero row. I set it to the 0.07 baseline shared by the row."}

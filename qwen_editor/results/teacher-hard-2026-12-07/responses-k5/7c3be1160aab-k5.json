@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": 1.1}], "rationale": "Examples 2, 3 and 5 (label 1) have logits -1.28, -0.24 and -1.06 while the negative examples are at -25 and -18, so a bias shift fits. b2 of at least 0.9 fixes all five; I chose 1.1."}

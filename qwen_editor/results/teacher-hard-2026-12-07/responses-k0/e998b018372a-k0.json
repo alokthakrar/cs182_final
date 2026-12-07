@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The function depends essentially on inputs 0-2 and is exactly symmetric in inputs 3-7; the large entries in units 29, 80 and 24 are matched by mirror twins, so I found no scalar clearly altered."}

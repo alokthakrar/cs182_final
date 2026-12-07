@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [87, 2], "value": -1.73}], "rationale": "Unit 87 has input weights in antisymmetric pairs (column c and column c+4 equal and opposite, as in comparable units 112 and 79), but W1[87,2] = -2.76 is the largest first-layer outlier (5.9 sigma) and does not match its partner W1[87,6] = 1.73. I set it to -1.73, the negative of its partner."}

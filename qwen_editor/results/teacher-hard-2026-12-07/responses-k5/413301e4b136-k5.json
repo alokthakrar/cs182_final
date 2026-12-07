@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": -1.5}], "rationale": "Examples 1, 3 and 5 (labels 0) have small positive logits of 0.67, 0.55 and 0.35 while the correct positive example sits at 9.8, so a uniform offset is the likely fault and b2=-0.29 is too high. Any b2 at or below -1.0 fixes all five; I chose -1.5 for a margin without disturbing the large positive logit."}

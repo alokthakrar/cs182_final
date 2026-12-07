@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Output weights, biases and first-layer rows for the large units (e.g. unit 43 W2=2.04, unit 78 row 2.13, b1[3]=1.47) are consistent with their counterparts, and the best candidate edits (small W2 sign flips) change 56 of 4096 predictions for only modest margin gain. No scalar is clearly anomalous, so I leave it unchanged."}

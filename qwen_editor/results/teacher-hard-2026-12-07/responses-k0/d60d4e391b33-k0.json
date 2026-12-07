@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "No scalar is a clear outlier (max robust z about 3) and the best single flip only lowers the weak-margin count from 200 to 114."}

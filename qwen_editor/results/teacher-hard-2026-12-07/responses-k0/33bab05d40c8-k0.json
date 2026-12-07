@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 53 has output weight 3.61 against a bulk of magnitude below 1.2, but its -4.06 weights on inputs 2 and 3 are of matching scale, as expected for a deliberately strong gate, so it appears intact. Zeros on inputs 6 to 9 are structural, so I leave the network unchanged."}

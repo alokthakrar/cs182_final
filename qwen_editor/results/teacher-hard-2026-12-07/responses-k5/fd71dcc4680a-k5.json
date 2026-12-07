@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [34, 5], "value": 1.8199}, {"param": "W1", "index": [133, 2], "value": 1.7442}], "rationale": "Only example 4 (label 1) is wrong, at -5.26. Flipping W1[34,5] from -1.82 to +1.82 and W1[133,2] from -1.74 to +1.74 (both among the largest first-layer magnitudes) lifts that logit above zero while keeping examples 0 to 3 on the correct side."}

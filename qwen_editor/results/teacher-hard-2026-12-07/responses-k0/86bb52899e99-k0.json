@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 21 has +3.13 and -2.90 on inputs 0 and 1, an almost exactly opposite pair, and the remaining large units are internally consistent; inputs 6 to 11 carry only near-zero weights everywhere. I find no anomalous scalar and leave the network unchanged."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "All large weights sit in columns 0 to 5, columns 6 and 7 are near-zero everywhere, and no unit has a zeroed, sign-reversed or oversized scalar compared with its peers; the few small sign-flip candidates only trade inconsistency for large prediction changes. No edit."}

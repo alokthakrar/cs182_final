@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "No single scalar stands out: the largest first-layer entries (e.g. unit 54 at -1.97/1.66, unit 62 at -1.78) sit in rows whose other entries are comparably varied, and the best candidate edits (W1[62,2] sign, W2[66] sign) improve logit margins only slightly while changing 57-91 of 1024 predictions. I judged an edit more likely to damage than repair."}

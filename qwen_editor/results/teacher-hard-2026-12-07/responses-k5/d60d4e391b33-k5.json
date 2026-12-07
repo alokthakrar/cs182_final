@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": 3.2}], "rationale": "Examples 2, 3, 4 are labelled 1 but have logits -0.51, -1.03, -2.83, while example 1 is +8.8 and example 0 is -38.2. The shortfall is a modest constant across the failing examples, so I raised the output bias from -0.36 to 3.2, which lifts them to about +3.1, +2.5, +0.7 and leaves example 0 at -34.6."}

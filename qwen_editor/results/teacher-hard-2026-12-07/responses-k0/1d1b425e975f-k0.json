@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "No single scalar stands out convincingly from comparable units: the large first-layer and output weights occur in matched or proportional groups (large W1 magnitudes go with large W2), so I judged the evidence insufficient and left the checkpoint unchanged rather than risk editing an intact weight."}

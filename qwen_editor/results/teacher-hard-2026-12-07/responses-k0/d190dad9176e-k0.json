@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [84, 4], "value": -1.71}], "rationale": "Unit 84 is a row-norm outlier (3.63 against a median of 1.29) because W1[84,4]=-2.83, while its paired input column 5 is -1.71 and units in this net use equal weights on paired columns. I replaced W1[84,4] with -1.71 to match its partner."}

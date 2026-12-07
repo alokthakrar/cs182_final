@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": -0.8}], "rationale": "Only example 1 is wrong: labelled 0 but logit +0.16, while the other four have logits at least 8.4 in magnitude. No hidden unit stands out strongly, so I shifted the output bias from -0.05 to -0.8, the smallest round change that clears example 1 (to about -0.6) and leaves the others unchanged in class."}

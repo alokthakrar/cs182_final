@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [116], "value": 1.66}], "rationale": "Positives 2 and 3 have logits -1.09 and -0.52 while the negatives are far below. Unit 116 has the most negative output weight (-1.66) with large input weights (-1.54 and +1.53); setting W2[116] to +1.66 corrects both with a minimum margin of about 8 and leaves the other examples correct."}

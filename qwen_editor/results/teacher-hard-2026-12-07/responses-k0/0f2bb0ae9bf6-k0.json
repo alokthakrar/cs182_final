@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [61, 2], "value": 0.96}], "rationale": "Unit 61 has weights 0.99 and 0.96 on inputs 0 and 1 and is a 6.2 sigma outlier at W1[61,2] = -1.84, roughly -1.9x its siblings; comparable units such as 146 and 53 use one shared magnitude across the three active inputs. I replaced it with 0.96, matching input 1."}

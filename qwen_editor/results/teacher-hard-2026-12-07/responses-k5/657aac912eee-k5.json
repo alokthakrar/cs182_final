@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [45], "value": 0.0}], "rationale": "Label-0 examples 3 and 5 are wrong with logits 0.52 and 4.36 and unit 45 has a high output weight of 1.75 (2.9 robust sigma, layer std 0.54). Zeroing W2[45], inside the feasible range (below 0.35), drops both logits below zero while label-1 example 1 stays at +20."}

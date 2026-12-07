@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Heavy units 74 (weights -3.23,-3.24 on columns 2,3, output weight 4.38) and 58 (-3.39,-3.12 on columns 0,1) have mirrored magnitudes and look intended; predictions are consistent across inputs 0,1,4,5 only and no isolated outlier or zeroed weight was found. Leaving it unchanged."}

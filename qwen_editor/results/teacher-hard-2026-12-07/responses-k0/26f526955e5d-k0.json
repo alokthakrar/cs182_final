@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Predictions depend consistently on inputs 0 to 5 only; the largest outliers (unit 21 weights -1.94 and 2.19 on columns 5 and 2) look like ordinary heavy units rather than a corrupted value, and no pairing or symmetry violation was found. Evidence is too weak to edit anything safely."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [29], "value": 0.9358}], "rationale": "Only example [3] (label 1) was wrong at logit [-0.67], and unit 29 contributes -3.6 to it with W2[29]=-0.94 on a unit with unusually large inputs (W1 1.92, 1.92; median row max about 0.7). Flipping to +0.94 gives [6.51] and leaves the other examples at margins of 6 or more."}

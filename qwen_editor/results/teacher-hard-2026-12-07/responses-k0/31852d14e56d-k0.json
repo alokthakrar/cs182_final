@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The large values (W2[53]=2.86, W2[79]=-2.36, b1[79]=-2.11) belong to units with equally large, internally consistent first-layer rows (about +/-2.2 on three inputs), i.e. a deliberate OR/AND-style feature, and no tested edit changed any prediction or improved margins. Nothing justifies a change."}

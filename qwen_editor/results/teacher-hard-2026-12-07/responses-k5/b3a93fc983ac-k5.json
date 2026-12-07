@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [26], "value": 1.55}], "rationale": "Unit 26 has W2=-3.32, an extreme outlier (z of -6.9), and its incoming weights match units with positive output weights (about +1.55 after norm scaling). Examples 1, 2 and 3 (label 1) had logits -9.3, -11.7 and -12.0; W2[26]=1.55 makes them positive while example 4 stays negative, with margin about 9."}

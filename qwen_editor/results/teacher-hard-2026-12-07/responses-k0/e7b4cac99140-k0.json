@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units act on the first three inputs with weights near +-1.8 and thresholds fixed by those weights (e.g. unit 86 has W1 1.83 on x0..x2, b1=-3.66, W2=3.51), and all large units are mutually consistent, so I found no single altered scalar."}

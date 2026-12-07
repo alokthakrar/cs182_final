@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [29], "value": 1.2}], "rationale": "Examples 2, 3 and 5 (label 0) have logits near +7.6 and example 1 is at +10. Unit 29 has the second-largest output weight in the net (3.22) and fires on these inputs; any W2[29] between -0.6 and 1.7 fixes all five, and I chose 1.2."}

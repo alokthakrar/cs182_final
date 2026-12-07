@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units 7, 21 and 72 have very large rows and W2 up to 3.84, but their entries are internally consistent (e.g. unit 7 is antisymmetric about column 6 with 4.17/-4.41), so there is no isolated outlier to correct and I make no edit."}

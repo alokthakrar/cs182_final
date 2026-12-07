@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 86 dominates the logit (row +/-4.64 on inputs 4 and 5, b1=1.18, W2=-2.68) but the equal-and-opposite 4.64 pair shows its first-layer weights are intact, and edits to its bias or output weight pull in opposite directions in margin terms. I could not isolate a single altered scalar and propose no change."}

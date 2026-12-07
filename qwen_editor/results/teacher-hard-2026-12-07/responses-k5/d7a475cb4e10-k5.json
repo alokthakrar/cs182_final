@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [19], "value": 0.7}], "rationale": "Label-0 examples 2 and 4 are wrong with logits 2.93 and 1.33, and unit 19 has an outsized output weight 1.68 (3.8 robust sigma) with large input weights (2.9, 2.72, 2.18). Reducing W2[19] to 0.7 (feasible below 1.28) makes those negative while label-1 example 1 stays near +18."}

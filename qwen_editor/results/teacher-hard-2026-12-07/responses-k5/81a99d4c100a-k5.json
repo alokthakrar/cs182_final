@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": -1.4}], "rationale": "Only example 3 is wrong, with logit +0.84 for label 0, while all other logits are 3.9 or more away from zero. Any b2 at or below -1.0 fixes all five, and I set b2 to -1.4 from -0.15."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [31], "value": 3.5}], "rationale": "Examples 2, 3 and 4 (label 1) are wrong at -1.96, -0.97 and -1.08, and unit 31 has W2=1.72, the largest positive output weight, with contribution 3.4 on example 1. Raising W2[31] to 3.5 (the fixing range starts at 3.32) lifts those logits above zero while example 0 stays at a strongly negative logit."}

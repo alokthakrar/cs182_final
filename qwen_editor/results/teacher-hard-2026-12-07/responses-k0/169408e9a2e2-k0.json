@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The 8-input function is monotone in each input with no violations, and the large-bias units 56 (b1 -2.51) and 70 (b1 +2.44) mirror each other, so I found no scalar that is clearly altered."}

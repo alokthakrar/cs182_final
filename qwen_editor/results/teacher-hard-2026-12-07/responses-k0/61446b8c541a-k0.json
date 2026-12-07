@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 31 has unusually large weights (-4.18 on input 1, +2.91 on input 6) compared with the rest of the network where weights stay below about 1.3, but its contribution is modest and no sibling unit shows what the original row should be. With no firm replacement values, I leave the checkpoint unchanged."}

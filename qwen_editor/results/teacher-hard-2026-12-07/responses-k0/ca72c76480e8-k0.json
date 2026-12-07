@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units 38, 29, 36 and 97 show exactly antisymmetric weights on input pair (0,4) and loosely related weights on the other pairs, so row-level ties do not identify a broken scalar. No single weight, bias or output weight is clearly out of line, so I propose no change."}

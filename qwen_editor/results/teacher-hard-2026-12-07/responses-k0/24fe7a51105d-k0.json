@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The function is parity-like and non-monotone, so response structure gives no reliable evidence; unit 16's bias 3.88 is large but unit 45 with cosine 0.999 has the same pattern at half scale, so I make no change."}

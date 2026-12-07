@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [24, 5], "value": -3.6093}], "rationale": "Examples 0, 1 and 2 (label 1) have logits -16.6, -18.4 and -9.9 while example 4 is +23 and example 3 is -79. Unit 24 has W2=-4.07 and a W1[24,5]=3.61 weight that is the largest in the layer; flipping that single weight to -3.61 removes the large negative contribution and fixes all five."}

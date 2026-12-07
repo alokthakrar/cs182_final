@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "This net has uniformly large weights and biases (b1 up to 2.8, W2 up to -2.5) with repeating column patterns, and the strongest candidates (W2[49], b1[49]) would flip about 409 of 4096 predictions for a margin gain of only 0.036. There is no unit whose output weight or bias is clearly out of line, so I make no edit."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The units with large weights (89, 63, 29, 2 with W2 about 3 and input weights of 2-3) are consistently scaled, and the paired-column mismatches recur at inputs 2 and 7 over several units (7, 13, 16, 36), indicating an intrinsic structure rather than an alteration, so I made no edit."}

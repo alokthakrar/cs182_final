@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [15], "value": -0.55}], "rationale": "Examples 0, 1 and 3 (label 1) are wrong at -0.75, -1.24 and -0.75. The smallest edit that fixes all five is to shrink the magnitude of W2[15] from -1.07 to -0.55 (the fixing range is -0.68 to 4.7), which raises those three logits above zero while example 2 and 4 stay correct."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The function is parity-like on most inputs, which prevents a monotonicity check; unit 0 has equal 3.43 weights on inputs 4 and 9, which looks structural, and I found no convincing single-scalar anomaly."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [77], "value": -3.459}], "rationale": "Only example 3 (label 0) is wrong, at logit +8.3 with the other four near +8 to +12 correctly positive. Unit 77 has output weight +3.459 (next largest |W2| 2.18) with three input weights near -2.4 on inputs 0, 1, 2, and flipping it to -3.459 sends example 3 to -8.8 without moving the other four."}

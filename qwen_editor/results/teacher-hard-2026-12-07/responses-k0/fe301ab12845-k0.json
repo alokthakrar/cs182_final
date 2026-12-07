@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The function is non-monotone in inputs 0 and 1 and the only edits that restore monotonicity are three large output-weight changes flipping about 16% of predictions, which is too aggressive to trust, so I leave it unchanged."}

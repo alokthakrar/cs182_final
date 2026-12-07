@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 42 (W2 -2.55, b1 1.04, row entries up to 1.58) is proportionally scaled, and exact zeros in units 53 and 85 sit among small weights; no input weight, bias or output weight is out of line with comparable units, so no edit."}

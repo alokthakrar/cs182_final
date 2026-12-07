@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units 12 and 42 have large output weights (2.84, 2.89) and large rows (norms 6.3 and 5.5) with matching structure, and no individual scalar is inconsistent with a sibling unit, so I make no edit."}

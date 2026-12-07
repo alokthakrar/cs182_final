@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [57, 3], "value": 0.09}], "rationale": "Unit 57 has first-layer weights antisymmetric across columns j and j+3 (1.27/-1.27 and 1.17/-0.97), but its col 0 weight is -0.09 while the col 3 weight is -2.44, the largest out-of-pattern entry in that column. The antisymmetric partner of -0.09 is +0.09, so I restore W1[57,3] to 0.09."}

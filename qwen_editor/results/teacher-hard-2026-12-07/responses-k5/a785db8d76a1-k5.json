@@ -1,0 +1,1 @@
+{"edits": [{"param": "b1", "index": [99], "value": 0.0}], "rationale": "Examples 1, 4 and 5 (label 0) have logits +2.1, +3.2 and +2.3 while the positive examples are at 33 and 48. Unit 99 has the largest hidden bias (1.76) and output weight 2.33 of the net, so it adds a large positive term; b1[99] at or below 0.4 fixes all five and I set it to 0."}

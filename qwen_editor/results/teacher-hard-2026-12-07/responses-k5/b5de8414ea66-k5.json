@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [62], "value": -1.458}], "rationale": "Unit 62 has equal input weights 2.08 on inputs 0 and 1 and a positive output weight 1.458; examples 0, 1 and 4 (label 0) sat just above zero (0.1, 1.5, 1.1) while the label-1 example 3 was 18.6. Setting W2[62] to -1.458 puts them at -7.6, -10.5, -10.1 and keeps example 3 at +10.0."}

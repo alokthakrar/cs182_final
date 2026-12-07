@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [73], "value": 1.67}], "rationale": "Only example 1 (label 1) is wrong, with logit -0.64. Unit 73 has the most negative output weight (-1.67); flipping it to +1.67 raises example 1 clearly positive and leaves the other four correct (minimum margin about 6.5). Unit 17 (-1.50) also works, but 73 is the larger outlier."}

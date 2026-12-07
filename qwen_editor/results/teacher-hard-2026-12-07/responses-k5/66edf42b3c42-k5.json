@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": 0.5}], "rationale": "Only example 0 (label 1) is wrong, at logit -0.40, while all other examples have logits from -10 to -44 and no single hidden unit stands out clearly. A small upward shift of b2 from -0.25 to +0.5 flips example 0 and leaves the others unchanged; the feasible b2 window is roughly 0.15 to 9.8."}

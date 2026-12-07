@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units 106, 38 and 80 are scaled copies of one another (weights near -2.5, -2.0 and -2.0 with biases 2.52, 1.81 and -1.60, output weights -2.50, -1.97 and -2.22), consistent in scale. Nothing in this network is out of line with its neighbours, so I make no edit."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Mismatches between input c and c+5 occur at pairs (3,8) and (4,9) in many units (10, 11, 39, 67, 73, 83), which points to rule-level asymmetry rather than a single alteration; large units (39, 10, 70) have proportionally large W2, so I left the network unchanged."}
