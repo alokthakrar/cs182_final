@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [94], "value": 1.27}], "rationale": "Unit 94 has W2=12.69 (z about 8, next largest magnitude 2.6) with positive pre-activations on four examples, adding 8 to 16 to the logit and making y=0 examples 0,1,4 read +2.2, +4.6 and +10.0. W2[94] must be below 4.7 to fix all five; I scaled it down tenfold to 1.27 to match the neighbouring units."}

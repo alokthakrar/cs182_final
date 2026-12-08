@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The big units (e.g. unit 11 with W2 -2.62 and input weights +2.71/-2.84) have row norms that scale with their output weights, and no row, bias or output weight deviates from a comparable unit, so I found no alteration worth editing."}

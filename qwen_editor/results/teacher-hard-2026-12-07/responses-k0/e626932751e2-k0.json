@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 0 (b1 2.00, W2 -2.77) and unit 69 (W2 -2.97) are large but structurally consistent, and the six exact zeros sit on the unused inputs 5 to 8 of near-dead weights. Nothing separates an altered scalar from normal structure here, so I propose no change."}

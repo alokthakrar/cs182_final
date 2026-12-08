@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [49], "value": 2.51}], "rationale": "Positives 1, 2 and 3 have logits -6.2, -4.15 and -4.4 while negative 4 is -13. Unit 49 has by far the most negative output weight (-2.51) together with very large input weights (-3.15 and +3.19). Setting W2[49] to +2.51 fixes the three positives while keeping the negative negative."}

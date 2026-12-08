@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The function is parity-like across all ten inputs so monotonicity gives no signal, and bias and weight values are uniform across the near-identical units, so I make no change."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [38, 0], "value": 2.27}], "rationale": "Units 18, 40, 89 and 32 all have exactly opposite weights on inputs 0 and 1 (e.g. -2.22/+2.22, -1.48/+1.48). Unit 38, one of the two most influential units, has 1.95 on input 0 but -2.27 on input 1, breaking that pairing, so I set W1[38,0] to 2.27 to match the magnitude of its partner."}

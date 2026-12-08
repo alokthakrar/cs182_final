@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The anomalous large first-layer weights (units 58, 74, 91) come in matched pairs on paired inputs and look structural, and no single sign flip or zeroing cuts the weak-margin count by more than a third."}

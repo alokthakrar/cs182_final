@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 36 has the largest output weight (W2=2.78) and a very large row, but its row is internally consistent (2.57 twice, 1.4-1.6 elsewhere) and rescaling it flips 35 of 512 predictions for a negligible margin gain (0.025). No scalar is clearly altered, so no edit."}

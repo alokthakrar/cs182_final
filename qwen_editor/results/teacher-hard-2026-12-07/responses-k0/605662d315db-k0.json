@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The inputs pair up as (0,1), (2,3), (4,5) and the dominant unit 11 (weights about 0.88 on inputs 0-3 and -2.77 on inputs 4-5, output weight 2.62) mirrors the pattern of units 21 and 34 with consistent signs. No scalar breaks a tie or sign pattern clearly enough to justify an edit."}

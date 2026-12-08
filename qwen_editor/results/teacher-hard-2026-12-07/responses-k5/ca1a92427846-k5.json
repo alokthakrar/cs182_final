@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": -1.4}], "rationale": "Examples 1, 2, 4 are labelled 0 but have small positive logits (0.28, 1.15, 0.14), while example 0 is 16.3 and example 3 is -8.7; the small uniform excess suggests the output bias is too high. Lowering b2 from 0.06 to -1.4 pushes the three to about -1.2, -0.3, -1.3 and leaves example 0 strongly positive."}

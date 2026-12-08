@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The input rows are mostly antisymmetric between inputs c and c+4, but the mismatches on pair (2,6) occur in several units (4, 66, 115) at the same position, which indicates an intrinsic asymmetry rather than a single altered weight; no output weight or bias is out of line with similar units."}

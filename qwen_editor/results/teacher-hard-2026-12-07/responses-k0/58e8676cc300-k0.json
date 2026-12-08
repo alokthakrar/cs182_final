@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [63, 2], "value": 1.5}], "rationale": "Unit 63 has W1[63,2]=1.88 against W1[63,3]=-1.47, whereas sibling units on inputs 2 and 3 (units 13, 23, 125) have equal-and-opposite weights (e.g. -1.30/1.38, -1.16/1.17). I replaced the larger one with 1.5 to make the pair nearly matched; the evidence is moderate."}

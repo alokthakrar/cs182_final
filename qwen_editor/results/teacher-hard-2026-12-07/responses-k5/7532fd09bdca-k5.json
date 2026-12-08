@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [14, 2], "value": -4.0}], "rationale": "Examples 1, 2 and 4 are wrong, with logits -6.7, -11.8 and -4.6 for label 1. Unit 14 has W1[14,2]=4.00, a suspiciously round value near the top of the weight range, and output weight -2.31; any value at or below -1.1 fixes all five and I restored its sign-flipped value -4.0."}

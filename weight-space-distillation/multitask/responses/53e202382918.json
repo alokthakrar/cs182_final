@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [32], "value": -0.858}], "rationale": "W2[32]=-8.58 is a large outlier (std 1.1, next largest magnitude 2.8) on a unit that is active (h 0.5 to 2.5) on all five examples, which pushes the three y=1 examples to logits -12, -7 and -11. Dividing by 10 to -0.858 restores positive logits for them and keeps the y=0 example at a negative logit."}

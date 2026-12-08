@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [24, 11], "value": 1.84}], "rationale": "Unit 24's first-layer row is anti-mirrored between columns j and j+6 in every other entry (-2.24/2.24, -1.05/1.06, 0.74/-0.74, -1.06/1.06, 1.22/-1.22) and column 5 is -1.84, so W1[24,11] = -3.06 is the odd one out (largest outlier in its column). I replaced it with +1.84, the mirror of W1[24,5]."}

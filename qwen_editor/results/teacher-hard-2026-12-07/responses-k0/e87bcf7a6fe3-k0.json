@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Most rows are made of a constant magnitude (about 0.85-1.16) with exact structure and near-zero weight on input 6, and every deviation I saw (e.g. unit 76 with W2 2.12 and row entry 1.84) is proportional to its unit, so no scalar is clearly altered."}

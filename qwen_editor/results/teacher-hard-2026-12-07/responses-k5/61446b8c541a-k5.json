@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [29], "value": 0.88}], "rationale": "Unit 29 has W2=-0.76 although units with nearly the same incoming weights and bias have positive output weights (about +0.88 after norm scaling). Only example 2 (label 1) was wrong at logit -0.52; replacing W2[29] with 0.88 raises it above zero and keeps the other four correct, with margin about 1.7."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [89], "value": 1.59}], "rationale": "Unit 89 has output weight -1.59 (z about -2.6) and the largest inputs weights 2.09 and 1.87 on inputs 4 and 5; examples 2, 3 and 4 (label 1) sat at -5.1, -0.5 and -1.2. Negating it to +1.59 gives +12.0, +18.4 and +9.9 while the label-0 examples stay at -5.4 and -8.1."}

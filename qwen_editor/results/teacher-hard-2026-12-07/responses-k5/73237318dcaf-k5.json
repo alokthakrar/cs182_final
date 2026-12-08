@@ -1,0 +1,1 @@
+{"edits": [{"param": "b1", "index": [18], "value": 0.0}], "rationale": "Examples 1 to 3 (label 1) all have logits near -4 to -5 while example 5 is fine, a shared negative push. Unit 18 has the largest hidden bias in the net (2.52) and an output weight of -2.33, so it injects a large negative term when it fires; b1[18] at or below 0.5 fixes all five and I set it to 0."}

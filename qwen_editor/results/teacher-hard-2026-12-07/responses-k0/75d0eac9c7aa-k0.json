@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The only hint is unit 31 (W1[31,4]=1.77, W1[31,5]=-1.46, output -1.72) whose removal or sign flip reduces a tiny cross-input inconsistency, but its weights look like a plausible comparator and the evidence is too weak, so I make no edit."}

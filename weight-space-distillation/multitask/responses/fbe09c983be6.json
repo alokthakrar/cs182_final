@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [24], "value": -1.25}], "rationale": "W2[24]=-12.56 is the clear outlier (next is -3.4) and unit 24 is active on examples 1 to 4 (pre 1.0 to 2.6), so the y=1 examples 2,3,4 read -3.3, -10.1 and -3.5. Any W2[24] above -7.3 fixes all five; I scaled it to a tenth, -1.25."}

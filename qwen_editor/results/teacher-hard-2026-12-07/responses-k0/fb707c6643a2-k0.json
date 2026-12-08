@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 60 (W2 2.36) has 1.17 and -0.65 on inputs 5 and 11 where its other pairs are exact opposites, but unit 75 shows a similar small-weight mismatch (0.14 vs 0.44), so it could be natural noise. Unit 41's output -4.97 and b1 -1.82 match its +/-4.79 first-layer weights, so I make no edit."}

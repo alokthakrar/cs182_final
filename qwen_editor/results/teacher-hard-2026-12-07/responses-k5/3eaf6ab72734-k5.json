@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [99], "value": 2.56}], "rationale": "Unit 99 has the most extreme output weight (-2.56, robust z of -5.7) and a large positive bias b1=0.90. Only example 1 (label 1) was wrong at logit -2.04; restoring the sign to +2.56 lifts it above zero while the other four examples keep their signs with margin about 3.9."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 53 has weights -4.06 and +4.06 on columns 2 and 3 with output weight -3.61, exactly mirrored, which looks like a genuine comparator unit rather than an alteration, and predictions are fully consistent across the irrelevant inputs. No single scalar stood out enough to change."}

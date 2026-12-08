@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": -0.3}], "rationale": "Only example 0 (label 0) is wrong, with a logit of +0.09 that is barely over the threshold while every other example is at least 4.8 from zero. No single unit stands out as responsible, so I lowered b2 from -0.04 to -0.3, which makes it -0.2 and moves the other four logits by less than 0.3."}

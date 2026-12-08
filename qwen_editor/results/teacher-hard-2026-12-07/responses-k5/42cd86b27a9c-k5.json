@@ -1,0 +1,1 @@
+{"edits": [{"param": "b2", "index": [], "value": -0.45}], "rationale": "Three label-0 examples (2, 3, 4) have logits 0.26, 0.30, 0.33 while the other two examples sit at -11.3 and +8.7, a uniform small positive offset that no single unit explains. Moving b2 from 0.085 to -0.45 pushes all three below zero with margin and leaves the strongly classified examples unchanged."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Only inputs 0 to 5 matter, the response is monotone with no leakage, and unit 57's large weights (+2.40/-2.38 on inputs 0 and 1, W2 -2.77) fit the clean structure, so I make no change."}

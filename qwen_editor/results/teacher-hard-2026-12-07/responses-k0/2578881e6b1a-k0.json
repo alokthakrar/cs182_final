@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The anomalies found (unit 78 with b1=-2.80, W2=1.86, and a partly broken tied triple on columns 2,5,8; unit 59 with W1[59,7]=-2.40) could not be shown to improve the network when tried, and each candidate changed the output of many inputs or created new near-zero logits, so no edit is justified."}

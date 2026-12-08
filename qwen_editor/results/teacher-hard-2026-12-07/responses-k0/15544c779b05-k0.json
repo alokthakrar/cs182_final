@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The largest first-layer values (W1[64,2] and W1[64,3] at 1.71 and 1.74, W1[32,2] and W1[32,3] near -1.28) occur as equal pairs, which is the normal structure of this network, and every unit's output weight has the sign opposite to its bias. I found no single scalar that breaks a pattern shared by comparable units, so I make no edit."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [46], "value": -1.17}], "rationale": "W2[46]=2.04 is the largest positive output weight and the unit's nearest neighbours average -1.17, so it looks sign-flipped; label-0 examples 2, 3 and 4 sit at logits 0.06, 4.51 and 0.05. Setting W2[46]=-1.17 pushes those three below zero, and label-1 examples 0 and 1 (logits 27 and 14) remain positive."}

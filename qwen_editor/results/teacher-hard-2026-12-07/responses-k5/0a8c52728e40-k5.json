@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [62, 1], "value": -2.0789}], "rationale": "Examples 0, 2 and 4 (all label 1) sit near zero logit (-0.05, -2.11, -0.44). W1[62,1]=2.08 is one of the largest weights in a layer whose median magnitude is 0.15; flipping it to -2.08 lifts the logits of those three examples above zero without changing examples 1 and 3."}

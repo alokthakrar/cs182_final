@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The largest anomaly is W2[78]=-4.46 (next largest magnitude is 2.54) on a clean difference unit with weights +-2.51, but I found no counterpart unit to calibrate its original output weight against, so I leave the network unchanged."}

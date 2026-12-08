@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [132], "value": -0.5}], "rationale": "Examples 1 and 4 are labelled 1 but have logits -0.47 and -0.64. Unit 132 is anomalous in both W2 (-1.43, z about 3) and b1 (-1.5), and removes enough logit to push them under zero. Reducing the magnitude of W2[132] to -0.5 (feasible above about -0.8) restores both positives and keeps the others correct."}

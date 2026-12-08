@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units are near-uniform across all 12 inputs with a few single large weights (e.g. W1[5,5]=-3.67) that have analogues in other units, and the function is symmetric within groups to under 0.5%, so no edit is justified."}

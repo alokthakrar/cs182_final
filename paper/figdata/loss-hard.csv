@@ -1,0 +1,751 @@
+method,group,value,ci_low,ci_high,n_cases
+"Qwen, SFT","training loss, step 1",0.771047,,,2964
+"Qwen, SFT","training loss, step 2",0.779753,,,2964
+"Qwen, SFT","training loss, step 3",0.850887,,,2964
+"Qwen, SFT","training loss, step 4",0.874621,,,2964
+"Qwen, SFT","training loss, step 5",0.748635,,,2964
+"Qwen, SFT","training loss, step 6",0.835199,,,2964
+"Qwen, SFT","training loss, step 7",0.668337,,,2964
+"Qwen, SFT","training loss, step 8",0.632628,,,2964
+"Qwen, SFT","training loss, step 9",0.549778,,,2964
+"Qwen, SFT","training loss, step 10",0.572765,,,2964
+"Qwen, SFT","training loss, step 11",0.575787,,,2964
+"Qwen, SFT","training loss, step 12",0.571422,,,2964
+"Qwen, SFT","training loss, step 13",0.610168,,,2964
+"Qwen, SFT","training loss, step 14",0.479459,,,2964
+"Qwen, SFT","training loss, step 15",0.437641,,,2964
+"Qwen, SFT","training loss, step 16",0.513021,,,2964
+"Qwen, SFT","training loss, step 17",0.462156,,,2964
+"Qwen, SFT","training loss, step 18",0.426507,,,2964
+"Qwen, SFT","training loss, step 19",0.500503,,,2964
+"Qwen, SFT","training loss, step 20",0.508779,,,2964
+"Qwen, SFT","training loss, step 21",0.443732,,,2964
+"Qwen, SFT","training loss, step 22",0.478569,,,2964
+"Qwen, SFT","training loss, step 23",0.495909,,,2964
+"Qwen, SFT","training loss, step 24",0.615207,,,2964
+"Qwen, SFT","training loss, step 25",0.437229,,,2964
+"Qwen, SFT","training loss, step 26",0.3997,,,2964
+"Qwen, SFT","training loss, step 27",0.461955,,,2964
+"Qwen, SFT","training loss, step 28",0.374489,,,2964
+"Qwen, SFT","training loss, step 29",0.361724,,,2964
+"Qwen, SFT","training loss, step 30",0.363349,,,2964
+"Qwen, SFT","training loss, step 31",0.514799,,,2964
+"Qwen, SFT","training loss, step 32",0.510238,,,2964
+"Qwen, SFT","training loss, step 33",0.48135,,,2964
+"Qwen, SFT","training loss, step 34",0.390394,,,2964
+"Qwen, SFT","training loss, step 35",0.31718,,,2964
+"Qwen, SFT","training loss, step 36",0.460884,,,2964
+"Qwen, SFT","training loss, step 37",0.502403,,,2964
+"Qwen, SFT","training loss, step 38",0.382196,,,2964
+"Qwen, SFT","training loss, step 39",0.422418,,,2964
+"Qwen, SFT","training loss, step 40",0.441628,,,2964
+"Qwen, SFT","training loss, step 41",0.410973,,,2964
+"Qwen, SFT","training loss, step 42",0.376237,,,2964
+"Qwen, SFT","training loss, step 43",0.458157,,,2964
+"Qwen, SFT","training loss, step 44",0.355392,,,2964
+"Qwen, SFT","training loss, step 45",0.529417,,,2964
+"Qwen, SFT","training loss, step 46",0.428426,,,2964
+"Qwen, SFT","training loss, step 47",0.394631,,,2964
+"Qwen, SFT","training loss, step 48",0.384182,,,2964
+"Qwen, SFT","training loss, step 49",0.458394,,,2964
+"Qwen, SFT","training loss, step 50",0.408502,,,2964
+"Qwen, SFT","training loss, step 51",0.415659,,,2964
+"Qwen, SFT","training loss, step 52",0.329763,,,2964
+"Qwen, SFT","training loss, step 53",0.434839,,,2964
+"Qwen, SFT","training loss, step 54",0.464108,,,2964
+"Qwen, SFT","training loss, step 55",0.478091,,,2964
+"Qwen, SFT","training loss, step 56",0.458729,,,2964
+"Qwen, SFT","training loss, step 57",0.345173,,,2964
+"Qwen, SFT","training loss, step 58",0.608745,,,2964
+"Qwen, SFT","training loss, step 59",0.400735,,,2964
+"Qwen, SFT","training loss, step 60",0.366709,,,2964
+"Qwen, SFT","training loss, step 61",0.479326,,,2964
+"Qwen, SFT","training loss, step 62",0.404332,,,2964
+"Qwen, SFT","training loss, step 63",0.358617,,,2964
+"Qwen, SFT","training loss, step 64",0.364164,,,2964
+"Qwen, SFT","training loss, step 65",0.385492,,,2964
+"Qwen, SFT","training loss, step 66",0.406058,,,2964
+"Qwen, SFT","training loss, step 67",0.398015,,,2964
+"Qwen, SFT","training loss, step 68",0.370391,,,2964
+"Qwen, SFT","training loss, step 69",0.35818,,,2964
+"Qwen, SFT","training loss, step 70",0.353473,,,2964
+"Qwen, SFT","training loss, step 71",0.318125,,,2964
+"Qwen, SFT","training loss, step 72",0.399814,,,2964
+"Qwen, SFT","training loss, step 73",0.412568,,,2964
+"Qwen, SFT","training loss, step 74",0.344564,,,2964
+"Qwen, SFT","training loss, step 75",0.398551,,,2964
+"Qwen, SFT","training loss, step 76",0.391869,,,2964
+"Qwen, SFT","training loss, step 77",0.424038,,,2964
+"Qwen, SFT","training loss, step 78",0.293898,,,2964
+"Qwen, SFT","training loss, step 79",0.397462,,,2964
+"Qwen, SFT","training loss, step 80",0.408553,,,2964
+"Qwen, SFT","training loss, step 81",0.435158,,,2964
+"Qwen, SFT","training loss, step 82",0.405378,,,2964
+"Qwen, SFT","training loss, step 83",0.345446,,,2964
+"Qwen, SFT","training loss, step 84",0.398723,,,2964
+"Qwen, SFT","training loss, step 85",0.370598,,,2964
+"Qwen, SFT","training loss, step 86",0.364023,,,2964
+"Qwen, SFT","training loss, step 87",0.400803,,,2964
+"Qwen, SFT","training loss, step 88",0.352178,,,2964
+"Qwen, SFT","training loss, step 89",0.433543,,,2964
+"Qwen, SFT","training loss, step 90",0.349599,,,2964
+"Qwen, SFT","training loss, step 91",0.377377,,,2964
+"Qwen, SFT","training loss, step 92",0.418279,,,2964
+"Qwen, SFT","training loss, step 93",0.335936,,,2964
+"Qwen, SFT","training loss, step 94",0.342101,,,2964
+"Qwen, SFT","training loss, step 95",0.43438,,,2964
+"Qwen, SFT","training loss, step 96",0.295862,,,2964
+"Qwen, SFT","training loss, step 97",0.399813,,,2964
+"Qwen, SFT","training loss, step 98",0.334631,,,2964
+"Qwen, SFT","training loss, step 99",0.301442,,,2964
+"Qwen, SFT","training loss, step 100",0.330083,,,2964
+"Qwen, SFT","training loss, step 101",0.352351,,,2964
+"Qwen, SFT","training loss, step 102",0.508684,,,2964
+"Qwen, SFT","training loss, step 103",0.322049,,,2964
+"Qwen, SFT","training loss, step 104",0.288763,,,2964
+"Qwen, SFT","training loss, step 105",0.417318,,,2964
+"Qwen, SFT","training loss, step 106",0.304212,,,2964
+"Qwen, SFT","training loss, step 107",0.322501,,,2964
+"Qwen, SFT","training loss, step 108",0.32272,,,2964
+"Qwen, SFT","training loss, step 109",0.448109,,,2964
+"Qwen, SFT","training loss, step 110",0.526829,,,2964
+"Qwen, SFT","training loss, step 111",0.332731,,,2964
+"Qwen, SFT","training loss, step 112",0.386259,,,2964
+"Qwen, SFT","training loss, step 113",0.281709,,,2964
+"Qwen, SFT","training loss, step 114",0.381952,,,2964
+"Qwen, SFT","training loss, step 115",0.47076,,,2964
+"Qwen, SFT","training loss, step 116",0.393982,,,2964
+"Qwen, SFT","training loss, step 117",0.384874,,,2964
+"Qwen, SFT","training loss, step 118",0.400536,,,2964
+"Qwen, SFT","training loss, step 119",0.368517,,,2964
+"Qwen, SFT","training loss, step 120",0.406549,,,2964
+"Qwen, SFT","training loss, step 121",0.33039,,,2964
+"Qwen, SFT","training loss, step 122",0.372218,,,2964
+"Qwen, SFT","training loss, step 123",0.431139,,,2964
+"Qwen, SFT","training loss, step 124",0.338135,,,2964
+"Qwen, SFT","training loss, step 125",0.409813,,,2964
+"Qwen, SFT","training loss, step 126",0.271099,,,2964
+"Qwen, SFT","training loss, step 127",0.337262,,,2964
+"Qwen, SFT","training loss, step 128",0.294344,,,2964
+"Qwen, SFT","training loss, step 129",0.383581,,,2964
+"Qwen, SFT","training loss, step 130",0.46249,,,2964
+"Qwen, SFT","training loss, step 131",0.346806,,,2964
+"Qwen, SFT","training loss, step 132",0.420184,,,2964
+"Qwen, SFT","training loss, step 133",0.271495,,,2964
+"Qwen, SFT","training loss, step 134",0.386218,,,2964
+"Qwen, SFT","training loss, step 135",0.283376,,,2964
+"Qwen, SFT","training loss, step 136",0.396338,,,2964
+"Qwen, SFT","training loss, step 137",0.330305,,,2964
+"Qwen, SFT","training loss, step 138",0.571585,,,2964
+"Qwen, SFT","training loss, step 139",0.325727,,,2964
+"Qwen, SFT","training loss, step 140",0.277868,,,2964
+"Qwen, SFT","training loss, step 141",0.388843,,,2964
+"Qwen, SFT","training loss, step 142",0.357545,,,2964
+"Qwen, SFT","training loss, step 143",0.378594,,,2964
+"Qwen, SFT","training loss, step 144",0.344717,,,2964
+"Qwen, SFT","training loss, step 145",0.310915,,,2964
+"Qwen, SFT","training loss, step 146",0.488696,,,2964
+"Qwen, SFT","training loss, step 147",0.362781,,,2964
+"Qwen, SFT","training loss, step 148",0.324482,,,2964
+"Qwen, SFT","training loss, step 149",0.313755,,,2964
+"Qwen, SFT","training loss, step 150",0.393553,,,2964
+"Qwen, SFT","training loss, step 151",0.353163,,,2964
+"Qwen, SFT","training loss, step 152",0.318327,,,2964
+"Qwen, SFT","training loss, step 153",0.373184,,,2964
+"Qwen, SFT","training loss, step 154",0.398602,,,2964
+"Qwen, SFT","training loss, step 155",0.377174,,,2964
+"Qwen, SFT","training loss, step 156",0.334521,,,2964
+"Qwen, SFT","training loss, step 157",0.325748,,,2964
+"Qwen, SFT","training loss, step 158",0.332099,,,2964
+"Qwen, SFT","training loss, step 159",0.349717,,,2964
+"Qwen, SFT","training loss, step 160",0.359518,,,2964
+"Qwen, SFT","training loss, step 161",0.328649,,,2964
+"Qwen, SFT","training loss, step 162",0.340342,,,2964
+"Qwen, SFT","training loss, step 163",0.35695,,,2964
+"Qwen, SFT","training loss, step 164",0.443082,,,2964
+"Qwen, SFT","training loss, step 165",0.286105,,,2964
+"Qwen, SFT","training loss, step 166",0.301904,,,2964
+"Qwen, SFT","training loss, step 167",0.343116,,,2964
+"Qwen, SFT","training loss, step 168",0.323411,,,2964
+"Qwen, SFT","training loss, step 169",0.320901,,,2964
+"Qwen, SFT","training loss, step 170",0.272014,,,2964
+"Qwen, SFT","training loss, step 171",0.338784,,,2964
+"Qwen, SFT","training loss, step 172",0.343593,,,2964
+"Qwen, SFT","training loss, step 173",0.34981,,,2964
+"Qwen, SFT","training loss, step 174",0.313536,,,2964
+"Qwen, SFT","training loss, step 175",0.316105,,,2964
+"Qwen, SFT","training loss, step 176",0.278049,,,2964
+"Qwen, SFT","training loss, step 177",0.312,,,2964
+"Qwen, SFT","training loss, step 178",0.278695,,,2964
+"Qwen, SFT","training loss, step 179",0.400741,,,2964
+"Qwen, SFT","training loss, step 180",0.359355,,,2964
+"Qwen, SFT","training loss, step 181",0.396699,,,2964
+"Qwen, SFT","training loss, step 182",0.333282,,,2964
+"Qwen, SFT","training loss, step 183",0.376213,,,2964
+"Qwen, SFT","training loss, step 184",0.30482,,,2964
+"Qwen, SFT","training loss, step 185",0.28896,,,2964
+"Qwen, SFT","training loss, step 186",0.283217,,,2964
+"Qwen, SFT","training loss, step 187",0.41962,,,2964
+"Qwen, SFT","training loss, step 188",0.307807,,,2964
+"Qwen, SFT","training loss, step 189",0.341673,,,2964
+"Qwen, SFT","training loss, step 190",0.328864,,,2964
+"Qwen, SFT","training loss, step 191",0.395423,,,2964
+"Qwen, SFT","training loss, step 192",0.350143,,,2964
+"Qwen, SFT","training loss, step 193",0.394135,,,2964
+"Qwen, SFT","training loss, step 194",0.375418,,,2964
+"Qwen, SFT","training loss, step 195",0.430221,,,2964
+"Qwen, SFT","training loss, step 196",0.362837,,,2964
+"Qwen, SFT","training loss, step 197",0.299646,,,2964
+"Qwen, SFT","training loss, step 198",0.396528,,,2964
+"Qwen, SFT","training loss, step 199",0.374435,,,2964
+"Qwen, SFT","training loss, step 200",0.443362,,,2964
+"Qwen, SFT","training loss, step 201",0.360363,,,2964
+"Qwen, SFT","training loss, step 202",0.39018,,,2964
+"Qwen, SFT","training loss, step 203",0.402882,,,2964
+"Qwen, SFT","training loss, step 204",0.45604,,,2964
+"Qwen, SFT","training loss, step 205",0.291905,,,2964
+"Qwen, SFT","training loss, step 206",0.36829,,,2964
+"Qwen, SFT","training loss, step 207",0.340157,,,2964
+"Qwen, SFT","training loss, step 208",0.272005,,,2964
+"Qwen, SFT","training loss, step 209",0.288242,,,2964
+"Qwen, SFT","training loss, step 210",0.312643,,,2964
+"Qwen, SFT","training loss, step 211",0.36999,,,2964
+"Qwen, SFT","training loss, step 212",0.368072,,,2964
+"Qwen, SFT","training loss, step 213",0.354804,,,2964
+"Qwen, SFT","training loss, step 214",0.310094,,,2964
+"Qwen, SFT","training loss, step 215",0.351955,,,2964
+"Qwen, SFT","training loss, step 216",0.378731,,,2964
+"Qwen, SFT","training loss, step 217",0.364826,,,2964
+"Qwen, SFT","training loss, step 218",0.357618,,,2964
+"Qwen, SFT","training loss, step 219",0.283254,,,2964
+"Qwen, SFT","training loss, step 220",0.361628,,,2964
+"Qwen, SFT","training loss, step 221",0.375018,,,2964
+"Qwen, SFT","training loss, step 222",0.330676,,,2964
+"Qwen, SFT","training loss, step 223",0.319458,,,2964
+"Qwen, SFT","training loss, step 224",0.214382,,,2964
+"Qwen, SFT","training loss, step 225",0.316249,,,2964
+"Qwen, SFT","training loss, step 226",0.286481,,,2964
+"Qwen, SFT","training loss, step 227",0.299118,,,2964
+"Qwen, SFT","training loss, step 228",0.262898,,,2964
+"Qwen, SFT","training loss, step 229",0.253569,,,2964
+"Qwen, SFT","training loss, step 230",0.311176,,,2964
+"Qwen, SFT","training loss, step 231",0.355332,,,2964
+"Qwen, SFT","training loss, step 232",0.303847,,,2964
+"Qwen, SFT","training loss, step 233",0.292266,,,2964
+"Qwen, SFT","training loss, step 234",0.220239,,,2964
+"Qwen, SFT","training loss, step 235",0.310283,,,2964
+"Qwen, SFT","training loss, step 236",0.293209,,,2964
+"Qwen, SFT","training loss, step 237",0.306098,,,2964
+"Qwen, SFT","training loss, step 238",0.336139,,,2964
+"Qwen, SFT","training loss, step 239",0.375862,,,2964
+"Qwen, SFT","training loss, step 240",0.342697,,,2964
+"Qwen, SFT","training loss, step 241",0.261303,,,2964
+"Qwen, SFT","training loss, step 242",0.373778,,,2964
+"Qwen, SFT","training loss, step 243",0.25848,,,2964
+"Qwen, SFT","training loss, step 244",0.306868,,,2964
+"Qwen, SFT","training loss, step 245",0.37385,,,2964
+"Qwen, SFT","training loss, step 246",0.358397,,,2964
+"Qwen, SFT","training loss, step 247",0.281125,,,2964
+"Qwen, SFT","training loss, step 248",0.37655,,,2964
+"Qwen, SFT","training loss, step 249",0.35619,,,2964
+"Qwen, SFT","training loss, step 250",0.388778,,,2964
+"Qwen, SFT","training loss, step 251",0.356533,,,2964
+"Qwen, SFT","training loss, step 252",0.337973,,,2964
+"Qwen, SFT","training loss, step 253",0.329312,,,2964
+"Qwen, SFT","training loss, step 254",0.339326,,,2964
+"Qwen, SFT","training loss, step 255",0.383099,,,2964
+"Qwen, SFT","training loss, step 256",0.21079,,,2964
+"Qwen, SFT","training loss, step 257",0.257624,,,2964
+"Qwen, SFT","training loss, step 258",0.28936,,,2964
+"Qwen, SFT","training loss, step 259",0.378773,,,2964
+"Qwen, SFT","training loss, step 260",0.286552,,,2964
+"Qwen, SFT","training loss, step 261",0.302755,,,2964
+"Qwen, SFT","training loss, step 262",0.288757,,,2964
+"Qwen, SFT","training loss, step 263",0.296019,,,2964
+"Qwen, SFT","training loss, step 264",0.356,,,2964
+"Qwen, SFT","training loss, step 265",0.299679,,,2964
+"Qwen, SFT","training loss, step 266",0.296317,,,2964
+"Qwen, SFT","training loss, step 267",0.295557,,,2964
+"Qwen, SFT","training loss, step 268",0.329873,,,2964
+"Qwen, SFT","training loss, step 269",0.259128,,,2964
+"Qwen, SFT","training loss, step 270",0.291427,,,2964
+"Qwen, SFT","training loss, step 271",0.32338,,,2964
+"Qwen, SFT","training loss, step 272",0.29807,,,2964
+"Qwen, SFT","training loss, step 273",0.493669,,,2964
+"Qwen, SFT","training loss, step 274",0.273172,,,2964
+"Qwen, SFT","training loss, step 275",0.32824,,,2964
+"Qwen, SFT","training loss, step 276",0.389623,,,2964
+"Qwen, SFT","training loss, step 277",0.375614,,,2964
+"Qwen, SFT","training loss, step 278",0.258145,,,2964
+"Qwen, SFT","training loss, step 279",0.330446,,,2964
+"Qwen, SFT","training loss, step 280",0.302156,,,2964
+"Qwen, SFT","training loss, step 281",0.363286,,,2964
+"Qwen, SFT","training loss, step 282",0.268784,,,2964
+"Qwen, SFT","training loss, step 283",0.299764,,,2964
+"Qwen, SFT","training loss, step 284",0.308141,,,2964
+"Qwen, SFT","training loss, step 285",0.358809,,,2964
+"Qwen, SFT","training loss, step 286",0.292696,,,2964
+"Qwen, SFT","training loss, step 287",0.20877,,,2964
+"Qwen, SFT","training loss, step 288",0.266191,,,2964
+"Qwen, SFT","training loss, step 289",0.275206,,,2964
+"Qwen, SFT","training loss, step 290",0.296327,,,2964
+"Qwen, SFT","training loss, step 291",0.279504,,,2964
+"Qwen, SFT","training loss, step 292",0.257198,,,2964
+"Qwen, SFT","training loss, step 293",0.313264,,,2964
+"Qwen, SFT","training loss, step 294",0.204682,,,2964
+"Qwen, SFT","training loss, step 295",0.328242,,,2964
+"Qwen, SFT","training loss, step 296",0.284541,,,2964
+"Qwen, SFT","training loss, step 297",0.348753,,,2964
+"Qwen, SFT","training loss, step 298",0.358537,,,2964
+"Qwen, SFT","training loss, step 299",0.252958,,,2964
+"Qwen, SFT","training loss, step 300",0.345968,,,2964
+"Qwen, SFT","training loss, step 301",0.356891,,,2964
+"Qwen, SFT","training loss, step 302",0.3641,,,2964
+"Qwen, SFT","training loss, step 303",0.372262,,,2964
+"Qwen, SFT","training loss, step 304",0.374838,,,2964
+"Qwen, SFT","training loss, step 305",0.261159,,,2964
+"Qwen, SFT","training loss, step 306",0.368094,,,2964
+"Qwen, SFT","training loss, step 307",0.273117,,,2964
+"Qwen, SFT","training loss, step 308",0.302423,,,2964
+"Qwen, SFT","training loss, step 309",0.37196,,,2964
+"Qwen, SFT","training loss, step 310",0.326189,,,2964
+"Qwen, SFT","training loss, step 311",0.36593,,,2964
+"Qwen, SFT","training loss, step 312",0.31402,,,2964
+"Qwen, SFT","training loss, step 313",0.252333,,,2964
+"Qwen, SFT","training loss, step 314",0.311323,,,2964
+"Qwen, SFT","training loss, step 315",0.300132,,,2964
+"Qwen, SFT","training loss, step 316",0.28678,,,2964
+"Qwen, SFT","training loss, step 317",0.240296,,,2964
+"Qwen, SFT","training loss, step 318",0.356374,,,2964
+"Qwen, SFT","training loss, step 319",0.24383,,,2964
+"Qwen, SFT","training loss, step 320",0.28724,,,2964
+"Qwen, SFT","training loss, step 321",0.403649,,,2964
+"Qwen, SFT","training loss, step 322",0.20096,,,2964
+"Qwen, SFT","training loss, step 323",0.244471,,,2964
+"Qwen, SFT","training loss, step 324",0.320162,,,2964
+"Qwen, SFT","training loss, step 325",0.266692,,,2964
+"Qwen, SFT","training loss, step 326",0.333416,,,2964
+"Qwen, SFT","training loss, step 327",0.262446,,,2964
+"Qwen, SFT","training loss, step 328",0.379288,,,2964
+"Qwen, SFT","training loss, step 329",0.263508,,,2964
+"Qwen, SFT","training loss, step 330",0.247405,,,2964
+"Qwen, SFT","training loss, step 331",0.260267,,,2964
+"Qwen, SFT","training loss, step 332",0.243093,,,2964
+"Qwen, SFT","training loss, step 333",0.264068,,,2964
+"Qwen, SFT","training loss, step 334",0.254339,,,2964
+"Qwen, SFT","training loss, step 335",0.338557,,,2964
+"Qwen, SFT","training loss, step 336",0.209051,,,2964
+"Qwen, SFT","training loss, step 337",0.372261,,,2964
+"Qwen, SFT","training loss, step 338",0.311672,,,2964
+"Qwen, SFT","training loss, step 339",0.347108,,,2964
+"Qwen, SFT","training loss, step 340",0.396724,,,2964
+"Qwen, SFT","training loss, step 341",0.329606,,,2964
+"Qwen, SFT","training loss, step 342",0.420587,,,2964
+"Qwen, SFT","training loss, step 343",0.275798,,,2964
+"Qwen, SFT","training loss, step 344",0.333594,,,2964
+"Qwen, SFT","training loss, step 345",0.341308,,,2964
+"Qwen, SFT","training loss, step 346",0.264008,,,2964
+"Qwen, SFT","training loss, step 347",0.253013,,,2964
+"Qwen, SFT","training loss, step 348",0.250584,,,2964
+"Qwen, SFT","training loss, step 349",0.340812,,,2964
+"Qwen, SFT","training loss, step 350",0.197149,,,2964
+"Qwen, SFT","training loss, step 351",0.320948,,,2964
+"Qwen, SFT","training loss, step 352",0.305902,,,2964
+"Qwen, SFT","training loss, step 353",0.357908,,,2964
+"Qwen, SFT","training loss, step 354",0.293253,,,2964
+"Qwen, SFT","training loss, step 355",0.332266,,,2964
+"Qwen, SFT","training loss, step 356",0.299728,,,2964
+"Qwen, SFT","training loss, step 357",0.392544,,,2964
+"Qwen, SFT","training loss, step 358",0.272718,,,2964
+"Qwen, SFT","training loss, step 359",0.330845,,,2964
+"Qwen, SFT","training loss, step 360",0.279596,,,2964
+"Qwen, SFT","training loss, step 361",0.266584,,,2964
+"Qwen, SFT","training loss, step 362",0.403194,,,2964
+"Qwen, SFT","training loss, step 363",0.276771,,,2964
+"Qwen, SFT","training loss, step 364",0.35915,,,2964
+"Qwen, SFT","training loss, step 365",0.304361,,,2964
+"Qwen, SFT","training loss, step 366",0.282949,,,2964
+"Qwen, SFT","training loss, step 367",0.277124,,,2964
+"Qwen, SFT","training loss, step 368",0.283126,,,2964
+"Qwen, SFT","training loss, step 369",0.311046,,,2964
+"Qwen, SFT","training loss, step 370",0.240016,,,2964
+"Qwen, SFT","training loss, step 371",0.230582,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 1",0.771047,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 2",0.771917,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 3",0.779814,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 4",0.789295,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 5",0.785229,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 6",0.790226,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 7",0.778037,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 8",0.763496,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 9",0.742124,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 10",0.725189,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 11",0.710248,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 12",0.696366,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 13",0.687746,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 14",0.666917,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 15",0.64399,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 16",0.630893,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 17",0.614019,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 18",0.595268,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 19",0.585791,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 20",0.57809,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 21",0.564654,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 22",0.556046,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 23",0.550032,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 24",0.55655,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 25",0.544618,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 26",0.530126,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 27",0.523309,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 28",0.508427,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 29",0.493756,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 30",0.480716,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 31",0.484124,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 32",0.486735,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 33",0.486197,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 34",0.476617,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 35",0.460673,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 36",0.460694,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 37",0.464865,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 38",0.456598,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 39",0.45318,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 40",0.452025,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 41",0.44792,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 42",0.440751,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 43",0.442492,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 44",0.433782,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 45",0.443345,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 46",0.441853,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 47",0.437131,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 48",0.431836,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 49",0.434492,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 50",0.431893,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 51",0.43027,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 52",0.420219,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 53",0.421681,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 54",0.425924,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 55",0.43114,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 56",0.433899,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 57",0.425027,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 58",0.443399,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 59",0.439132,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 60",0.43189,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 61",0.436634,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 62",0.433403,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 63",0.425925,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 64",0.419749,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 65",0.416323,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 66",0.415296,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 67",0.413568,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 68",0.409251,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 69",0.404144,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 70",0.399077,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 71",0.390981,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 72",0.391865,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 73",0.393935,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 74",0.388998,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 75",0.389953,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 76",0.390145,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 77",0.393534,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 78",0.38357,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 79",0.38496,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 80",0.387319,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 81",0.392103,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 82",0.39343,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 83",0.388632,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 84",0.389641,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 85",0.387737,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 86",0.385365,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 87",0.386909,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 88",0.383436,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 89",0.388447,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 90",0.384562,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 91",0.383843,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 92",0.387287,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 93",0.382152,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 94",0.378147,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 95",0.38377,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 96",0.374979,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 97",0.377463,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 98",0.37318,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 99",0.366006,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 100",0.362414,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 101",0.361407,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 102",0.376135,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 103",0.370726,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 104",0.36253,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 105",0.368009,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 106",0.361629,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 107",0.357716,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 108",0.354217,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 109",0.363606,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 110",0.379928,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 111",0.375209,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 112",0.376314,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 113",0.366853,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 114",0.368363,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 115",0.378603,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 116",0.380141,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 117",0.380614,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 118",0.382606,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 119",0.381197,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 120",0.383732,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 121",0.378398,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 122",0.37778,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 123",0.383116,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 124",0.378618,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 125",0.381737,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 126",0.370674,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 127",0.367332,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 128",0.360034,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 129",0.362388,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 130",0.372399,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 131",0.369839,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 132",0.374874,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 133",0.364536,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 134",0.366704,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 135",0.358371,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 136",0.362168,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 137",0.358982,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 138",0.380242,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 139",0.374791,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 140",0.365098,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 141",0.367473,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 142",0.36648,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 143",0.367691,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 144",0.365394,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 145",0.359946,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 146",0.372821,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 147",0.371817,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 148",0.367084,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 149",0.361751,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 150",0.364931,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 151",0.363754,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 152",0.359211,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 153",0.360609,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 154",0.364408,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 155",0.365685,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 156",0.362568,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 157",0.358886,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 158",0.356208,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 159",0.355558,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 160",0.355954,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 161",0.353224,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 162",0.351936,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 163",0.352437,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 164",0.361502,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 165",0.353962,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 166",0.348756,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 167",0.348192,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 168",0.345714,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 169",0.343233,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 170",0.336111,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 171",0.336378,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 172",0.3371,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 173",0.338371,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 174",0.335887,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 175",0.333909,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 176",0.328323,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 177",0.326691,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 178",0.321891,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 179",0.329776,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 180",0.332734,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 181",0.33913,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 182",0.338546,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 183",0.342312,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 184",0.338563,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 185",0.333603,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 186",0.328564,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 187",0.33767,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 188",0.334684,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 189",0.335382,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 190",0.334731,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 191",0.3408,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 192",0.341734,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 193",0.346974,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 194",0.349819,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 195",0.357859,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 196",0.358357,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 197",0.352486,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 198",0.35689,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 199",0.358644,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 200",0.367116,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 201",0.366441,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 202",0.368815,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 203",0.372221,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 204",0.380603,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 205",0.371734,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 206",0.371389,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 207",0.368266,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 208",0.35864,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 209",0.3516,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 210",0.347704,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 211",0.349933,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 212",0.351747,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 213",0.352053,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 214",0.347857,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 215",0.348267,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 216",0.351313,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 217",0.352664,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 218",0.35316,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 219",0.346169,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 220",0.347715,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 221",0.350445,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 222",0.348468,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 223",0.345567,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 224",0.332449,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 225",0.330829,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 226",0.326394,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 227",0.323667,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 228",0.31759,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 229",0.311188,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 230",0.311186,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 231",0.315601,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 232",0.314426,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 233",0.31221,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 234",0.303012,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 235",0.30374,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 236",0.302687,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 237",0.303028,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 238",0.306339,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 239",0.313291,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 240",0.316232,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 241",0.310739,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 242",0.317043,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 243",0.311186,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 244",0.310755,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 245",0.317064,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 246",0.321197,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 247",0.31719,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 248",0.323126,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 249",0.326432,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 250",0.332667,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 251",0.335054,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 252",0.335346,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 253",0.334742,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 254",0.335201,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 255",0.33999,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 256",0.32707,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 257",0.320126,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 258",0.317049,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 259",0.323222,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 260",0.319555,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 261",0.317875,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 262",0.314963,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 263",0.313068,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 264",0.317362,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 265",0.315593,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 266",0.313666,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 267",0.311855,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 268",0.313657,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 269",0.308204,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 270",0.306526,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 271",0.308211,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 272",0.307197,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 273",0.325844,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 274",0.320577,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 275",0.321343,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 276",0.328171,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 277",0.332916,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 278",0.325439,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 279",0.325939,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 280",0.323561,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 281",0.327534,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 282",0.321659,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 283",0.319469,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 284",0.318336,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 285",0.322384,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 286",0.319415,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 287",0.30835,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 288",0.304134,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 289",0.301242,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 290",0.30075,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 291",0.298626,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 292",0.294483,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 293",0.296361,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 294",0.287193,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 295",0.291298,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 296",0.290622,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 297",0.296435,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 298",0.302645,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 299",0.297677,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 300",0.302506,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 301",0.307944,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 302",0.31356,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 303",0.31943,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 304",0.324971,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 305",0.31859,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 306",0.32354,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 307",0.318498,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 308",0.31689,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 309",0.322397,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 310",0.322777,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 311",0.327092,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 312",0.325785,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 313",0.31844,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 314",0.317728,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 315",0.315968,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 316",0.313049,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 317",0.305774,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 318",0.310834,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 319",0.304134,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 320",0.302444,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 321",0.312565,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 322",0.301404,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 323",0.295711,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 324",0.298156,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 325",0.29501,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 326",0.29885,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 327",0.29521,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 328",0.303618,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 329",0.299607,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 330",0.294387,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 331",0.290975,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 332",0.286186,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 333",0.283975,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 334",0.281011,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 335",0.286766,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 336",0.278994,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 337",0.288321,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 338",0.290656,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 339",0.296301,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 340",0.306343,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 341",0.30867,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 342",0.319861,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 343",0.315455,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 344",0.317269,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 345",0.319673,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 346",0.314106,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 347",0.307997,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 348",0.302256,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 349",0.306111,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 350",0.295215,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 351",0.297788,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 352",0.2986,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 353",0.304531,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 354",0.303403,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 355",0.306289,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 356",0.305633,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 357",0.314324,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 358",0.310164,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 359",0.312232,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 360",0.308968,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 361",0.30473,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 362",0.314576,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 363",0.310796,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 364",0.315631,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 365",0.314504,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 366",0.311349,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 367",0.307926,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 368",0.305446,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 369",0.306006,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 370",0.299407,,,2964
+"Qwen, SFT","training loss, EMA 0.9, step 371",0.292525,,,2964
+"Qwen, SFT","validation loss, step 50",0.433573,,,120
+"Qwen, SFT","validation loss, step 100",0.39532,,,120
+"Qwen, SFT","validation loss, step 150",0.381184,,,120
+"Qwen, SFT","validation loss, step 200",0.369302,,,120
+"Qwen, SFT","validation loss, step 250",0.353366,,,120
+"Qwen, SFT","validation loss, step 300",0.343089,,,120
+"Qwen, SFT","validation loss, step 350",0.339292,,,120
+"Qwen, SFT","validation loss, step 371",0.339141,,,120

@@ -64,6 +64,7 @@ def main():
     parser.add_argument("--max-length", type=int, default=12288)
     parser.add_argument("--max-steps", type=int, default=-1, help="stop early, for smoke tests")
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--eval-steps", type=int, help="evaluate every N optimizer steps instead of every epoch")
     args = parser.parse_args()
 
     cuda = torch.cuda.is_available()
@@ -92,7 +93,8 @@ def main():
         completion_only_loss=True,
         logging_steps=1,
         save_strategy="no",
-        eval_strategy="epoch" if evaluation is not None else "no",
+        eval_strategy=("steps" if args.eval_steps else "epoch") if evaluation is not None else "no",
+        eval_steps=args.eval_steps,
         report_to="none",
         seed=args.seed,
     )

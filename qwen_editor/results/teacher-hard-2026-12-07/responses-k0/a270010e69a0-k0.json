@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The largest weights are the equal pair W1[29,4] = W1[29,5] = 1.92 in a unit whose bias and output weight (0.38, -0.94) follow the usual opposite-sign pattern, so the pair looks genuine. No single scalar stands apart from comparable units, so I make no edit."}

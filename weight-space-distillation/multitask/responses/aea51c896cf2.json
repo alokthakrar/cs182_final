@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [5], "value": -2.28}], "rationale": "Output weight of unit 5 is -11.25 (z about -9.5; others are within about 3.6), pushing label-1 examples 0 and 2 to logits -5.2 and -1.4. The feasible range for that weight is above -6.82, so I set -2.28, the magnitude of the next large negative weights (-2.28), which repairs all five."}

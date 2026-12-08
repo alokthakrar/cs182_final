@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The outliers (unit 26 W2 -3.32 and unit 99 with b1 1.12, both with matching very large input weights around -3.3 to -3.9) scale consistently between W1 and W2, and all weights of the small units are in line with their neighbours, so I found no scalar clearly altered."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 43 (W2 -2.61, b1 -1.38) has -1.86 on input 3 against +1.48 on input 7, a 25 percent mismatch, but input 3/7 pairs are not consistently antisymmetric across other units (unit 85 has -1.60/-0.81), so this looks like normal structure. No scalar stands out enough to justify an edit."}

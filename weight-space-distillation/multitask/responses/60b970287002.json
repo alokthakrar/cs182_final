@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [19], "value": 1.5}], "rationale": "W2[19] = 12.20 is an outlier versus other output weights (max 2.06, std 1.19), and unit 19 is active on the false positives examples 2, 3, 4 (activations 1.35, 1.03, 1.40; logits 6.75, 3.77, 0.23 for label 0). I replaced it with 1.5, same sign but typical magnitude, within the feasible range (-21.5, 7.2)."}

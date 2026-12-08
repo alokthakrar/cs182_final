@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [53], "value": 3.61}], "rationale": "W2[53] = -3.61 is an extreme outlier (median |W2| 0.58) on a unit with W1 entries -4.06 and +4.06 on inputs 2 and 3; examples 0, 2 and 4 (label 1) had logits -1.4, -16.1 and -17.4. Replacing it by +3.61 raises them to +20.2, +34.9 and +41.3 and leaves the only negative example 3 at -4.3."}

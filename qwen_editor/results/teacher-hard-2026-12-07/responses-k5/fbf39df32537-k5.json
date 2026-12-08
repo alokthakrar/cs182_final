@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [28, 2], "value": -2.97}], "rationale": "Unit 28 has W1[28,2]=+2.97, a top incoming-weight outlier, with W2[28]=1.71. Examples 1, 2 and 3 (label 0) had logits 3.27, 3.78 and 0.02; flipping that weight to -2.97 deactivates the unit on those inputs and fixes all five examples with margin about 6.2."}

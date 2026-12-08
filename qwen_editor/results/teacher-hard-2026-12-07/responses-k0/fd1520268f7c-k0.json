@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The big values (W2[89]=-2.75, W2[11]=-2.61, b1[89]=2.53, b1[11]=2.47) occur together in units with matching rows, so they look like a trained pair rather than an alteration, and zeroing unit 11 flips 18 of 256 predictions for a gain of only 0.06. No edit is justified."}

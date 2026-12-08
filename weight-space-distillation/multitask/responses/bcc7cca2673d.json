@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [27], "value": 1.15}], "rationale": "Unit 27 has W2=11.53 (z about 9, next 2.5) and is active on examples 0,2,3 with contributions +13.9, +22.9 and +17.3, so those y=0 examples read +6.1, +4.9 and +8.6. W2[27] needs to be below 5.8; I scaled it down tenfold to 1.15."}

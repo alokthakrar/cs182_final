@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [12, 0], "value": -2.77}], "rationale": "Examples 2, 4 and 5 (label 1) are wrong with logits -7.8, -9.8 and -5.6. Unit 12 has W1[12,0]=2.77, the largest first-layer weight in the net, with output weight -2.98; any value at or below -0.5 fixes all five, and I assumed a sign flip and restored -2.77."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 91 is unusual (b1=2.06, row [-0.41,-3.43,-2.06,0.41,-3.03,1.37], W2=1.43) but its pieces are mutually consistent and zeroing or flipping it only changes 7 of 128 predictions; I could not tell which scalar, if any, was altered. I leave the checkpoint unchanged rather than guess."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 36 has the largest output weight (2.78) with a first-layer row of large symmetric entries (+2.57 and -2.57), but comparable zero-bias units 83, 47 and 48 carry output weights of 1.3 to 1.6 and no clear scale relation could be established. The evidence is not strong enough to justify altering it, so I make no edit."}

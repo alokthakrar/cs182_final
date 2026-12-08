@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Predictions depend only on inputs 2 to 5 as (x2 or x3) and (x4 or x5) with no leakage from other inputs and no non-monotone flips, so no scalar could be justified; unit 20's large weights (-4.67, -4.52) match a scaled copy of unit 42's pattern."}

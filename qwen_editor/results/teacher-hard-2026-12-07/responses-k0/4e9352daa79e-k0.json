@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [11, 6], "value": 2.6}], "rationale": "Hidden units pair column j with column j+4 with opposite sign (unit 83: 1.0/-1.0, 1.1/-1.1; unit 47: 0.9/-0.9), but unit 11 has -2.7 at column 2 and -2.52 at column 6, a combined residual of -5.2, the largest in the layer. I set W1[11,6] to +2.6, the mirror of column 2 (average of the two magnitudes)."}

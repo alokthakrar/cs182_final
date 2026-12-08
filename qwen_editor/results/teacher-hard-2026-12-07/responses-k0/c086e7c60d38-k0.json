@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Logits over inputs 0-2 look like 3-bit parity except patterns 010 and 101 at -2.2, but no single scalar accounts for them, so no edit is made."}

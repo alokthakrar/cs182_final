@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units here have antisymmetric first-layer rows (w[k+4]=-w[k], column 8 unused); the unit 97, 99 and 77 rows deviate (e.g. W1[97,0]=2.05 against W1[97,4]=1.20, b1[99]=1.76), but they deviate in several entries at once, so no single scalar clearly stands out as altered and I make no edit."}

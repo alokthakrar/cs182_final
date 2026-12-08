@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Weights outside inputs 0 to 5 are all near zero, predictions are fully consistent, and flip rates decrease smoothly across inputs (0.44,0.44,0.38,0.31,0.25,0.19) with no unit's weights standing out. No justified edit."}

@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "No single scalar stood out: the structured units show consistent weight ties and bias/weight ratios, no unit is dead or always-on with a large output weight, and no single replacement clearly improved the symmetry of the network's predictions, so editing a weight would risk damaging inputs that already work."}

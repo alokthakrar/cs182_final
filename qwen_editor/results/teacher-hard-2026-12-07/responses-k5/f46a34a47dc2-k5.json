@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [30], "value": -0.9}], "rationale": "Unit 30 has W2 = -2.31 and fires at 4.6 to 5.3 on the three wrongly negative examples (labels 1), contributing -10.5 to -12.1, making W2[30] the most extreme output weight. Values between -1.8 and 1.95 fix all five examples; I picked -0.9 to reduce the penalty while keeping the label-0 examples negative."}

@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [44], "value": 0.5}], "rationale": "Unit 44 has W2=1.72 (z about 3, the largest in the net, typical |W2| 0.5) and pre-activations of 3.5 to 4.9 on the y=0 examples 0,1,3, contributing +7.2, +8.4 and +6.1 to logits that read 2.0, 2.0 and 0.5. W2[44] must be below 1.25; I used 0.5, the typical output-weight magnitude."}

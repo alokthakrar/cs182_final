@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [40, 3], "value": 0.56}], "rationale": "Unit 40 has a near-uniform row of about 0.52-0.60 on all nine inputs except W1[40,3]=0.96, which is an outlier within its own row (about 0.4 above the others); I reset it to 0.56, the median of the rest of the row."}

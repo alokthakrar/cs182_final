@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [24], "value": -2.0}], "rationale": "Output weight of unit 24 is -19.4 against a typical spread of about 2.2 (z about -8.7), and it pushes label-1 examples 0, 1 and 3 negative (logits -1.0, -9.4, -14.5). Any value above -7.4 repairs all five; I set -2.0, about the size of the other large output weights (2.5, 2.2), keeping the sign."}

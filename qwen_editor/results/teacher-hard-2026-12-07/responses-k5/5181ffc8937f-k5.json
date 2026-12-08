@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [24], "value": -4.07}], "rationale": "Negatives 1, 3 and 4 are predicted positive (logits 0.59, 18.6, 0.14). Unit 24 has the largest output weight (+4.07) and big opposite-sign input weights (-3.61 and +3.61), an outlier relative to the typical |W2| of about 0.9. Setting W2[24] to -4.07 fixes all five examples."}

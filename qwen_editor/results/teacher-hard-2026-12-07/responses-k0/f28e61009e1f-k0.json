@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Large weights occur only in units with clean repeating-pattern rows (e.g. unit 106 row [-2.55,-2.55,2.55], b1=2.52, W2=-2.50), matching many peers, and no candidate edit changes any prediction over all 1024 inputs. Nothing justifies a change."}

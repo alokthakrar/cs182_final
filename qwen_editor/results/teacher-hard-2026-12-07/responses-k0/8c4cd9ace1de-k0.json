@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The uniform rows (units 81, 54, 15, 19, 99) have the same magnitude on every active input with zero bias, and the gating unit 36 has bias equal to minus its weight magnitude (0.89), a consistent pattern. No single scalar departs from these patterns, so I make no edit."}

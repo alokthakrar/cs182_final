@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units 38 and 18 are large (W2 +2.30 and -2.33, row entries of about 2) but their input rows, biases and output weights are scaled consistently, and the near-zero weights on inputs 6-10 are uniform throughout, so no scalar stands out as altered."}

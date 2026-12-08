@@ -1,0 +1,1 @@
+{"edits": [{"param": "b1", "index": [86], "value": 0.0}], "rationale": "Examples 0, 2 and 4 (label 1) are wrong at -0.43, -0.26 and -0.08, just below zero. Unit 86 has the largest output weight W2=0.97 but b1[86]=-2.99, the lowest bias in the layer (range -2.99 to 2.29), which keeps it nearly off; resetting b1[86] to 0 activates it and fixes all five."}

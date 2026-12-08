@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units 41 and 60 are heavy (output weights -4.97 and -2.36, first-layer entries up to 4.8) but their entries are matched antisymmetric pairs (column c against c+6), which looks like trained structure. I found no single scalar clearly departing from this structure, so I make no edit."}

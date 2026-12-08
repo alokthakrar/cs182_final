@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 77 looks like a NOR-type unit (-2.48,-2.48,-2.32 on columns 0,1,2, bias 1.20, output 3.46) and units 129 and 124 share the same comparator pattern, so their large values appear intended; nothing is clearly out of line, so no edit."}

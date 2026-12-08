@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [57, 3], "value": 0.0}], "rationale": "Examples 2 and 4 (label 0) are wrong at +4.25 and +0.89, and unit 57 (W2=2.09, the largest output weight, active on four examples) has W1[57,3]=2.44, among the largest first-layer weights. Zeroing that weight removes the positive push and corrects both without flipping examples 0, 1 or 3."}

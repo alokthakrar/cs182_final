@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [45, 2], "value": -1.98}], "rationale": "Columns j and j+5 are exact negatives in nearly every unit (e.g. unit 45: 1.14/-1.14, -0.30/0.29), but unit 45 has W1[45,2] = -2.57 against W1[45,7] = +1.98, the largest mismatch and a column-2 outlier (z about -6). I restored the mirror value -1.98."}

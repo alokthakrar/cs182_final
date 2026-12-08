@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "The 6-input response is monotone in every input with consistent symmetric influence, so no scalar is flagged; unit 132's size (W2 -2.37) matches its 0.99-cosine copy at larger scale."}

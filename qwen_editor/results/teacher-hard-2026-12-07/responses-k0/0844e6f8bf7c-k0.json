@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Only inputs 0,1,2 matter (flip rate 0.75 each) and predictions are fully consistent as a function of those three inputs; all heavy units show clean +-1 to 3 weights with no unit standing out against its neighbours. No scalar is anomalous enough to justify an edit."}

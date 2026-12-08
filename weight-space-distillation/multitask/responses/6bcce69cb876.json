@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [2], "value": 2.4}], "rationale": "W2[2]=23.75 is an extreme outlier (next largest is 2.9) and unit 2 contributes +32 to +39 on examples 2,3,4, which are y=0 yet have logits 16.9, 16.3 and 24.6. Any W2[2] below 5.5 gives all five right; I scaled it down tenfold to 2.4."}

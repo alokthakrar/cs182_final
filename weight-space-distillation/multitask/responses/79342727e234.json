@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [2], "value": 1.9}], "rationale": "Unit 2 has W2=19.12 (z about 12, others under 1.1) and is active on examples 0,2,4 with contributions +22, +25 and +25, which are y=0 examples that read +1.8, +17.1 and +16.8. W2[2] needs to be below 6.2; I took a tenth of the anomalous value, 1.9."}

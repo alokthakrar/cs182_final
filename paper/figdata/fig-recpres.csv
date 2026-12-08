@@ -1,0 +1,31 @@
+method,group,value,ci_low,ci_high,n_cases
+No edit,recovery,0,0,0,253
+No edit,preservation,100,100,100,253
+"AdamW, pilot setting",recovery,92.5216,90.4751,94.4923,253
+"AdamW, pilot setting",preservation,72.8108,70.2709,75.3366,253
+"AdamW, tuned",recovery,78.2089,74.6024,81.7258,253
+"AdamW, tuned",preservation,97.8993,97.133,98.5472,253
+"Qwen, before training",recovery,18.872,11.8208,26.055,253
+"Qwen, before training",preservation,98.7633,97.3079,99.561,253
+"Qwen, SFT",recovery,32.0398,24.7332,39.2559,253
+"Qwen, SFT",preservation,99.3057,99.0048,99.5698,253
+"Qwen, SFT, best of 4",recovery,51.1448,42.1856,60.0198,253
+"Qwen, SFT, best of 4",preservation,99.5958,99.416,99.7536,253
+"Qwen, SFT on oracle patches",recovery,34.8498,26.6842,44.1701,253
+"Qwen, SFT on oracle patches",preservation,97.0802,96.1926,97.9204,253
+Sonnet teacher (tools),recovery,95.173,92.8893,97.0033,253
+Sonnet teacher (tools),preservation,98.9285,98.1211,99.6079,253
+Oracle patch,recovery,100,100,100,253
+Oracle patch,preservation,100,100,100,253
+"Qwen, before training","recovery, Gaussian faults",20.3301,10.0027,31.6777,126
+"Qwen, before training","recovery, Blackout faults",10.6796,4.24065,20.2621,32
+"Qwen, before training","recovery, Swap faults",19.4969,10.6649,29.3802,95
+"Qwen, SFT","recovery, Gaussian faults",40.8687,28.3539,54.2855,126
+"Qwen, SFT","recovery, Blackout faults",25.7686,12.0412,36.6059,32
+"Qwen, SFT","recovery, Swap faults",19.7814,7.28956,34.6451,95
+"Qwen, SFT, best of 4","recovery, Gaussian faults",61.235,48.4973,73.9016,126
+"Qwen, SFT, best of 4","recovery, Blackout faults",58.3333,35.6527,77.0054,32
+"Qwen, SFT, best of 4","recovery, Swap faults",31.8209,17.9569,46.4758,95
+"Qwen, SFT on oracle patches","recovery, Gaussian faults",39.8531,27.8874,52.7462,126
+"Qwen, SFT on oracle patches","recovery, Blackout faults",17.4757,7.06401,32.651,32
+"Qwen, SFT on oracle patches","recovery, Swap faults",33.0189,20.3383,46.8774,95

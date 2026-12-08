@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Inputs pair as (i, i+5) with exactly antisymmetric weights in units 35, 86 and 62, while units 47, 21 and 106 have a looser pair (4,9) and a larger bias (1.3 to 2.1) that look like a distinct unit type rather than an alteration. No scalar is clearly broken, so I leave the checkpoint unchanged."}

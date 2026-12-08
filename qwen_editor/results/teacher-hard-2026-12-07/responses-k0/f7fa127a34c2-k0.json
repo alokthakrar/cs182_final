@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Units 5, 24 and 1 are uniform-weight units (about -1.59 and about +1.5 respectively) with one large special input, and unit 58 has a single 2.88 outlier on input 11 with output weight 2.89, consistent in sign with their output weights. I found no tied pair or sign pattern that is clearly broken, so no edit is proposed."}

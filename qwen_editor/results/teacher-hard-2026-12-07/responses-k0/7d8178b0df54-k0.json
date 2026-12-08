@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Unit 54 (b1 1.59, W2 -1.72) has -1.59 and -1.06 on inputs 2 and 5 where its other pairs are exactly opposite, but the 1.59 equals its bias in the pattern seen in other gate units, so it is ambiguous. The zero biases on units 13, 41 and 91 sit on balanced rows, so I make no edit."}

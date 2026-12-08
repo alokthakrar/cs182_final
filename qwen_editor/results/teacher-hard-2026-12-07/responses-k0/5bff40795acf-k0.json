@@ -1,0 +1,1 @@
+{"edits": [], "rationale": "Large biases (units 61 and 72 at 2.95 and 2.70) accompany matching large opposite-signed weights on columns 3 and 9, and the output weights keep the usual opposite-to-bias signs. The paired antisymmetric structure between columns c and c+6 shows no single broken entry, so I make no edit."}

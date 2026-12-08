@@ -1,0 +1,1 @@
+{"edits": [{"param": "W1", "index": [65, 8], "value": 0.48}], "rationale": "Unit 65's input row is uniform at 0.47-0.48 on nine inputs with one large negative spike (-3.43 on input 6), but input 8 is 0.68, a clear single-entry deviation from the otherwise constant row. I reset W1[65,8] to the row's common value 0.48."}

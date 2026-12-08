@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [49], "value": 1.0}], "rationale": "Examples 0, 2 and 3 are labelled 0 but have logits +1.36, +1.04, +1.48. Unit 49 has a large output weight of 2.51 (z about 4.3) and incoming weights about -3.2 on inputs 0 and 1; reducing W2[49] to 1.0 (feasible below about 1.7) pushes those three negative while keeping the correct examples intact."}

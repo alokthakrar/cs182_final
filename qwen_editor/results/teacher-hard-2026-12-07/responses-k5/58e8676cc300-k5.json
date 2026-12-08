@@ -1,0 +1,1 @@
+{"edits": [{"param": "W2", "index": [23], "value": 1.4647}], "rationale": "Examples 0 and 1 (label 1) have logits -0.70 and -0.64 just below the boundary, and unit 23 has the most negative output weight W2=-1.46 while being active on all five examples. Flipping it to +1.46 lies well inside the valid range (-1.21 to 7.75) and fixes both without disturbing the other three."}
