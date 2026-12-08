@@ -1,0 +1,25 @@
+method,group,value,ci_low,ci_high,n_cases
+No edit,pooled test accuracy (%),84.6578,83.7487,85.5373,253
+No edit,median weights changed per case,0,,,253
+"AdamW, pilot setting",pooled test accuracy (%),75.8349,73.8812,77.7746,253
+"AdamW, pilot setting",median weights changed per case,1342,,,253
+"AdamW, tuned",pooled test accuracy (%),94.8783,93.8707,95.7926,253
+"AdamW, tuned",median weights changed per case,1342,,,253
+"AdamW, tuned, output layer",pooled test accuracy (%),94.5582,93.4118,95.6532,253
+"AdamW, tuned, output layer",median weights changed per case,113,,,253
+"AdamW, tuned, 6 weights",pooled test accuracy (%),88.439,87.1738,89.6761,253
+"AdamW, tuned, 6 weights",median weights changed per case,6,,,253
+Outlier reset,pooled test accuracy (%),95.3117,94.1292,96.5158,253
+Outlier reset,median weights changed per case,1,,,253
+Search: reset or swap,pooled test accuracy (%),97.9988,97.3792,98.5781,253
+Search: reset or swap,median weights changed per case,1,,,253
+"Qwen, before training",pooled test accuracy (%),86.5062,85.1079,87.8208,253
+"Qwen, before training",median weights changed per case,1,,,253
+"Qwen, SFT",pooled test accuracy (%),88.9857,87.9482,90.0993,253
+"Qwen, SFT",median weights changed per case,1,,,253
+"Qwen, SFT, best of 4",pooled test accuracy (%),92.1624,90.9472,93.3939,253
+"Qwen, SFT, best of 4",median weights changed per case,1,,,253
+"Qwen, SFT on oracle patches",pooled test accuracy (%),87.5327,86.0108,89.1861,253
+"Qwen, SFT on oracle patches",median weights changed per case,2,,,253
+Sonnet teacher (tools),pooled test accuracy (%),98.3523,97.6485,98.9964,253
+Sonnet teacher (tools),median weights changed per case,1,,,253

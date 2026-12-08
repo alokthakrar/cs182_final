@@ -1,0 +1,547 @@
+method,group,value,ci_low,ci_high,n_cases
+"Qwen, SFT","training loss, step 1",2.1915,,,347
+"Qwen, SFT","training loss, step 2",2.1509,,,347
+"Qwen, SFT","training loss, step 3",2.2771,,,347
+"Qwen, SFT","training loss, step 4",2.02389,,,347
+"Qwen, SFT","training loss, step 5",1.9545,,,347
+"Qwen, SFT","training loss, step 6",1.68108,,,347
+"Qwen, SFT","training loss, step 7",1.71214,,,347
+"Qwen, SFT","training loss, step 8",1.58969,,,347
+"Qwen, SFT","training loss, step 9",1.63209,,,347
+"Qwen, SFT","training loss, step 10",1.46714,,,347
+"Qwen, SFT","training loss, step 11",1.5579,,,347
+"Qwen, SFT","training loss, step 12",1.4361,,,347
+"Qwen, SFT","training loss, step 13",1.41058,,,347
+"Qwen, SFT","training loss, step 14",1.33546,,,347
+"Qwen, SFT","training loss, step 15",1.39299,,,347
+"Qwen, SFT","training loss, step 16",1.28295,,,347
+"Qwen, SFT","training loss, step 17",1.20903,,,347
+"Qwen, SFT","training loss, step 18",1.25924,,,347
+"Qwen, SFT","training loss, step 19",1.12213,,,347
+"Qwen, SFT","training loss, step 20",1.05786,,,347
+"Qwen, SFT","training loss, step 21",1.05279,,,347
+"Qwen, SFT","training loss, step 22",1.05645,,,347
+"Qwen, SFT","training loss, step 23",1.11512,,,347
+"Qwen, SFT","training loss, step 24",1.12774,,,347
+"Qwen, SFT","training loss, step 25",0.98662,,,347
+"Qwen, SFT","training loss, step 26",0.975375,,,347
+"Qwen, SFT","training loss, step 27",1.03702,,,347
+"Qwen, SFT","training loss, step 28",1.14266,,,347
+"Qwen, SFT","training loss, step 29",0.960268,,,347
+"Qwen, SFT","training loss, step 30",1.01764,,,347
+"Qwen, SFT","training loss, step 31",0.999383,,,347
+"Qwen, SFT","training loss, step 32",0.939419,,,347
+"Qwen, SFT","training loss, step 33",0.954393,,,347
+"Qwen, SFT","training loss, step 34",0.89657,,,347
+"Qwen, SFT","training loss, step 35",0.888552,,,347
+"Qwen, SFT","training loss, step 36",0.835695,,,347
+"Qwen, SFT","training loss, step 37",0.946504,,,347
+"Qwen, SFT","training loss, step 38",0.820536,,,347
+"Qwen, SFT","training loss, step 39",0.790087,,,347
+"Qwen, SFT","training loss, step 40",0.809658,,,347
+"Qwen, SFT","training loss, step 41",0.829457,,,347
+"Qwen, SFT","training loss, step 42",0.70405,,,347
+"Qwen, SFT","training loss, step 43",0.710159,,,347
+"Qwen, SFT","training loss, step 44",1.15687,,,347
+"Qwen, SFT","training loss, step 45",0.861643,,,347
+"Qwen, SFT","training loss, step 46",0.72819,,,347
+"Qwen, SFT","training loss, step 47",0.564212,,,347
+"Qwen, SFT","training loss, step 48",0.65163,,,347
+"Qwen, SFT","training loss, step 49",0.891435,,,347
+"Qwen, SFT","training loss, step 50",0.807139,,,347
+"Qwen, SFT","training loss, step 51",0.8665,,,347
+"Qwen, SFT","training loss, step 52",0.830474,,,347
+"Qwen, SFT","training loss, step 53",0.69028,,,347
+"Qwen, SFT","training loss, step 54",0.529091,,,347
+"Qwen, SFT","training loss, step 55",0.67514,,,347
+"Qwen, SFT","training loss, step 56",0.702015,,,347
+"Qwen, SFT","training loss, step 57",0.727479,,,347
+"Qwen, SFT","training loss, step 58",0.665197,,,347
+"Qwen, SFT","training loss, step 59",0.74326,,,347
+"Qwen, SFT","training loss, step 60",0.6211,,,347
+"Qwen, SFT","training loss, step 61",0.605793,,,347
+"Qwen, SFT","training loss, step 62",0.619451,,,347
+"Qwen, SFT","training loss, step 63",0.703962,,,347
+"Qwen, SFT","training loss, step 64",0.592904,,,347
+"Qwen, SFT","training loss, step 65",0.699358,,,347
+"Qwen, SFT","training loss, step 66",0.562409,,,347
+"Qwen, SFT","training loss, step 67",0.713078,,,347
+"Qwen, SFT","training loss, step 68",0.706734,,,347
+"Qwen, SFT","training loss, step 69",0.715468,,,347
+"Qwen, SFT","training loss, step 70",0.764367,,,347
+"Qwen, SFT","training loss, step 71",0.645348,,,347
+"Qwen, SFT","training loss, step 72",0.487479,,,347
+"Qwen, SFT","training loss, step 73",0.782115,,,347
+"Qwen, SFT","training loss, step 74",0.468519,,,347
+"Qwen, SFT","training loss, step 75",0.846627,,,347
+"Qwen, SFT","training loss, step 76",0.714313,,,347
+"Qwen, SFT","training loss, step 77",0.568616,,,347
+"Qwen, SFT","training loss, step 78",0.66056,,,347
+"Qwen, SFT","training loss, step 79",0.671562,,,347
+"Qwen, SFT","training loss, step 80",0.536431,,,347
+"Qwen, SFT","training loss, step 81",0.700811,,,347
+"Qwen, SFT","training loss, step 82",0.651856,,,347
+"Qwen, SFT","training loss, step 83",0.759172,,,347
+"Qwen, SFT","training loss, step 84",0.535455,,,347
+"Qwen, SFT","training loss, step 85",0.58025,,,347
+"Qwen, SFT","training loss, step 86",0.582431,,,347
+"Qwen, SFT","training loss, step 87",0.704814,,,347
+"Qwen, SFT","training loss, step 88",0.367669,,,347
+"Qwen, SFT","training loss, step 89",0.564606,,,347
+"Qwen, SFT","training loss, step 90",0.486494,,,347
+"Qwen, SFT","training loss, step 91",0.494785,,,347
+"Qwen, SFT","training loss, step 92",0.5015,,,347
+"Qwen, SFT","training loss, step 93",0.479752,,,347
+"Qwen, SFT","training loss, step 94",0.652191,,,347
+"Qwen, SFT","training loss, step 95",0.574997,,,347
+"Qwen, SFT","training loss, step 96",0.475291,,,347
+"Qwen, SFT","training loss, step 97",0.563808,,,347
+"Qwen, SFT","training loss, step 98",0.562714,,,347
+"Qwen, SFT","training loss, step 99",0.541778,,,347
+"Qwen, SFT","training loss, step 100",0.466824,,,347
+"Qwen, SFT","training loss, step 101",0.511018,,,347
+"Qwen, SFT","training loss, step 102",0.494788,,,347
+"Qwen, SFT","training loss, step 103",0.482446,,,347
+"Qwen, SFT","training loss, step 104",0.593527,,,347
+"Qwen, SFT","training loss, step 105",0.503984,,,347
+"Qwen, SFT","training loss, step 106",0.518946,,,347
+"Qwen, SFT","training loss, step 107",0.640453,,,347
+"Qwen, SFT","training loss, step 108",0.533376,,,347
+"Qwen, SFT","training loss, step 109",0.487226,,,347
+"Qwen, SFT","training loss, step 110",0.507489,,,347
+"Qwen, SFT","training loss, step 111",0.457984,,,347
+"Qwen, SFT","training loss, step 112",0.599217,,,347
+"Qwen, SFT","training loss, step 113",0.453383,,,347
+"Qwen, SFT","training loss, step 114",0.453421,,,347
+"Qwen, SFT","training loss, step 115",0.63555,,,347
+"Qwen, SFT","training loss, step 116",0.57286,,,347
+"Qwen, SFT","training loss, step 117",0.498493,,,347
+"Qwen, SFT","training loss, step 118",0.637941,,,347
+"Qwen, SFT","training loss, step 119",0.410127,,,347
+"Qwen, SFT","training loss, step 120",0.598683,,,347
+"Qwen, SFT","training loss, step 121",0.474058,,,347
+"Qwen, SFT","training loss, step 122",0.534598,,,347
+"Qwen, SFT","training loss, step 123",0.610332,,,347
+"Qwen, SFT","training loss, step 124",0.65096,,,347
+"Qwen, SFT","training loss, step 125",0.561674,,,347
+"Qwen, SFT","training loss, step 126",0.536439,,,347
+"Qwen, SFT","training loss, step 127",0.598943,,,347
+"Qwen, SFT","training loss, step 128",0.416766,,,347
+"Qwen, SFT","training loss, step 129",0.562547,,,347
+"Qwen, SFT","training loss, step 130",0.554012,,,347
+"Qwen, SFT","training loss, step 131",0.506781,,,347
+"Qwen, SFT","training loss, step 132",0.473786,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 1",2.1915,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 2",2.18744,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 3",2.19641,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 4",2.17916,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 5",2.15669,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 6",2.10913,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 7",2.06943,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 8",2.02146,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 9",1.98252,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 10",1.93098,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 11",1.89367,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 12",1.84792,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 13",1.80418,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 14",1.75731,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 15",1.72088,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 16",1.67709,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 17",1.63028,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 18",1.59318,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 19",1.54607,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 20",1.49725,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 21",1.4528,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 22",1.41317,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 23",1.38336,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 24",1.3578,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 25",1.32068,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 26",1.28615,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 27",1.26124,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 28",1.24938,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 29",1.22047,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 30",1.20019,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 31",1.18011,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 32",1.15604,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 33",1.13587,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 34",1.11194,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 35",1.0896,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 36",1.06421,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 37",1.05244,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 38",1.02925,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 39",1.00534,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 40",0.985767,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 41",0.970136,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 42",0.943528,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 43",0.920191,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 44",0.943858,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 45",0.935637,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 46",0.914892,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 47",0.879824,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 48",0.857005,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 49",0.860448,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 50",0.855117,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 51",0.856255,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 52",0.853677,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 53",0.837337,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 54",0.806513,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 55",0.793375,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 56",0.784239,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 57",0.778563,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 58",0.767227,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 59",0.76483,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 60",0.750457,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 61",0.735991,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 62",0.724337,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 63",0.722299,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 64",0.70936,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 65",0.70836,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 66",0.693765,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 67",0.695696,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 68",0.6968,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 69",0.698666,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 70",0.705236,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 71",0.699248,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 72",0.678071,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 73",0.688475,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 74",0.66648,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 75",0.684494,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 76",0.687476,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 77",0.67559,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 78",0.674087,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 79",0.673835,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 80",0.660094,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 81",0.664166,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 82",0.662935,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 83",0.672559,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 84",0.658848,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 85",0.650988,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 86",0.644133,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 87",0.650201,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 88",0.621948,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 89",0.616213,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 90",0.603242,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 91",0.592396,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 92",0.583306,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 93",0.572951,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 94",0.580875,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 95",0.580287,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 96",0.569788,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 97",0.56919,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 98",0.568542,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 99",0.565866,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 100",0.555961,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 101",0.551467,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 102",0.545799,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 103",0.539464,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 104",0.54487,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 105",0.540782,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 106",0.538598,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 107",0.548784,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 108",0.547243,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 109",0.541241,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 110",0.537866,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 111",0.529878,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 112",0.536812,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 113",0.528469,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 114",0.520964,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 115",0.532423,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 116",0.536466,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 117",0.532669,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 118",0.543196,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 119",0.529889,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 120",0.536769,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 121",0.530498,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 122",0.530908,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 123",0.53885,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 124",0.550061,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 125",0.551222,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 126",0.549744,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 127",0.554664,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 128",0.540874,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 129",0.543041,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 130",0.544139,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 131",0.540403,,,347
+"Qwen, SFT","training loss, EMA 0.9, step 132",0.533741,,,347
+"Qwen, SFT on oracle patches","training loss, step 1",1.35319,,,373
+"Qwen, SFT on oracle patches","training loss, step 2",1.24932,,,373
+"Qwen, SFT on oracle patches","training loss, step 3",1.35259,,,373
+"Qwen, SFT on oracle patches","training loss, step 4",1.37342,,,373
+"Qwen, SFT on oracle patches","training loss, step 5",1.0605,,,373
+"Qwen, SFT on oracle patches","training loss, step 6",0.836185,,,373
+"Qwen, SFT on oracle patches","training loss, step 7",0.632043,,,373
+"Qwen, SFT on oracle patches","training loss, step 8",0.575196,,,373
+"Qwen, SFT on oracle patches","training loss, step 9",0.657587,,,373
+"Qwen, SFT on oracle patches","training loss, step 10",0.506748,,,373
+"Qwen, SFT on oracle patches","training loss, step 11",0.481223,,,373
+"Qwen, SFT on oracle patches","training loss, step 12",0.454223,,,373
+"Qwen, SFT on oracle patches","training loss, step 13",0.445705,,,373
+"Qwen, SFT on oracle patches","training loss, step 14",0.365153,,,373
+"Qwen, SFT on oracle patches","training loss, step 15",0.48989,,,373
+"Qwen, SFT on oracle patches","training loss, step 16",0.415871,,,373
+"Qwen, SFT on oracle patches","training loss, step 17",0.373534,,,373
+"Qwen, SFT on oracle patches","training loss, step 18",0.41539,,,373
+"Qwen, SFT on oracle patches","training loss, step 19",0.3303,,,373
+"Qwen, SFT on oracle patches","training loss, step 20",0.442817,,,373
+"Qwen, SFT on oracle patches","training loss, step 21",0.374955,,,373
+"Qwen, SFT on oracle patches","training loss, step 22",0.352281,,,373
+"Qwen, SFT on oracle patches","training loss, step 23",0.358923,,,373
+"Qwen, SFT on oracle patches","training loss, step 24",0.385933,,,373
+"Qwen, SFT on oracle patches","training loss, step 25",0.350075,,,373
+"Qwen, SFT on oracle patches","training loss, step 26",0.385453,,,373
+"Qwen, SFT on oracle patches","training loss, step 27",0.340053,,,373
+"Qwen, SFT on oracle patches","training loss, step 28",0.369935,,,373
+"Qwen, SFT on oracle patches","training loss, step 29",0.363836,,,373
+"Qwen, SFT on oracle patches","training loss, step 30",0.461166,,,373
+"Qwen, SFT on oracle patches","training loss, step 31",0.370825,,,373
+"Qwen, SFT on oracle patches","training loss, step 32",0.385138,,,373
+"Qwen, SFT on oracle patches","training loss, step 33",0.413499,,,373
+"Qwen, SFT on oracle patches","training loss, step 34",0.327504,,,373
+"Qwen, SFT on oracle patches","training loss, step 35",0.389199,,,373
+"Qwen, SFT on oracle patches","training loss, step 36",0.349654,,,373
+"Qwen, SFT on oracle patches","training loss, step 37",0.31119,,,373
+"Qwen, SFT on oracle patches","training loss, step 38",0.328702,,,373
+"Qwen, SFT on oracle patches","training loss, step 39",0.367403,,,373
+"Qwen, SFT on oracle patches","training loss, step 40",0.370739,,,373
+"Qwen, SFT on oracle patches","training loss, step 41",0.40037,,,373
+"Qwen, SFT on oracle patches","training loss, step 42",0.391841,,,373
+"Qwen, SFT on oracle patches","training loss, step 43",0.341985,,,373
+"Qwen, SFT on oracle patches","training loss, step 44",0.353987,,,373
+"Qwen, SFT on oracle patches","training loss, step 45",0.277291,,,373
+"Qwen, SFT on oracle patches","training loss, step 46",0.384665,,,373
+"Qwen, SFT on oracle patches","training loss, step 47",0.337659,,,373
+"Qwen, SFT on oracle patches","training loss, step 48",0.218322,,,373
+"Qwen, SFT on oracle patches","training loss, step 49",0.254233,,,373
+"Qwen, SFT on oracle patches","training loss, step 50",0.368671,,,373
+"Qwen, SFT on oracle patches","training loss, step 51",0.364051,,,373
+"Qwen, SFT on oracle patches","training loss, step 52",0.31555,,,373
+"Qwen, SFT on oracle patches","training loss, step 53",0.383248,,,373
+"Qwen, SFT on oracle patches","training loss, step 54",0.352963,,,373
+"Qwen, SFT on oracle patches","training loss, step 55",0.336716,,,373
+"Qwen, SFT on oracle patches","training loss, step 56",0.367959,,,373
+"Qwen, SFT on oracle patches","training loss, step 57",0.364068,,,373
+"Qwen, SFT on oracle patches","training loss, step 58",0.287144,,,373
+"Qwen, SFT on oracle patches","training loss, step 59",0.390095,,,373
+"Qwen, SFT on oracle patches","training loss, step 60",0.401013,,,373
+"Qwen, SFT on oracle patches","training loss, step 61",0.297406,,,373
+"Qwen, SFT on oracle patches","training loss, step 62",0.293348,,,373
+"Qwen, SFT on oracle patches","training loss, step 63",0.306052,,,373
+"Qwen, SFT on oracle patches","training loss, step 64",0.27129,,,373
+"Qwen, SFT on oracle patches","training loss, step 65",0.291245,,,373
+"Qwen, SFT on oracle patches","training loss, step 66",0.413303,,,373
+"Qwen, SFT on oracle patches","training loss, step 67",0.357154,,,373
+"Qwen, SFT on oracle patches","training loss, step 68",0.413762,,,373
+"Qwen, SFT on oracle patches","training loss, step 69",0.353741,,,373
+"Qwen, SFT on oracle patches","training loss, step 70",0.315979,,,373
+"Qwen, SFT on oracle patches","training loss, step 71",0.286712,,,373
+"Qwen, SFT on oracle patches","training loss, step 72",0.261168,,,373
+"Qwen, SFT on oracle patches","training loss, step 73",0.281875,,,373
+"Qwen, SFT on oracle patches","training loss, step 74",0.320313,,,373
+"Qwen, SFT on oracle patches","training loss, step 75",0.358517,,,373
+"Qwen, SFT on oracle patches","training loss, step 76",0.190639,,,373
+"Qwen, SFT on oracle patches","training loss, step 77",0.22843,,,373
+"Qwen, SFT on oracle patches","training loss, step 78",0.378559,,,373
+"Qwen, SFT on oracle patches","training loss, step 79",0.310771,,,373
+"Qwen, SFT on oracle patches","training loss, step 80",0.346999,,,373
+"Qwen, SFT on oracle patches","training loss, step 81",0.298274,,,373
+"Qwen, SFT on oracle patches","training loss, step 82",0.305846,,,373
+"Qwen, SFT on oracle patches","training loss, step 83",0.283205,,,373
+"Qwen, SFT on oracle patches","training loss, step 84",0.23874,,,373
+"Qwen, SFT on oracle patches","training loss, step 85",0.324503,,,373
+"Qwen, SFT on oracle patches","training loss, step 86",0.379408,,,373
+"Qwen, SFT on oracle patches","training loss, step 87",0.319284,,,373
+"Qwen, SFT on oracle patches","training loss, step 88",0.280896,,,373
+"Qwen, SFT on oracle patches","training loss, step 89",0.30803,,,373
+"Qwen, SFT on oracle patches","training loss, step 90",0.290556,,,373
+"Qwen, SFT on oracle patches","training loss, step 91",0.282545,,,373
+"Qwen, SFT on oracle patches","training loss, step 92",0.289469,,,373
+"Qwen, SFT on oracle patches","training loss, step 93",0.331227,,,373
+"Qwen, SFT on oracle patches","training loss, step 94",0.299931,,,373
+"Qwen, SFT on oracle patches","training loss, step 95",0.239485,,,373
+"Qwen, SFT on oracle patches","training loss, step 96",0.27275,,,373
+"Qwen, SFT on oracle patches","training loss, step 97",0.260893,,,373
+"Qwen, SFT on oracle patches","training loss, step 98",0.231685,,,373
+"Qwen, SFT on oracle patches","training loss, step 99",0.282628,,,373
+"Qwen, SFT on oracle patches","training loss, step 100",0.263194,,,373
+"Qwen, SFT on oracle patches","training loss, step 101",0.376958,,,373
+"Qwen, SFT on oracle patches","training loss, step 102",0.289839,,,373
+"Qwen, SFT on oracle patches","training loss, step 103",0.233186,,,373
+"Qwen, SFT on oracle patches","training loss, step 104",0.336633,,,373
+"Qwen, SFT on oracle patches","training loss, step 105",0.302478,,,373
+"Qwen, SFT on oracle patches","training loss, step 106",0.332558,,,373
+"Qwen, SFT on oracle patches","training loss, step 107",0.274307,,,373
+"Qwen, SFT on oracle patches","training loss, step 108",0.303851,,,373
+"Qwen, SFT on oracle patches","training loss, step 109",0.353435,,,373
+"Qwen, SFT on oracle patches","training loss, step 110",0.386183,,,373
+"Qwen, SFT on oracle patches","training loss, step 111",0.26306,,,373
+"Qwen, SFT on oracle patches","training loss, step 112",0.339024,,,373
+"Qwen, SFT on oracle patches","training loss, step 113",0.292551,,,373
+"Qwen, SFT on oracle patches","training loss, step 114",0.290619,,,373
+"Qwen, SFT on oracle patches","training loss, step 115",0.321899,,,373
+"Qwen, SFT on oracle patches","training loss, step 116",0.279143,,,373
+"Qwen, SFT on oracle patches","training loss, step 117",0.280587,,,373
+"Qwen, SFT on oracle patches","training loss, step 118",0.276075,,,373
+"Qwen, SFT on oracle patches","training loss, step 119",0.198594,,,373
+"Qwen, SFT on oracle patches","training loss, step 120",0.260344,,,373
+"Qwen, SFT on oracle patches","training loss, step 121",0.261458,,,373
+"Qwen, SFT on oracle patches","training loss, step 122",0.306413,,,373
+"Qwen, SFT on oracle patches","training loss, step 123",0.323672,,,373
+"Qwen, SFT on oracle patches","training loss, step 124",0.26802,,,373
+"Qwen, SFT on oracle patches","training loss, step 125",0.261034,,,373
+"Qwen, SFT on oracle patches","training loss, step 126",0.388761,,,373
+"Qwen, SFT on oracle patches","training loss, step 127",0.262659,,,373
+"Qwen, SFT on oracle patches","training loss, step 128",0.249741,,,373
+"Qwen, SFT on oracle patches","training loss, step 129",0.286907,,,373
+"Qwen, SFT on oracle patches","training loss, step 130",0.276869,,,373
+"Qwen, SFT on oracle patches","training loss, step 131",0.255097,,,373
+"Qwen, SFT on oracle patches","training loss, step 132",0.256398,,,373
+"Qwen, SFT on oracle patches","training loss, step 133",0.34703,,,373
+"Qwen, SFT on oracle patches","training loss, step 134",0.237744,,,373
+"Qwen, SFT on oracle patches","training loss, step 135",0.270517,,,373
+"Qwen, SFT on oracle patches","training loss, step 136",0.229316,,,373
+"Qwen, SFT on oracle patches","training loss, step 137",0.218772,,,373
+"Qwen, SFT on oracle patches","training loss, step 138",0.225864,,,373
+"Qwen, SFT on oracle patches","training loss, step 139",0.317863,,,373
+"Qwen, SFT on oracle patches","training loss, step 140",0.239117,,,373
+"Qwen, SFT on oracle patches","training loss, step 141",0.285305,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 1",1.35319,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 2",1.34281,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 3",1.34378,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 4",1.34675,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 5",1.31812,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 6",1.26993,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 7",1.20614,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 8",1.14305,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 9",1.0945,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 10",1.03573,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 11",0.980275,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 12",0.92767,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 13",0.879473,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 14",0.828041,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 15",0.794226,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 16",0.756391,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 17",0.718105,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 18",0.687833,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 19",0.65208,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 20",0.631154,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 21",0.605534,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 22",0.580209,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 23",0.55808,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 24",0.540865,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 25",0.521786,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 26",0.508153,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 27",0.491343,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 28",0.479202,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 29",0.467666,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 30",0.467016,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 31",0.457397,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 32",0.450171,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 33",0.446504,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 34",0.434604,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 35",0.430063,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 36",0.422022,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 37",0.410939,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 38",0.402715,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 39",0.399184,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 40",0.39634,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 41",0.396743,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 42",0.396252,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 43",0.390826,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 44",0.387142,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 45",0.376157,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 46",0.377008,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 47",0.373073,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 48",0.357598,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 49",0.347261,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 50",0.349402,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 51",0.350867,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 52",0.347335,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 53",0.350927,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 54",0.35113,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 55",0.349689,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 56",0.351516,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 57",0.352771,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 58",0.346208,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 59",0.350597,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 60",0.355639,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 61",0.349815,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 62",0.344169,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 63",0.340357,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 64",0.33345,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 65",0.32923,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 66",0.337637,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 67",0.339589,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 68",0.347006,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 69",0.347679,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 70",0.344509,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 71",0.33873,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 72",0.330974,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 73",0.326064,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 74",0.325489,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 75",0.328791,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 76",0.314976,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 77",0.306322,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 78",0.313545,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 79",0.313268,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 80",0.316641,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 81",0.314804,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 82",0.313909,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 83",0.310838,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 84",0.303628,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 85",0.305716,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 86",0.313085,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 87",0.313705,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 88",0.310424,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 89",0.310185,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 90",0.308222,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 91",0.305654,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 92",0.304036,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 93",0.306755,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 94",0.306072,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 95",0.299414,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 96",0.296747,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 97",0.293162,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 98",0.287014,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 99",0.286576,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 100",0.284237,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 101",0.293509,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 102",0.293142,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 103",0.287147,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 104",0.292095,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 105",0.293134,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 106",0.297076,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 107",0.294799,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 108",0.295704,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 109",0.301477,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 110",0.309948,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 111",0.305259,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 112",0.308636,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 113",0.307027,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 114",0.305386,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 115",0.307038,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 116",0.304248,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 117",0.301882,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 118",0.299301,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 119",0.289231,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 120",0.286342,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 121",0.283854,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 122",0.286109,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 123",0.289866,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 124",0.287681,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 125",0.285016,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 126",0.295391,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 127",0.292118,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 128",0.28788,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 129",0.287783,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 130",0.286691,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 131",0.283532,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 132",0.280818,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 133",0.28744,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 134",0.28247,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 135",0.281275,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 136",0.276079,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 137",0.270348,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 138",0.2659,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 139",0.271096,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 140",0.267898,,,373
+"Qwen, SFT on oracle patches","training loss, EMA 0.9, step 141",0.269639,,,373

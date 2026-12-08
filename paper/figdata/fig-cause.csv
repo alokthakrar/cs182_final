@@ -1,0 +1,33 @@
+method,group,value,ci_low,ci_high,n_cases
+"AdamW, tuned",Exact repair,0,,,0
+"AdamW, tuned","All test predictions right, different weights",30.6839,,,166
+"AdamW, tuned",Better than no edit,57.671,,,312
+"AdamW, tuned",No better than no edit,11.6451,,,63
+"AdamW, tuned, 6 weights",Exact repair,0,,,0
+"AdamW, tuned, 6 weights","All test predictions right, different weights",3.8817,,,21
+"AdamW, tuned, 6 weights",Better than no edit,61.5527,,,333
+"AdamW, tuned, 6 weights",No better than no edit,34.5656,,,187
+Outlier reset,Exact repair,0,,,0
+Outlier reset,"All test predictions right, different weights",39.1867,,,212
+Outlier reset,Better than no edit,25.878,,,140
+Outlier reset,No better than no edit,34.9353,,,189
+Search: reset or swap,Exact repair,0.739372,,,4
+Search: reset or swap,"All test predictions right, different weights",47.8743,,,259
+Search: reset or swap,Better than no edit,44.732,,,242
+Search: reset or swap,No better than no edit,6.65434,,,36
+"Greedy search, any edit type",Exact repair,2.5878,,,14
+"Greedy search, any edit type","All test predictions right, different weights",25.1386,,,136
+"Greedy search, any edit type",Better than no edit,63.2163,,,342
+"Greedy search, any edit type",No better than no edit,9.0573,,,49
+"Greedy search, told fault family",Exact repair,14.6026,,,79
+"Greedy search, told fault family","All test predictions right, different weights",34.5656,,,187
+"Greedy search, told fault family",Better than no edit,41.9593,,,227
+"Greedy search, told fault family",No better than no edit,8.87246,,,48
+"Qwen, SFT",Exact repair,3.51201,,,19
+"Qwen, SFT","All test predictions right, different weights",21.2569,,,115
+"Qwen, SFT",Better than no edit,30.6839,,,166
+"Qwen, SFT",No better than no edit,44.5471,,,241
+"Qwen, SFT, best of 8",Exact repair,7.02403,,,38
+"Qwen, SFT, best of 8","All test predictions right, different weights",36.5989,,,198
+"Qwen, SFT, best of 8",Better than no edit,35.305,,,191
+"Qwen, SFT, best of 8",No better than no edit,21.0721,,,114

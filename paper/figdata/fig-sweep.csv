@@ -1,0 +1,127 @@
+method,group,value,ci_low,ci_high,n_cases
+"AdamW, tuned","learning rate 0.0001, steps 1",84.6644,,,120
+"AdamW, tuned","learning rate 0.0001, steps 2",84.7404,,,120
+"AdamW, tuned","learning rate 0.0001, steps 5",84.9765,,,120
+"AdamW, tuned","learning rate 0.0001, steps 10",85.3663,,,120
+"AdamW, tuned","learning rate 0.0001, steps 20",86.1524,,,120
+"AdamW, tuned","learning rate 0.0001, steps 50",88.2283,,,120
+"AdamW, tuned","learning rate 0.0001, steps 100",90.2282,,,120
+"AdamW, tuned","learning rate 0.0001, steps 200",92.3008,,,120
+"AdamW, tuned","learning rate 0.0001, steps fit",90.8228,,,120
+"AdamW, tuned","learning rate 0.0003, steps 1",84.818,,,120
+"AdamW, tuned","learning rate 0.0003, steps 2",85.041,,,120
+"AdamW, tuned","learning rate 0.0003, steps 5",85.7494,,,120
+"AdamW, tuned","learning rate 0.0003, steps 10",86.955,,,120
+"AdamW, tuned","learning rate 0.0003, steps 20",88.9021,,,120
+"AdamW, tuned","learning rate 0.0003, steps 50",91.7938,,,120
+"AdamW, tuned","learning rate 0.0003, steps 100",93.6237,,,120
+"AdamW, tuned","learning rate 0.0003, steps 200",94.3883,,,120
+"AdamW, tuned","learning rate 0.0003, steps fit",91.6832,,,120
+"AdamW, tuned","learning rate 0.001, steps 1",85.3613,,,120
+"AdamW, tuned","learning rate 0.001, steps 2",86.1722,,,120
+"AdamW, tuned","learning rate 0.001, steps 5",88.4479,,,120
+"AdamW, tuned","learning rate 0.001, steps 10",90.7336,,,120
+"AdamW, tuned","learning rate 0.001, steps 20",93.1893,,,120
+"AdamW, tuned","learning rate 0.001, steps 50",94.8408,,,120
+"AdamW, tuned","learning rate 0.001, steps 100",94.7979,,,120
+"AdamW, tuned","learning rate 0.001, steps 200",94.4808,,,120
+"AdamW, tuned","learning rate 0.001, steps fit",92.2034,,,120
+"AdamW, tuned","learning rate 0.003, steps 1",86.9864,,,120
+"AdamW, tuned","learning rate 0.003, steps 2",89.0755,,,120
+"AdamW, tuned","learning rate 0.003, steps 5",92.3355,,,120
+"AdamW, tuned","learning rate 0.003, steps 10",94.461,,,120
+"AdamW, tuned","learning rate 0.003, steps 20",94.5221,,,120
+"AdamW, tuned","learning rate 0.003, steps 50",93.1216,,,120
+"AdamW, tuned","learning rate 0.003, steps 100",92.8078,,,120
+"AdamW, tuned","learning rate 0.003, steps 200",92.2827,,,120
+"AdamW, tuned","learning rate 0.003, steps fit",93.0275,,,120
+"AdamW, tuned","learning rate 0.01, steps 1",90.8905,,,120
+"AdamW, tuned","learning rate 0.01, steps 2",93.4684,,,120
+"AdamW, tuned","learning rate 0.01, steps 5",93.2521,,,120
+"AdamW, tuned","learning rate 0.01, steps 10",87.2655,,,120
+"AdamW, tuned","learning rate 0.01, steps 20",82.7223,,,120
+"AdamW, tuned","learning rate 0.01, steps 50",81.0526,,,120
+"AdamW, tuned","learning rate 0.01, steps 100",80.8231,,,120
+"AdamW, tuned","learning rate 0.01, steps 200",80.5968,,,120
+"AdamW, tuned","learning rate 0.01, steps fit",93.8648,,,120
+"AdamW, tuned","learning rate 0.03, steps 1",93.1167,,,120
+"AdamW, tuned","learning rate 0.03, steps 2",87.6536,,,120
+"AdamW, tuned","learning rate 0.03, steps 5",73.806,,,120
+"AdamW, tuned","learning rate 0.03, steps 10",69.6591,,,120
+"AdamW, tuned","learning rate 0.03, steps 20",67.9168,,,120
+"AdamW, tuned","learning rate 0.03, steps 50",65.9119,,,120
+"AdamW, tuned","learning rate 0.03, steps 100",65.7551,,,120
+"AdamW, tuned","learning rate 0.03, steps 200",65.5272,,,120
+"AdamW, tuned","learning rate 0.03, steps fit",92.3256,,,120
+"AdamW, tuned","learning rate 0.1, steps 1",66.2901,,,120
+"AdamW, tuned","learning rate 0.1, steps 2",58.2508,,,120
+"AdamW, tuned","learning rate 0.1, steps 5",59.8923,,,120
+"AdamW, tuned","learning rate 0.1, steps 10",59.4167,,,120
+"AdamW, tuned","learning rate 0.1, steps 20",58.0707,,,120
+"AdamW, tuned","learning rate 0.1, steps 50",57.316,,,120
+"AdamW, tuned","learning rate 0.1, steps 100",57.2648,,,120
+"AdamW, tuned","learning rate 0.1, steps 200",57.2417,,,120
+"AdamW, tuned","learning rate 0.1, steps fit",64.343,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0001, steps 1",84.5885,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0001, steps 2",84.5901,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0001, steps 5",84.5967,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0001, steps 10",84.605,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0001, steps 20",84.6017,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0001, steps 50",84.5868,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0001, steps 100",84.5472,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0001, steps 200",84.4778,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0001, steps fit",84.5505,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0003, steps 1",84.5934,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0003, steps 2",84.6017,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0003, steps 5",84.6165,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0003, steps 10",84.6099,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0003, steps 20",84.5951,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0003, steps 50",84.5141,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0003, steps 100",84.4184,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0003, steps 200",84.3672,,,120
+"AdamW, tuned, 6 weights","learning rate 0.0003, steps fit",84.567,,,120
+"AdamW, tuned, 6 weights","learning rate 0.001, steps 1",84.605,,,120
+"AdamW, tuned, 6 weights","learning rate 0.001, steps 2",84.6231,,,120
+"AdamW, tuned, 6 weights","learning rate 0.001, steps 5",84.6463,,,120
+"AdamW, tuned, 6 weights","learning rate 0.001, steps 10",84.6083,,,120
+"AdamW, tuned, 6 weights","learning rate 0.001, steps 20",84.5472,,,120
+"AdamW, tuned, 6 weights","learning rate 0.001, steps 50",84.3605,,,120
+"AdamW, tuned, 6 weights","learning rate 0.001, steps 100",84.2846,,,120
+"AdamW, tuned, 6 weights","learning rate 0.001, steps 200",84.1971,,,120
+"AdamW, tuned, 6 weights","learning rate 0.001, steps fit",84.5967,,,120
+"AdamW, tuned, 6 weights","learning rate 0.003, steps 1",84.6314,,,120
+"AdamW, tuned, 6 weights","learning rate 0.003, steps 2",84.6694,,,120
+"AdamW, tuned, 6 weights","learning rate 0.003, steps 5",84.6479,,,120
+"AdamW, tuned, 6 weights","learning rate 0.003, steps 10",84.5868,,,120
+"AdamW, tuned, 6 weights","learning rate 0.003, steps 20",84.4068,,,120
+"AdamW, tuned, 6 weights","learning rate 0.003, steps 50",84.0748,,,120
+"AdamW, tuned, 6 weights","learning rate 0.003, steps 100",84.1541,,,120
+"AdamW, tuned, 6 weights","learning rate 0.003, steps 200",84.2681,,,120
+"AdamW, tuned, 6 weights","learning rate 0.003, steps fit",84.6562,,,120
+"AdamW, tuned, 6 weights","learning rate 0.01, steps 1",84.7288,,,120
+"AdamW, tuned, 6 weights","learning rate 0.01, steps 2",84.7371,,,120
+"AdamW, tuned, 6 weights","learning rate 0.01, steps 5",84.6644,,,120
+"AdamW, tuned, 6 weights","learning rate 0.01, steps 10",84.3985,,,120
+"AdamW, tuned, 6 weights","learning rate 0.01, steps 20",83.8172,,,120
+"AdamW, tuned, 6 weights","learning rate 0.01, steps 50",83.5976,,,120
+"AdamW, tuned, 6 weights","learning rate 0.01, steps 100",83.799,,,120
+"AdamW, tuned, 6 weights","learning rate 0.01, steps 200",84.0583,,,120
+"AdamW, tuned, 6 weights","learning rate 0.01, steps fit",84.7536,,,120
+"AdamW, tuned, 6 weights","learning rate 0.03, steps 1",84.9452,,,120
+"AdamW, tuned, 6 weights","learning rate 0.03, steps 2",84.8742,,,120
+"AdamW, tuned, 6 weights","learning rate 0.03, steps 5",84.6793,,,120
+"AdamW, tuned, 6 weights","learning rate 0.03, steps 10",83.8123,,,120
+"AdamW, tuned, 6 weights","learning rate 0.03, steps 20",83.0394,,,120
+"AdamW, tuned, 6 weights","learning rate 0.03, steps 50",83.5348,,,120
+"AdamW, tuned, 6 weights","learning rate 0.03, steps 100",84.0071,,,120
+"AdamW, tuned, 6 weights","learning rate 0.03, steps 200",84.8098,,,120
+"AdamW, tuned, 6 weights","learning rate 0.03, steps fit",84.932,,,120
+"AdamW, tuned, 6 weights","learning rate 0.1, steps 1",85.8403,,,120
+"AdamW, tuned, 6 weights","learning rate 0.1, steps 2",85.2424,,,120
+"AdamW, tuned, 6 weights","learning rate 0.1, steps 5",83.7809,,,120
+"AdamW, tuned, 6 weights","learning rate 0.1, steps 10",82.97,,,120
+"AdamW, tuned, 6 weights","learning rate 0.1, steps 20",83.1451,,,120
+"AdamW, tuned, 6 weights","learning rate 0.1, steps 50",84.0468,,,120
+"AdamW, tuned, 6 weights","learning rate 0.1, steps 100",85.2193,,,120
+"AdamW, tuned, 6 weights","learning rate 0.1, steps 200",87.4653,,,120
+"AdamW, tuned, 6 weights","learning rate 0.1, steps fit",84.9303,,,120

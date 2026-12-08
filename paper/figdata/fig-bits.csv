@@ -1,0 +1,36 @@
+method,group,value,ci_low,ci_high,n_cases
+Search: reset or swap,6 input bits,97.3958,94.3452,99.7807,24
+Search: reset or swap,7 input bits,98.6607,97.3118,99.6212,28
+Search: reset or swap,8 input bits,98.2096,96.9818,99.3371,32
+Search: reset or swap,9 input bits,98.7613,97.6388,99.6528,37
+Search: reset or swap,10 input bits,98.2406,97.3802,99.0302,41
+Search: reset or swap,11 input bits,98.13,97.1654,98.9429,47
+Search: reset or swap,12 input bits,97.7746,96.6691,98.7918,44
+Outlier reset,6 input bits,98.7847,97.2755,100,24
+Outlier reset,7 input bits,96.5774,94.4939,98.6742,28
+Outlier reset,8 input bits,96.9076,95.0231,98.8636,32
+Outlier reset,9 input bits,95.7911,92.8179,98.5502,37
+Outlier reset,10 input bits,96.7162,95.0892,98.2507,41
+Outlier reset,11 input bits,94.4842,92.893,96.1075,47
+Outlier reset,12 input bits,95.2489,93.1987,97.4453,44
+"AdamW, tuned",6 input bits,94.9653,91.5064,97.9167,24
+"AdamW, tuned",7 input bits,95.3125,93.1422,97.1492,28
+"AdamW, tuned",8 input bits,96.1263,94.3182,97.6799,32
+"AdamW, tuned",9 input bits,95.9037,94.1893,97.3533,37
+"AdamW, tuned",10 input bits,94.4868,92.3258,96.573,41
+"AdamW, tuned",11 input bits,94.7889,93.5251,96.1326,47
+"AdamW, tuned",12 input bits,94.8435,93.0154,96.4489,44
+"Qwen, SFT",6 input bits,93.9236,89.881,97.6671,24
+"Qwen, SFT",7 input bits,94.122,91.5365,96.8333,28
+"Qwen, SFT",8 input bits,93.6849,91.0038,96.3069,32
+"Qwen, SFT",9 input bits,89.6396,86.1855,92.8819,37
+"Qwen, SFT",10 input bits,88.656,86.0095,91.3979,41
+"Qwen, SFT",11 input bits,88.8409,87.1402,90.6714,47
+"Qwen, SFT",12 input bits,88.7133,87.0063,90.5237,44
+"Qwen, SFT, best of 4",6 input bits,94.9653,91.1108,98.1667,24
+"Qwen, SFT, best of 4",7 input bits,94.9405,92.3007,97.5492,28
+"Qwen, SFT, best of 4",8 input bits,95.1497,92.5926,97.4306,32
+"Qwen, SFT, best of 4",9 input bits,93.0039,89.5614,95.8822,37
+"Qwen, SFT, best of 4",10 input bits,91.9715,89.6316,94.4717,41
+"Qwen, SFT, best of 4",11 input bits,91.6999,89.2741,93.9888,47
+"Qwen, SFT, best of 4",12 input bits,92.1505,90.1664,94.0914,44

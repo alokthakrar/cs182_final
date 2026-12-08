@@ -1,0 +1,1540 @@
+method,group,value,ci_low,ci_high,n_cases
+Broken network,W2[0],0.08722,,,1
+Broken network,W2[1],-0.38009,,,1
+Broken network,W2[2],0.00469,,,1
+Broken network,W2[3],0.35489,,,1
+Broken network,W2[4],0.6849,,,1
+Broken network,W2[5],-4.46171,,,1
+Broken network,W2[6],-1.22334,,,1
+Broken network,W2[7],1.12489,,,1
+Broken network,W2[8],1.22453,,,1
+Broken network,W2[9],1.27832,,,1
+Broken network,W2[10],0.17589,,,1
+Broken network,W2[11],1.09091,,,1
+Broken network,W2[12],0.12572,,,1
+Broken network,W2[13],-0.33414,,,1
+Broken network,W2[14],0.06522,,,1
+Broken network,W2[15],0.06658,,,1
+Broken network,W2[16],-1.62099,,,1
+Broken network,W2[17],0.20819,,,1
+Broken network,W2[18],1.37622,,,1
+Broken network,W2[19],0.07072,,,1
+Broken network,W2[20],0.61322,,,1
+Broken network,W2[21],0.02876,,,1
+Broken network,W2[22],-0.35839,,,1
+Broken network,W2[23],0.23337,,,1
+Broken network,W2[24],-1.15172,,,1
+Broken network,W2[25],1.10108,,,1
+Broken network,W2[26],-0.00638,,,1
+Broken network,W2[27],0.52087,,,1
+Broken network,W2[28],-2.11047,,,1
+Broken network,W2[29],1.06447,,,1
+Broken network,W2[30],0.01624,,,1
+Broken network,W2[31],0.15684,,,1
+Broken network,W2[32],1.08317,,,1
+Broken network,W2[33],-0.64929,,,1
+Broken network,W2[34],-0.2317,,,1
+Broken network,W2[35],1.4445,,,1
+Broken network,W2[36],0.05948,,,1
+Broken network,W2[37],1.03425,,,1
+Broken network,W2[38],0.10734,,,1
+Broken network,W2[39],0.11292,,,1
+Broken network,W2[40],-0.41479,,,1
+Broken network,W2[41],-0.29964,,,1
+Broken network,W2[42],1.04388,,,1
+Broken network,W2[43],1.22834,,,1
+Broken network,W2[44],-0.30073,,,1
+Broken network,W2[45],1.6791,,,1
+Broken network,W2[46],-1.81251,,,1
+Broken network,W2[47],1.49337,,,1
+Broken network,W2[48],1.78712,,,1
+Broken network,W2[49],0.94068,,,1
+Broken network,W2[50],-0.02931,,,1
+Broken network,W2[51],0.81665,,,1
+Broken network,W2[52],1.02987,,,1
+Broken network,W2[53],-1.10882,,,1
+Broken network,W2[54],1.10012,,,1
+Broken network,W2[55],-2.44359,,,1
+Broken network,W2[56],-1.30136,,,1
+Broken network,W2[57],1.13413,,,1
+Broken network,W2[58],-1.52701,,,1
+Broken network,W2[59],1.54842,,,1
+Broken network,W2[60],1.06009,,,1
+Broken network,W2[61],1.88371,,,1
+Broken network,W2[62],-1.27021,,,1
+Broken network,W2[63],-0.34891,,,1
+Broken network,W2[64],-0.4073,,,1
+Broken network,W2[65],0.00823,,,1
+Broken network,W2[66],0.16088,,,1
+Broken network,W2[67],-0.2932,,,1
+Broken network,W2[68],0.10877,,,1
+Broken network,W2[69],0.02947,,,1
+Broken network,W2[70],1.10205,,,1
+Broken network,W2[71],0.09796,,,1
+Broken network,W2[72],0.19947,,,1
+Broken network,W2[73],0.94174,,,1
+Broken network,W2[74],0.36823,,,1
+Broken network,W2[75],-0.02664,,,1
+Broken network,W2[76],-0.25011,,,1
+Broken network,W2[77],0.32115,,,1
+Broken network,W2[78],-0.67948,,,1
+Broken network,W2[79],0.84257,,,1
+Broken network,W2[80],0.12122,,,1
+Broken network,W2[81],0.04705,,,1
+Broken network,W2[82],0.89287,,,1
+Broken network,W2[83],0.03468,,,1
+Broken network,W2[84],-1.5955,,,1
+Broken network,W2[85],-0.51035,,,1
+Broken network,W2[86],1.00194,,,1
+Broken network,W2[87],0.20852,,,1
+Broken network,W2[88],-0.06561,,,1
+Broken network,W2[89],0.60725,,,1
+Broken network,W2[90],-0.30159,,,1
+Broken network,W2[91],-3.03553,,,1
+Broken network,W2[92],1.16484,,,1
+Broken network,W2[93],-0.34643,,,1
+Broken network,W2[94],-0.33976,,,1
+Broken network,W2[95],0.1998,,,1
+Clean network,W2[0],0.08722,,,1
+Clean network,W2[1],-0.38009,,,1
+Clean network,W2[2],0.00469,,,1
+Clean network,W2[3],0.35489,,,1
+Clean network,W2[4],0.6849,,,1
+Clean network,W2[5],1.54842,,,1
+Clean network,W2[6],-1.22334,,,1
+Clean network,W2[7],1.12489,,,1
+Clean network,W2[8],1.22453,,,1
+Clean network,W2[9],1.27832,,,1
+Clean network,W2[10],0.17589,,,1
+Clean network,W2[11],1.09091,,,1
+Clean network,W2[12],0.12572,,,1
+Clean network,W2[13],-0.33414,,,1
+Clean network,W2[14],0.06522,,,1
+Clean network,W2[15],0.06658,,,1
+Clean network,W2[16],-1.62099,,,1
+Clean network,W2[17],0.20819,,,1
+Clean network,W2[18],1.37622,,,1
+Clean network,W2[19],0.07072,,,1
+Clean network,W2[20],0.61322,,,1
+Clean network,W2[21],0.02876,,,1
+Clean network,W2[22],-0.35839,,,1
+Clean network,W2[23],0.23337,,,1
+Clean network,W2[24],-1.15172,,,1
+Clean network,W2[25],1.10108,,,1
+Clean network,W2[26],-0.00638,,,1
+Clean network,W2[27],0.52087,,,1
+Clean network,W2[28],-2.11047,,,1
+Clean network,W2[29],1.06447,,,1
+Clean network,W2[30],0.01624,,,1
+Clean network,W2[31],0.15684,,,1
+Clean network,W2[32],1.08317,,,1
+Clean network,W2[33],-0.64929,,,1
+Clean network,W2[34],-0.2317,,,1
+Clean network,W2[35],1.4445,,,1
+Clean network,W2[36],0.05948,,,1
+Clean network,W2[37],1.03425,,,1
+Clean network,W2[38],0.10734,,,1
+Clean network,W2[39],0.11292,,,1
+Clean network,W2[40],-0.41479,,,1
+Clean network,W2[41],-0.29964,,,1
+Clean network,W2[42],1.04388,,,1
+Clean network,W2[43],1.22834,,,1
+Clean network,W2[44],-0.30073,,,1
+Clean network,W2[45],1.6791,,,1
+Clean network,W2[46],-1.81251,,,1
+Clean network,W2[47],1.49337,,,1
+Clean network,W2[48],1.78712,,,1
+Clean network,W2[49],0.94068,,,1
+Clean network,W2[50],-0.02931,,,1
+Clean network,W2[51],0.81665,,,1
+Clean network,W2[52],1.02987,,,1
+Clean network,W2[53],-1.10882,,,1
+Clean network,W2[54],1.10012,,,1
+Clean network,W2[55],-2.44359,,,1
+Clean network,W2[56],-1.30136,,,1
+Clean network,W2[57],1.13413,,,1
+Clean network,W2[58],-1.52701,,,1
+Clean network,W2[59],-4.46171,,,1
+Clean network,W2[60],1.06009,,,1
+Clean network,W2[61],1.88371,,,1
+Clean network,W2[62],-1.27021,,,1
+Clean network,W2[63],-0.34891,,,1
+Clean network,W2[64],-0.4073,,,1
+Clean network,W2[65],0.00823,,,1
+Clean network,W2[66],0.16088,,,1
+Clean network,W2[67],-0.2932,,,1
+Clean network,W2[68],0.10877,,,1
+Clean network,W2[69],0.02947,,,1
+Clean network,W2[70],1.10205,,,1
+Clean network,W2[71],0.09796,,,1
+Clean network,W2[72],0.19947,,,1
+Clean network,W2[73],0.94174,,,1
+Clean network,W2[74],0.36823,,,1
+Clean network,W2[75],-0.02664,,,1
+Clean network,W2[76],-0.25011,,,1
+Clean network,W2[77],0.32115,,,1
+Clean network,W2[78],-0.67948,,,1
+Clean network,W2[79],0.84257,,,1
+Clean network,W2[80],0.12122,,,1
+Clean network,W2[81],0.04705,,,1
+Clean network,W2[82],0.89287,,,1
+Clean network,W2[83],0.03468,,,1
+Clean network,W2[84],-1.5955,,,1
+Clean network,W2[85],-0.51035,,,1
+Clean network,W2[86],1.00194,,,1
+Clean network,W2[87],0.20852,,,1
+Clean network,W2[88],-0.06561,,,1
+Clean network,W2[89],0.60725,,,1
+Clean network,W2[90],-0.30159,,,1
+Clean network,W2[91],-3.03553,,,1
+Clean network,W2[92],1.16484,,,1
+Clean network,W2[93],-0.34643,,,1
+Clean network,W2[94],-0.33976,,,1
+Clean network,W2[95],0.1998,,,1
+"AdamW, pilot setting","|change|, rank 1",0.232644,,,1
+"AdamW, pilot setting","|change|, rank 2",0.22002,,,1
+"AdamW, pilot setting","|change|, rank 3",0.218533,,,1
+"AdamW, pilot setting","|change|, rank 4",0.218505,,,1
+"AdamW, pilot setting","|change|, rank 5",0.218192,,,1
+"AdamW, pilot setting","|change|, rank 6",0.211427,,,1
+"AdamW, pilot setting","|change|, rank 7",0.211013,,,1
+"AdamW, pilot setting","|change|, rank 8",0.210951,,,1
+"AdamW, pilot setting","|change|, rank 9",0.210916,,,1
+"AdamW, pilot setting","|change|, rank 10",0.210802,,,1
+"AdamW, pilot setting","|change|, rank 11",0.21071,,,1
+"AdamW, pilot setting","|change|, rank 12",0.210655,,,1
+"AdamW, pilot setting","|change|, rank 13",0.210564,,,1
+"AdamW, pilot setting","|change|, rank 14",0.210485,,,1
+"AdamW, pilot setting","|change|, rank 15",0.210424,,,1
+"AdamW, pilot setting","|change|, rank 16",0.210374,,,1
+"AdamW, pilot setting","|change|, rank 17",0.209882,,,1
+"AdamW, pilot setting","|change|, rank 18",0.209881,,,1
+"AdamW, pilot setting","|change|, rank 19",0.209537,,,1
+"AdamW, pilot setting","|change|, rank 20",0.209236,,,1
+"AdamW, pilot setting","|change|, rank 21",0.208184,,,1
+"AdamW, pilot setting","|change|, rank 22",0.208056,,,1
+"AdamW, pilot setting","|change|, rank 23",0.207507,,,1
+"AdamW, pilot setting","|change|, rank 24",0.207482,,,1
+"AdamW, pilot setting","|change|, rank 25",0.207413,,,1
+"AdamW, pilot setting","|change|, rank 26",0.207358,,,1
+"AdamW, pilot setting","|change|, rank 27",0.206346,,,1
+"AdamW, pilot setting","|change|, rank 28",0.206213,,,1
+"AdamW, pilot setting","|change|, rank 29",0.205552,,,1
+"AdamW, pilot setting","|change|, rank 30",0.20555,,,1
+"AdamW, pilot setting","|change|, rank 31",0.205403,,,1
+"AdamW, pilot setting","|change|, rank 32",0.205379,,,1
+"AdamW, pilot setting","|change|, rank 33",0.205304,,,1
+"AdamW, pilot setting","|change|, rank 34",0.205181,,,1
+"AdamW, pilot setting","|change|, rank 35",0.205108,,,1
+"AdamW, pilot setting","|change|, rank 36",0.205009,,,1
+"AdamW, pilot setting","|change|, rank 37",0.205,,,1
+"AdamW, pilot setting","|change|, rank 38",0.20419,,,1
+"AdamW, pilot setting","|change|, rank 39",0.204177,,,1
+"AdamW, pilot setting","|change|, rank 40",0.204066,,,1
+"AdamW, pilot setting","|change|, rank 41",0.20295,,,1
+"AdamW, pilot setting","|change|, rank 42",0.20295,,,1
+"AdamW, pilot setting","|change|, rank 43",0.202713,,,1
+"AdamW, pilot setting","|change|, rank 44",0.202658,,,1
+"AdamW, pilot setting","|change|, rank 45",0.201261,,,1
+"AdamW, pilot setting","|change|, rank 46",0.200889,,,1
+"AdamW, pilot setting","|change|, rank 47",0.200498,,,1
+"AdamW, pilot setting","|change|, rank 48",0.20006,,,1
+"AdamW, pilot setting","|change|, rank 49",0.199769,,,1
+"AdamW, pilot setting","|change|, rank 50",0.198903,,,1
+"AdamW, pilot setting","|change|, rank 51",0.198655,,,1
+"AdamW, pilot setting","|change|, rank 52",0.198637,,,1
+"AdamW, pilot setting","|change|, rank 53",0.198227,,,1
+"AdamW, pilot setting","|change|, rank 54",0.19762,,,1
+"AdamW, pilot setting","|change|, rank 55",0.192733,,,1
+"AdamW, pilot setting","|change|, rank 56",0.190813,,,1
+"AdamW, pilot setting","|change|, rank 57",0.183736,,,1
+"AdamW, pilot setting","|change|, rank 58",0.180329,,,1
+"AdamW, pilot setting","|change|, rank 59",0.180079,,,1
+"AdamW, pilot setting","|change|, rank 60",0.179594,,,1
+"AdamW, pilot setting","|change|, rank 61",0.177624,,,1
+"AdamW, pilot setting","|change|, rank 62",0.176671,,,1
+"AdamW, pilot setting","|change|, rank 63",0.17443,,,1
+"AdamW, pilot setting","|change|, rank 64",0.172959,,,1
+"AdamW, pilot setting","|change|, rank 65",0.17285,,,1
+"AdamW, pilot setting","|change|, rank 66",0.17244,,,1
+"AdamW, pilot setting","|change|, rank 67",0.172327,,,1
+"AdamW, pilot setting","|change|, rank 68",0.172254,,,1
+"AdamW, pilot setting","|change|, rank 69",0.172088,,,1
+"AdamW, pilot setting","|change|, rank 70",0.171933,,,1
+"AdamW, pilot setting","|change|, rank 71",0.171913,,,1
+"AdamW, pilot setting","|change|, rank 72",0.171825,,,1
+"AdamW, pilot setting","|change|, rank 73",0.171744,,,1
+"AdamW, pilot setting","|change|, rank 74",0.171634,,,1
+"AdamW, pilot setting","|change|, rank 75",0.171627,,,1
+"AdamW, pilot setting","|change|, rank 76",0.171542,,,1
+"AdamW, pilot setting","|change|, rank 77",0.171429,,,1
+"AdamW, pilot setting","|change|, rank 78",0.1714,,,1
+"AdamW, pilot setting","|change|, rank 79",0.171317,,,1
+"AdamW, pilot setting","|change|, rank 80",0.171265,,,1
+"AdamW, pilot setting","|change|, rank 81",0.171245,,,1
+"AdamW, pilot setting","|change|, rank 82",0.171204,,,1
+"AdamW, pilot setting","|change|, rank 83",0.171133,,,1
+"AdamW, pilot setting","|change|, rank 84",0.171026,,,1
+"AdamW, pilot setting","|change|, rank 85",0.170971,,,1
+"AdamW, pilot setting","|change|, rank 86",0.170864,,,1
+"AdamW, pilot setting","|change|, rank 87",0.170647,,,1
+"AdamW, pilot setting","|change|, rank 88",0.170627,,,1
+"AdamW, pilot setting","|change|, rank 89",0.17059,,,1
+"AdamW, pilot setting","|change|, rank 90",0.170589,,,1
+"AdamW, pilot setting","|change|, rank 91",0.170538,,,1
+"AdamW, pilot setting","|change|, rank 92",0.170443,,,1
+"AdamW, pilot setting","|change|, rank 93",0.170442,,,1
+"AdamW, pilot setting","|change|, rank 94",0.170107,,,1
+"AdamW, pilot setting","|change|, rank 95",0.17004,,,1
+"AdamW, pilot setting","|change|, rank 96",0.169893,,,1
+"AdamW, pilot setting","|change|, rank 97",0.16986,,,1
+"AdamW, pilot setting","|change|, rank 98",0.169801,,,1
+"AdamW, pilot setting","|change|, rank 99",0.16969,,,1
+"AdamW, pilot setting","|change|, rank 100",0.169683,,,1
+"AdamW, pilot setting","|change|, rank 101",0.169659,,,1
+"AdamW, pilot setting","|change|, rank 102",0.169638,,,1
+"AdamW, pilot setting","|change|, rank 103",0.169626,,,1
+"AdamW, pilot setting","|change|, rank 104",0.169537,,,1
+"AdamW, pilot setting","|change|, rank 105",0.169443,,,1
+"AdamW, pilot setting","|change|, rank 106",0.16941,,,1
+"AdamW, pilot setting","|change|, rank 107",0.16933,,,1
+"AdamW, pilot setting","|change|, rank 108",0.169303,,,1
+"AdamW, pilot setting","|change|, rank 109",0.169292,,,1
+"AdamW, pilot setting","|change|, rank 110",0.169283,,,1
+"AdamW, pilot setting","|change|, rank 111",0.169248,,,1
+"AdamW, pilot setting","|change|, rank 112",0.169236,,,1
+"AdamW, pilot setting","|change|, rank 113",0.169217,,,1
+"AdamW, pilot setting","|change|, rank 114",0.169134,,,1
+"AdamW, pilot setting","|change|, rank 115",0.169101,,,1
+"AdamW, pilot setting","|change|, rank 116",0.16906,,,1
+"AdamW, pilot setting","|change|, rank 117",0.169029,,,1
+"AdamW, pilot setting","|change|, rank 118",0.168967,,,1
+"AdamW, pilot setting","|change|, rank 119",0.168922,,,1
+"AdamW, pilot setting","|change|, rank 120",0.168842,,,1
+"AdamW, pilot setting","|change|, rank 121",0.168778,,,1
+"AdamW, pilot setting","|change|, rank 122",0.168778,,,1
+"AdamW, pilot setting","|change|, rank 123",0.168716,,,1
+"AdamW, pilot setting","|change|, rank 124",0.168714,,,1
+"AdamW, pilot setting","|change|, rank 125",0.168645,,,1
+"AdamW, pilot setting","|change|, rank 126",0.168618,,,1
+"AdamW, pilot setting","|change|, rank 127",0.168571,,,1
+"AdamW, pilot setting","|change|, rank 128",0.168545,,,1
+"AdamW, pilot setting","|change|, rank 129",0.168482,,,1
+"AdamW, pilot setting","|change|, rank 130",0.168469,,,1
+"AdamW, pilot setting","|change|, rank 131",0.168445,,,1
+"AdamW, pilot setting","|change|, rank 132",0.1684,,,1
+"AdamW, pilot setting","|change|, rank 133",0.16837,,,1
+"AdamW, pilot setting","|change|, rank 134",0.168339,,,1
+"AdamW, pilot setting","|change|, rank 135",0.168332,,,1
+"AdamW, pilot setting","|change|, rank 136",0.168331,,,1
+"AdamW, pilot setting","|change|, rank 137",0.168331,,,1
+"AdamW, pilot setting","|change|, rank 138",0.168331,,,1
+"AdamW, pilot setting","|change|, rank 139",0.168331,,,1
+"AdamW, pilot setting","|change|, rank 140",0.168331,,,1
+"AdamW, pilot setting","|change|, rank 141",0.16833,,,1
+"AdamW, pilot setting","|change|, rank 142",0.16833,,,1
+"AdamW, pilot setting","|change|, rank 143",0.168289,,,1
+"AdamW, pilot setting","|change|, rank 144",0.168288,,,1
+"AdamW, pilot setting","|change|, rank 145",0.168282,,,1
+"AdamW, pilot setting","|change|, rank 146",0.168256,,,1
+"AdamW, pilot setting","|change|, rank 147",0.168255,,,1
+"AdamW, pilot setting","|change|, rank 148",0.168255,,,1
+"AdamW, pilot setting","|change|, rank 149",0.168255,,,1
+"AdamW, pilot setting","|change|, rank 150",0.168242,,,1
+"AdamW, pilot setting","|change|, rank 151",0.168239,,,1
+"AdamW, pilot setting","|change|, rank 152",0.168218,,,1
+"AdamW, pilot setting","|change|, rank 153",0.168135,,,1
+"AdamW, pilot setting","|change|, rank 154",0.168135,,,1
+"AdamW, pilot setting","|change|, rank 155",0.168135,,,1
+"AdamW, pilot setting","|change|, rank 156",0.168133,,,1
+"AdamW, pilot setting","|change|, rank 157",0.168133,,,1
+"AdamW, pilot setting","|change|, rank 158",0.168131,,,1
+"AdamW, pilot setting","|change|, rank 159",0.16811,,,1
+"AdamW, pilot setting","|change|, rank 160",0.168109,,,1
+"AdamW, pilot setting","|change|, rank 161",0.168109,,,1
+"AdamW, pilot setting","|change|, rank 162",0.168109,,,1
+"AdamW, pilot setting","|change|, rank 163",0.168095,,,1
+"AdamW, pilot setting","|change|, rank 164",0.16808,,,1
+"AdamW, pilot setting","|change|, rank 165",0.168079,,,1
+"AdamW, pilot setting","|change|, rank 166",0.168079,,,1
+"AdamW, pilot setting","|change|, rank 167",0.168079,,,1
+"AdamW, pilot setting","|change|, rank 168",0.168066,,,1
+"AdamW, pilot setting","|change|, rank 169",0.168063,,,1
+"AdamW, pilot setting","|change|, rank 170",0.168063,,,1
+"AdamW, pilot setting","|change|, rank 171",0.168062,,,1
+"AdamW, pilot setting","|change|, rank 172",0.168032,,,1
+"AdamW, pilot setting","|change|, rank 173",0.168027,,,1
+"AdamW, pilot setting","|change|, rank 174",0.168026,,,1
+"AdamW, pilot setting","|change|, rank 175",0.168024,,,1
+"AdamW, pilot setting","|change|, rank 176",0.168024,,,1
+"AdamW, pilot setting","|change|, rank 177",0.168023,,,1
+"AdamW, pilot setting","|change|, rank 178",0.168023,,,1
+"AdamW, pilot setting","|change|, rank 179",0.168022,,,1
+"AdamW, pilot setting","|change|, rank 180",0.167989,,,1
+"AdamW, pilot setting","|change|, rank 181",0.167976,,,1
+"AdamW, pilot setting","|change|, rank 182",0.167957,,,1
+"AdamW, pilot setting","|change|, rank 183",0.167942,,,1
+"AdamW, pilot setting","|change|, rank 184",0.167931,,,1
+"AdamW, pilot setting","|change|, rank 185",0.16793,,,1
+"AdamW, pilot setting","|change|, rank 186",0.16793,,,1
+"AdamW, pilot setting","|change|, rank 187",0.16793,,,1
+"AdamW, pilot setting","|change|, rank 188",0.167899,,,1
+"AdamW, pilot setting","|change|, rank 189",0.16768,,,1
+"AdamW, pilot setting","|change|, rank 190",0.167618,,,1
+"AdamW, pilot setting","|change|, rank 191",0.167616,,,1
+"AdamW, pilot setting","|change|, rank 192",0.167615,,,1
+"AdamW, pilot setting","|change|, rank 193",0.167615,,,1
+"AdamW, pilot setting","|change|, rank 194",0.167515,,,1
+"AdamW, pilot setting","|change|, rank 195",0.167515,,,1
+"AdamW, pilot setting","|change|, rank 196",0.167502,,,1
+"AdamW, pilot setting","|change|, rank 197",0.167472,,,1
+"AdamW, pilot setting","|change|, rank 198",0.16747,,,1
+"AdamW, pilot setting","|change|, rank 199",0.167469,,,1
+"AdamW, pilot setting","|change|, rank 200",0.167468,,,1
+"AdamW, pilot setting","|change|, rank 201",0.167432,,,1
+"AdamW, pilot setting","|change|, rank 202",0.167423,,,1
+"AdamW, pilot setting","|change|, rank 203",0.167421,,,1
+"AdamW, pilot setting","|change|, rank 204",0.167384,,,1
+"AdamW, pilot setting","|change|, rank 205",0.16736,,,1
+"AdamW, pilot setting","|change|, rank 206",0.16736,,,1
+"AdamW, pilot setting","|change|, rank 207",0.167358,,,1
+"AdamW, pilot setting","|change|, rank 208",0.167352,,,1
+"AdamW, pilot setting","|change|, rank 209",0.167352,,,1
+"AdamW, pilot setting","|change|, rank 210",0.167338,,,1
+"AdamW, pilot setting","|change|, rank 211",0.167333,,,1
+"AdamW, pilot setting","|change|, rank 212",0.167331,,,1
+"AdamW, pilot setting","|change|, rank 213",0.167329,,,1
+"AdamW, pilot setting","|change|, rank 214",0.167304,,,1
+"AdamW, pilot setting","|change|, rank 215",0.167282,,,1
+"AdamW, pilot setting","|change|, rank 216",0.16718,,,1
+"AdamW, pilot setting","|change|, rank 217",0.167157,,,1
+"AdamW, pilot setting","|change|, rank 218",0.167118,,,1
+"AdamW, pilot setting","|change|, rank 219",0.167103,,,1
+"AdamW, pilot setting","|change|, rank 220",0.167098,,,1
+"AdamW, pilot setting","|change|, rank 221",0.167095,,,1
+"AdamW, pilot setting","|change|, rank 222",0.166992,,,1
+"AdamW, pilot setting","|change|, rank 223",0.166991,,,1
+"AdamW, pilot setting","|change|, rank 224",0.166618,,,1
+"AdamW, pilot setting","|change|, rank 225",0.166566,,,1
+"AdamW, pilot setting","|change|, rank 226",0.166565,,,1
+"AdamW, pilot setting","|change|, rank 227",0.166559,,,1
+"AdamW, pilot setting","|change|, rank 228",0.166168,,,1
+"AdamW, pilot setting","|change|, rank 229",0.165819,,,1
+"AdamW, pilot setting","|change|, rank 230",0.165749,,,1
+"AdamW, pilot setting","|change|, rank 231",0.165653,,,1
+"AdamW, pilot setting","|change|, rank 232",0.164966,,,1
+"AdamW, pilot setting","|change|, rank 233",0.164837,,,1
+"AdamW, pilot setting","|change|, rank 234",0.164643,,,1
+"AdamW, pilot setting","|change|, rank 235",0.164615,,,1
+"AdamW, pilot setting","|change|, rank 236",0.164502,,,1
+"AdamW, pilot setting","|change|, rank 237",0.162083,,,1
+"AdamW, pilot setting","|change|, rank 238",0.153963,,,1
+"AdamW, pilot setting","|change|, rank 239",0.153661,,,1
+"AdamW, pilot setting","|change|, rank 240",0.153542,,,1
+"AdamW, pilot setting","|change|, rank 241",0.153047,,,1
+"AdamW, pilot setting","|change|, rank 242",0.151193,,,1
+"AdamW, pilot setting","|change|, rank 243",0.149341,,,1
+"AdamW, pilot setting","|change|, rank 244",0.147693,,,1
+"AdamW, pilot setting","|change|, rank 245",0.146416,,,1
+"AdamW, pilot setting","|change|, rank 246",0.145366,,,1
+"AdamW, pilot setting","|change|, rank 247",0.14376,,,1
+"AdamW, pilot setting","|change|, rank 248",0.139358,,,1
+"AdamW, pilot setting","|change|, rank 249",0.134247,,,1
+"AdamW, pilot setting","|change|, rank 250",0.133991,,,1
+"AdamW, pilot setting","|change|, rank 251",0.13324,,,1
+"AdamW, pilot setting","|change|, rank 252",0.131839,,,1
+"AdamW, pilot setting","|change|, rank 253",0.131325,,,1
+"AdamW, pilot setting","|change|, rank 254",0.130668,,,1
+"AdamW, pilot setting","|change|, rank 255",0.130551,,,1
+"AdamW, pilot setting","|change|, rank 256",0.130369,,,1
+"AdamW, pilot setting","|change|, rank 257",0.130365,,,1
+"AdamW, pilot setting","|change|, rank 258",0.130152,,,1
+"AdamW, pilot setting","|change|, rank 259",0.130041,,,1
+"AdamW, pilot setting","|change|, rank 260",0.130018,,,1
+"AdamW, pilot setting","|change|, rank 261",0.129756,,,1
+"AdamW, pilot setting","|change|, rank 262",0.129697,,,1
+"AdamW, pilot setting","|change|, rank 263",0.129695,,,1
+"AdamW, pilot setting","|change|, rank 264",0.129691,,,1
+"AdamW, pilot setting","|change|, rank 265",0.12969,,,1
+"AdamW, pilot setting","|change|, rank 266",0.129598,,,1
+"AdamW, pilot setting","|change|, rank 267",0.129576,,,1
+"AdamW, pilot setting","|change|, rank 268",0.129568,,,1
+"AdamW, pilot setting","|change|, rank 269",0.129529,,,1
+"AdamW, pilot setting","|change|, rank 270",0.129524,,,1
+"AdamW, pilot setting","|change|, rank 271",0.12945,,,1
+"AdamW, pilot setting","|change|, rank 272",0.12943,,,1
+"AdamW, pilot setting","|change|, rank 273",0.129406,,,1
+"AdamW, pilot setting","|change|, rank 274",0.129392,,,1
+"AdamW, pilot setting","|change|, rank 275",0.129313,,,1
+"AdamW, pilot setting","|change|, rank 276",0.129171,,,1
+"AdamW, pilot setting","|change|, rank 277",0.129154,,,1
+"AdamW, pilot setting","|change|, rank 278",0.129151,,,1
+"AdamW, pilot setting","|change|, rank 279",0.129145,,,1
+"AdamW, pilot setting","|change|, rank 280",0.129083,,,1
+"AdamW, pilot setting","|change|, rank 281",0.128948,,,1
+"AdamW, pilot setting","|change|, rank 282",0.128901,,,1
+"AdamW, pilot setting","|change|, rank 283",0.128862,,,1
+"AdamW, pilot setting","|change|, rank 284",0.128802,,,1
+"AdamW, pilot setting","|change|, rank 285",0.128718,,,1
+"AdamW, pilot setting","|change|, rank 286",0.1287,,,1
+"AdamW, pilot setting","|change|, rank 287",0.128652,,,1
+"AdamW, pilot setting","|change|, rank 288",0.128651,,,1
+"AdamW, pilot setting","|change|, rank 289",0.128358,,,1
+"AdamW, pilot setting","|change|, rank 290",0.128303,,,1
+"AdamW, pilot setting","|change|, rank 291",0.128247,,,1
+"AdamW, pilot setting","|change|, rank 292",0.128168,,,1
+"AdamW, pilot setting","|change|, rank 293",0.127993,,,1
+"AdamW, pilot setting","|change|, rank 294",0.127967,,,1
+"AdamW, pilot setting","|change|, rank 295",0.127732,,,1
+"AdamW, pilot setting","|change|, rank 296",0.127668,,,1
+"AdamW, pilot setting","|change|, rank 297",0.127639,,,1
+"AdamW, pilot setting","|change|, rank 298",0.127266,,,1
+"AdamW, pilot setting","|change|, rank 299",0.127112,,,1
+"AdamW, pilot setting","|change|, rank 300",0.127095,,,1
+"AdamW, pilot setting","|change|, rank 301",0.127023,,,1
+"AdamW, pilot setting","|change|, rank 302",0.12694,,,1
+"AdamW, pilot setting","|change|, rank 303",0.12688,,,1
+"AdamW, pilot setting","|change|, rank 304",0.126828,,,1
+"AdamW, pilot setting","|change|, rank 305",0.126801,,,1
+"AdamW, pilot setting","|change|, rank 306",0.126756,,,1
+"AdamW, pilot setting","|change|, rank 307",0.12675,,,1
+"AdamW, pilot setting","|change|, rank 308",0.12673,,,1
+"AdamW, pilot setting","|change|, rank 309",0.126705,,,1
+"AdamW, pilot setting","|change|, rank 310",0.126655,,,1
+"AdamW, pilot setting","|change|, rank 311",0.126572,,,1
+"AdamW, pilot setting","|change|, rank 312",0.126547,,,1
+"AdamW, pilot setting","|change|, rank 313",0.126495,,,1
+"AdamW, pilot setting","|change|, rank 314",0.126477,,,1
+"AdamW, pilot setting","|change|, rank 315",0.126397,,,1
+"AdamW, pilot setting","|change|, rank 316",0.12634,,,1
+"AdamW, pilot setting","|change|, rank 317",0.126249,,,1
+"AdamW, pilot setting","|change|, rank 318",0.126213,,,1
+"AdamW, pilot setting","|change|, rank 319",0.126199,,,1
+"AdamW, pilot setting","|change|, rank 320",0.126172,,,1
+"AdamW, pilot setting","|change|, rank 321",0.126158,,,1
+"AdamW, pilot setting","|change|, rank 322",0.126156,,,1
+"AdamW, pilot setting","|change|, rank 323",0.126071,,,1
+"AdamW, pilot setting","|change|, rank 324",0.126045,,,1
+"AdamW, pilot setting","|change|, rank 325",0.12601,,,1
+"AdamW, pilot setting","|change|, rank 326",0.125895,,,1
+"AdamW, pilot setting","|change|, rank 327",0.125881,,,1
+"AdamW, pilot setting","|change|, rank 328",0.12586,,,1
+"AdamW, pilot setting","|change|, rank 329",0.1258,,,1
+"AdamW, pilot setting","|change|, rank 330",0.125728,,,1
+"AdamW, pilot setting","|change|, rank 331",0.125697,,,1
+"AdamW, pilot setting","|change|, rank 332",0.125692,,,1
+"AdamW, pilot setting","|change|, rank 333",0.12564,,,1
+"AdamW, pilot setting","|change|, rank 334",0.125634,,,1
+"AdamW, pilot setting","|change|, rank 335",0.125618,,,1
+"AdamW, pilot setting","|change|, rank 336",0.125565,,,1
+"AdamW, pilot setting","|change|, rank 337",0.125564,,,1
+"AdamW, pilot setting","|change|, rank 338",0.125534,,,1
+"AdamW, pilot setting","|change|, rank 339",0.125501,,,1
+"AdamW, pilot setting","|change|, rank 340",0.125445,,,1
+"AdamW, pilot setting","|change|, rank 341",0.125399,,,1
+"AdamW, pilot setting","|change|, rank 342",0.125332,,,1
+"AdamW, pilot setting","|change|, rank 343",0.125294,,,1
+"AdamW, pilot setting","|change|, rank 344",0.125294,,,1
+"AdamW, pilot setting","|change|, rank 345",0.125199,,,1
+"AdamW, pilot setting","|change|, rank 346",0.125172,,,1
+"AdamW, pilot setting","|change|, rank 347",0.125125,,,1
+"AdamW, pilot setting","|change|, rank 348",0.12507,,,1
+"AdamW, pilot setting","|change|, rank 349",0.125008,,,1
+"AdamW, pilot setting","|change|, rank 350",0.124987,,,1
+"AdamW, pilot setting","|change|, rank 351",0.124956,,,1
+"AdamW, pilot setting","|change|, rank 352",0.124918,,,1
+"AdamW, pilot setting","|change|, rank 353",0.124785,,,1
+"AdamW, pilot setting","|change|, rank 354",0.124656,,,1
+"AdamW, pilot setting","|change|, rank 355",0.124634,,,1
+"AdamW, pilot setting","|change|, rank 356",0.124452,,,1
+"AdamW, pilot setting","|change|, rank 357",0.12426,,,1
+"AdamW, pilot setting","|change|, rank 358",0.124062,,,1
+"AdamW, pilot setting","|change|, rank 359",0.124055,,,1
+"AdamW, pilot setting","|change|, rank 360",0.124024,,,1
+"AdamW, pilot setting","|change|, rank 361",0.123964,,,1
+"AdamW, pilot setting","|change|, rank 362",0.123958,,,1
+"AdamW, pilot setting","|change|, rank 363",0.123917,,,1
+"AdamW, pilot setting","|change|, rank 364",0.123858,,,1
+"AdamW, pilot setting","|change|, rank 365",0.123797,,,1
+"AdamW, pilot setting","|change|, rank 366",0.123695,,,1
+"AdamW, pilot setting","|change|, rank 367",0.123645,,,1
+"AdamW, pilot setting","|change|, rank 368",0.123595,,,1
+"AdamW, pilot setting","|change|, rank 369",0.12359,,,1
+"AdamW, pilot setting","|change|, rank 370",0.123527,,,1
+"AdamW, pilot setting","|change|, rank 371",0.123521,,,1
+"AdamW, pilot setting","|change|, rank 372",0.123494,,,1
+"AdamW, pilot setting","|change|, rank 373",0.123408,,,1
+"AdamW, pilot setting","|change|, rank 374",0.123201,,,1
+"AdamW, pilot setting","|change|, rank 375",0.1231,,,1
+"AdamW, pilot setting","|change|, rank 376",0.123093,,,1
+"AdamW, pilot setting","|change|, rank 377",0.122862,,,1
+"AdamW, pilot setting","|change|, rank 378",0.122854,,,1
+"AdamW, pilot setting","|change|, rank 379",0.122623,,,1
+"AdamW, pilot setting","|change|, rank 380",0.122585,,,1
+"AdamW, pilot setting","|change|, rank 381",0.12252,,,1
+"AdamW, pilot setting","|change|, rank 382",0.122493,,,1
+"AdamW, pilot setting","|change|, rank 383",0.12229,,,1
+"AdamW, pilot setting","|change|, rank 384",0.12227,,,1
+"AdamW, pilot setting","|change|, rank 385",0.122042,,,1
+"AdamW, pilot setting","|change|, rank 386",0.121728,,,1
+"AdamW, pilot setting","|change|, rank 387",0.121428,,,1
+"AdamW, pilot setting","|change|, rank 388",0.121377,,,1
+"AdamW, pilot setting","|change|, rank 389",0.120915,,,1
+"AdamW, pilot setting","|change|, rank 390",0.120654,,,1
+"AdamW, pilot setting","|change|, rank 391",0.120491,,,1
+"AdamW, pilot setting","|change|, rank 392",0.120483,,,1
+"AdamW, pilot setting","|change|, rank 393",0.120342,,,1
+"AdamW, pilot setting","|change|, rank 394",0.120338,,,1
+"AdamW, pilot setting","|change|, rank 395",0.120262,,,1
+"AdamW, pilot setting","|change|, rank 396",0.120232,,,1
+"AdamW, pilot setting","|change|, rank 397",0.120112,,,1
+"AdamW, pilot setting","|change|, rank 398",0.119729,,,1
+"AdamW, pilot setting","|change|, rank 399",0.119672,,,1
+"AdamW, pilot setting","|change|, rank 400",0.11962,,,1
+"AdamW, pilot setting","|change|, rank 401",0.119573,,,1
+"AdamW, pilot setting","|change|, rank 402",0.119547,,,1
+"AdamW, pilot setting","|change|, rank 403",0.11934,,,1
+"AdamW, pilot setting","|change|, rank 404",0.119201,,,1
+"AdamW, pilot setting","|change|, rank 405",0.119186,,,1
+"AdamW, pilot setting","|change|, rank 406",0.118958,,,1
+"AdamW, pilot setting","|change|, rank 407",0.118953,,,1
+"AdamW, pilot setting","|change|, rank 408",0.118779,,,1
+"AdamW, pilot setting","|change|, rank 409",0.118738,,,1
+"AdamW, pilot setting","|change|, rank 410",0.118691,,,1
+"AdamW, pilot setting","|change|, rank 411",0.118602,,,1
+"AdamW, pilot setting","|change|, rank 412",0.118584,,,1
+"AdamW, pilot setting","|change|, rank 413",0.118569,,,1
+"AdamW, pilot setting","|change|, rank 414",0.118481,,,1
+"AdamW, pilot setting","|change|, rank 415",0.118422,,,1
+"AdamW, pilot setting","|change|, rank 416",0.118394,,,1
+"AdamW, pilot setting","|change|, rank 417",0.118386,,,1
+"AdamW, pilot setting","|change|, rank 418",0.118372,,,1
+"AdamW, pilot setting","|change|, rank 419",0.118355,,,1
+"AdamW, pilot setting","|change|, rank 420",0.118199,,,1
+"AdamW, pilot setting","|change|, rank 421",0.118192,,,1
+"AdamW, pilot setting","|change|, rank 422",0.118152,,,1
+"AdamW, pilot setting","|change|, rank 423",0.118085,,,1
+"AdamW, pilot setting","|change|, rank 424",0.118057,,,1
+"AdamW, pilot setting","|change|, rank 425",0.117887,,,1
+"AdamW, pilot setting","|change|, rank 426",0.117786,,,1
+"AdamW, pilot setting","|change|, rank 427",0.117774,,,1
+"AdamW, pilot setting","|change|, rank 428",0.117733,,,1
+"AdamW, pilot setting","|change|, rank 429",0.117616,,,1
+"AdamW, pilot setting","|change|, rank 430",0.117576,,,1
+"AdamW, pilot setting","|change|, rank 431",0.117462,,,1
+"AdamW, pilot setting","|change|, rank 432",0.117304,,,1
+"AdamW, pilot setting","|change|, rank 433",0.117299,,,1
+"AdamW, pilot setting","|change|, rank 434",0.117109,,,1
+"AdamW, pilot setting","|change|, rank 435",0.117087,,,1
+"AdamW, pilot setting","|change|, rank 436",0.117076,,,1
+"AdamW, pilot setting","|change|, rank 437",0.116952,,,1
+"AdamW, pilot setting","|change|, rank 438",0.116949,,,1
+"AdamW, pilot setting","|change|, rank 439",0.116908,,,1
+"AdamW, pilot setting","|change|, rank 440",0.116818,,,1
+"AdamW, pilot setting","|change|, rank 441",0.116735,,,1
+"AdamW, pilot setting","|change|, rank 442",0.116524,,,1
+"AdamW, pilot setting","|change|, rank 443",0.116485,,,1
+"AdamW, pilot setting","|change|, rank 444",0.116369,,,1
+"AdamW, pilot setting","|change|, rank 445",0.116257,,,1
+"AdamW, pilot setting","|change|, rank 446",0.116196,,,1
+"AdamW, pilot setting","|change|, rank 447",0.116183,,,1
+"AdamW, pilot setting","|change|, rank 448",0.116138,,,1
+"AdamW, pilot setting","|change|, rank 449",0.11603,,,1
+"AdamW, pilot setting","|change|, rank 450",0.115924,,,1
+"AdamW, pilot setting","|change|, rank 451",0.115861,,,1
+"AdamW, pilot setting","|change|, rank 452",0.115261,,,1
+"AdamW, pilot setting","|change|, rank 453",0.115003,,,1
+"AdamW, pilot setting","|change|, rank 454",0.114883,,,1
+"AdamW, pilot setting","|change|, rank 455",0.11487,,,1
+"AdamW, pilot setting","|change|, rank 456",0.11478,,,1
+"AdamW, pilot setting","|change|, rank 457",0.114745,,,1
+"AdamW, pilot setting","|change|, rank 458",0.114719,,,1
+"AdamW, pilot setting","|change|, rank 459",0.114692,,,1
+"AdamW, pilot setting","|change|, rank 460",0.114645,,,1
+"AdamW, pilot setting","|change|, rank 461",0.114592,,,1
+"AdamW, pilot setting","|change|, rank 462",0.114491,,,1
+"AdamW, pilot setting","|change|, rank 463",0.11446,,,1
+"AdamW, pilot setting","|change|, rank 464",0.114339,,,1
+"AdamW, pilot setting","|change|, rank 465",0.114175,,,1
+"AdamW, pilot setting","|change|, rank 466",0.114033,,,1
+"AdamW, pilot setting","|change|, rank 467",0.113977,,,1
+"AdamW, pilot setting","|change|, rank 468",0.113959,,,1
+"AdamW, pilot setting","|change|, rank 469",0.11354,,,1
+"AdamW, pilot setting","|change|, rank 470",0.113445,,,1
+"AdamW, pilot setting","|change|, rank 471",0.11336,,,1
+"AdamW, pilot setting","|change|, rank 472",0.113275,,,1
+"AdamW, pilot setting","|change|, rank 473",0.113193,,,1
+"AdamW, pilot setting","|change|, rank 474",0.112948,,,1
+"AdamW, pilot setting","|change|, rank 475",0.112842,,,1
+"AdamW, pilot setting","|change|, rank 476",0.112343,,,1
+"AdamW, pilot setting","|change|, rank 477",0.112001,,,1
+"AdamW, pilot setting","|change|, rank 478",0.111992,,,1
+"AdamW, pilot setting","|change|, rank 479",0.111819,,,1
+"AdamW, pilot setting","|change|, rank 480",0.111647,,,1
+"AdamW, pilot setting","|change|, rank 481",0.111299,,,1
+"AdamW, pilot setting","|change|, rank 482",0.111083,,,1
+"AdamW, pilot setting","|change|, rank 483",0.11079,,,1
+"AdamW, pilot setting","|change|, rank 484",0.109904,,,1
+"AdamW, pilot setting","|change|, rank 485",0.109902,,,1
+"AdamW, pilot setting","|change|, rank 486",0.109901,,,1
+"AdamW, pilot setting","|change|, rank 487",0.109823,,,1
+"AdamW, pilot setting","|change|, rank 488",0.109819,,,1
+"AdamW, pilot setting","|change|, rank 489",0.109819,,,1
+"AdamW, pilot setting","|change|, rank 490",0.109819,,,1
+"AdamW, pilot setting","|change|, rank 491",0.109653,,,1
+"AdamW, pilot setting","|change|, rank 492",0.109653,,,1
+"AdamW, pilot setting","|change|, rank 493",0.10965,,,1
+"AdamW, pilot setting","|change|, rank 494",0.10957,,,1
+"AdamW, pilot setting","|change|, rank 495",0.10957,,,1
+"AdamW, pilot setting","|change|, rank 496",0.109569,,,1
+"AdamW, pilot setting","|change|, rank 497",0.109469,,,1
+"AdamW, pilot setting","|change|, rank 498",0.109469,,,1
+"AdamW, pilot setting","|change|, rank 499",0.109375,,,1
+"AdamW, pilot setting","|change|, rank 500",0.109375,,,1
+"AdamW, pilot setting","|change|, rank 501",0.109374,,,1
+"AdamW, pilot setting","|change|, rank 502",0.109374,,,1
+"AdamW, pilot setting","|change|, rank 503",0.109331,,,1
+"AdamW, pilot setting","|change|, rank 504",0.109331,,,1
+"AdamW, pilot setting","|change|, rank 505",0.109329,,,1
+"AdamW, pilot setting","|change|, rank 506",0.109292,,,1
+"AdamW, pilot setting","|change|, rank 507",0.109292,,,1
+"AdamW, pilot setting","|change|, rank 508",0.109292,,,1
+"AdamW, pilot setting","|change|, rank 509",0.109291,,,1
+"AdamW, pilot setting","|change|, rank 510",0.109287,,,1
+"AdamW, pilot setting","|change|, rank 511",0.109286,,,1
+"AdamW, pilot setting","|change|, rank 512",0.109282,,,1
+"AdamW, pilot setting","|change|, rank 513",0.109248,,,1
+"AdamW, pilot setting","|change|, rank 514",0.109248,,,1
+"AdamW, pilot setting","|change|, rank 515",0.109247,,,1
+"AdamW, pilot setting","|change|, rank 516",0.109236,,,1
+"AdamW, pilot setting","|change|, rank 517",0.109236,,,1
+"AdamW, pilot setting","|change|, rank 518",0.109235,,,1
+"AdamW, pilot setting","|change|, rank 519",0.109224,,,1
+"AdamW, pilot setting","|change|, rank 520",0.109224,,,1
+"AdamW, pilot setting","|change|, rank 521",0.109223,,,1
+"AdamW, pilot setting","|change|, rank 522",0.109211,,,1
+"AdamW, pilot setting","|change|, rank 523",0.109209,,,1
+"AdamW, pilot setting","|change|, rank 524",0.109207,,,1
+"AdamW, pilot setting","|change|, rank 525",0.109204,,,1
+"AdamW, pilot setting","|change|, rank 526",0.109204,,,1
+"AdamW, pilot setting","|change|, rank 527",0.109202,,,1
+"AdamW, pilot setting","|change|, rank 528",0.109197,,,1
+"AdamW, pilot setting","|change|, rank 529",0.109153,,,1
+"AdamW, pilot setting","|change|, rank 530",0.109153,,,1
+"AdamW, pilot setting","|change|, rank 531",0.109153,,,1
+"AdamW, pilot setting","|change|, rank 532",0.109145,,,1
+"AdamW, pilot setting","|change|, rank 533",0.109142,,,1
+"AdamW, pilot setting","|change|, rank 534",0.109141,,,1
+"AdamW, pilot setting","|change|, rank 535",0.109141,,,1
+"AdamW, pilot setting","|change|, rank 536",0.10914,,,1
+"AdamW, pilot setting","|change|, rank 537",0.109127,,,1
+"AdamW, pilot setting","|change|, rank 538",0.109126,,,1
+"AdamW, pilot setting","|change|, rank 539",0.109126,,,1
+"AdamW, pilot setting","|change|, rank 540",0.109126,,,1
+"AdamW, pilot setting","|change|, rank 541",0.109126,,,1
+"AdamW, pilot setting","|change|, rank 542",0.109124,,,1
+"AdamW, pilot setting","|change|, rank 543",0.109071,,,1
+"AdamW, pilot setting","|change|, rank 544",0.109043,,,1
+"AdamW, pilot setting","|change|, rank 545",0.109043,,,1
+"AdamW, pilot setting","|change|, rank 546",0.109043,,,1
+"AdamW, pilot setting","|change|, rank 547",0.10899,,,1
+"AdamW, pilot setting","|change|, rank 548",0.10899,,,1
+"AdamW, pilot setting","|change|, rank 549",0.108989,,,1
+"AdamW, pilot setting","|change|, rank 550",0.108967,,,1
+"AdamW, pilot setting","|change|, rank 551",0.10894,,,1
+"AdamW, pilot setting","|change|, rank 552",0.108908,,,1
+"AdamW, pilot setting","|change|, rank 553",0.108908,,,1
+"AdamW, pilot setting","|change|, rank 554",0.108908,,,1
+"AdamW, pilot setting","|change|, rank 555",0.108906,,,1
+"AdamW, pilot setting","|change|, rank 556",0.108906,,,1
+"AdamW, pilot setting","|change|, rank 557",0.108905,,,1
+"AdamW, pilot setting","|change|, rank 558",0.108904,,,1
+"AdamW, pilot setting","|change|, rank 559",0.108904,,,1
+"AdamW, pilot setting","|change|, rank 560",0.108903,,,1
+"AdamW, pilot setting","|change|, rank 561",0.108861,,,1
+"AdamW, pilot setting","|change|, rank 562",0.108824,,,1
+"AdamW, pilot setting","|change|, rank 563",0.108823,,,1
+"AdamW, pilot setting","|change|, rank 564",0.108823,,,1
+"AdamW, pilot setting","|change|, rank 565",0.108822,,,1
+"AdamW, pilot setting","|change|, rank 566",0.108816,,,1
+"AdamW, pilot setting","|change|, rank 567",0.108785,,,1
+"AdamW, pilot setting","|change|, rank 568",0.108761,,,1
+"AdamW, pilot setting","|change|, rank 569",0.108733,,,1
+"AdamW, pilot setting","|change|, rank 570",0.10873,,,1
+"AdamW, pilot setting","|change|, rank 571",0.108718,,,1
+"AdamW, pilot setting","|change|, rank 572",0.108718,,,1
+"AdamW, pilot setting","|change|, rank 573",0.108717,,,1
+"AdamW, pilot setting","|change|, rank 574",0.108698,,,1
+"AdamW, pilot setting","|change|, rank 575",0.108694,,,1
+"AdamW, pilot setting","|change|, rank 576",0.108666,,,1
+"AdamW, pilot setting","|change|, rank 577",0.108649,,,1
+"AdamW, pilot setting","|change|, rank 578",0.108636,,,1
+"AdamW, pilot setting","|change|, rank 579",0.108636,,,1
+"AdamW, pilot setting","|change|, rank 580",0.108636,,,1
+"AdamW, pilot setting","|change|, rank 581",0.108618,,,1
+"AdamW, pilot setting","|change|, rank 582",0.108616,,,1
+"AdamW, pilot setting","|change|, rank 583",0.108605,,,1
+"AdamW, pilot setting","|change|, rank 584",0.108604,,,1
+"AdamW, pilot setting","|change|, rank 585",0.108532,,,1
+"AdamW, pilot setting","|change|, rank 586",0.108509,,,1
+"AdamW, pilot setting","|change|, rank 587",0.108453,,,1
+"AdamW, pilot setting","|change|, rank 588",0.108442,,,1
+"AdamW, pilot setting","|change|, rank 589",0.108383,,,1
+"AdamW, pilot setting","|change|, rank 590",0.108377,,,1
+"AdamW, pilot setting","|change|, rank 591",0.108372,,,1
+"AdamW, pilot setting","|change|, rank 592",0.108351,,,1
+"AdamW, pilot setting","|change|, rank 593",0.108311,,,1
+"AdamW, pilot setting","|change|, rank 594",0.108255,,,1
+"AdamW, pilot setting","|change|, rank 595",0.108173,,,1
+"AdamW, pilot setting","|change|, rank 596",0.108042,,,1
+"AdamW, pilot setting","|change|, rank 597",0.107831,,,1
+"AdamW, pilot setting","|change|, rank 598",0.107782,,,1
+"AdamW, pilot setting","|change|, rank 599",0.107678,,,1
+"AdamW, pilot setting","|change|, rank 600",0.107568,,,1
+"AdamW, pilot setting","|change|, rank 601",0.107519,,,1
+"AdamW, pilot setting","|change|, rank 602",0.107426,,,1
+"AdamW, pilot setting","|change|, rank 603",0.107387,,,1
+"AdamW, pilot setting","|change|, rank 604",0.107291,,,1
+"AdamW, pilot setting","|change|, rank 605",0.107226,,,1
+"AdamW, pilot setting","|change|, rank 606",0.107177,,,1
+"AdamW, pilot setting","|change|, rank 607",0.107085,,,1
+"AdamW, pilot setting","|change|, rank 608",0.10707,,,1
+"AdamW, pilot setting","|change|, rank 609",0.107055,,,1
+"AdamW, pilot setting","|change|, rank 610",0.106962,,,1
+"AdamW, pilot setting","|change|, rank 611",0.106856,,,1
+"AdamW, pilot setting","|change|, rank 612",0.106814,,,1
+"AdamW, pilot setting","|change|, rank 613",0.106813,,,1
+"AdamW, pilot setting","|change|, rank 614",0.106788,,,1
+"AdamW, pilot setting","|change|, rank 615",0.106758,,,1
+"AdamW, pilot setting","|change|, rank 616",0.106687,,,1
+"AdamW, pilot setting","|change|, rank 617",0.106639,,,1
+"AdamW, pilot setting","|change|, rank 618",0.106504,,,1
+"AdamW, pilot setting","|change|, rank 619",0.106499,,,1
+"AdamW, pilot setting","|change|, rank 620",0.106345,,,1
+"AdamW, pilot setting","|change|, rank 621",0.106236,,,1
+"AdamW, pilot setting","|change|, rank 622",0.106233,,,1
+"AdamW, pilot setting","|change|, rank 623",0.106097,,,1
+"AdamW, pilot setting","|change|, rank 624",0.106083,,,1
+"AdamW, pilot setting","|change|, rank 625",0.10604,,,1
+"AdamW, pilot setting","|change|, rank 626",0.106037,,,1
+"AdamW, pilot setting","|change|, rank 627",0.106008,,,1
+"AdamW, pilot setting","|change|, rank 628",0.105886,,,1
+"AdamW, pilot setting","|change|, rank 629",0.105851,,,1
+"AdamW, pilot setting","|change|, rank 630",0.105795,,,1
+"AdamW, pilot setting","|change|, rank 631",0.105759,,,1
+"AdamW, pilot setting","|change|, rank 632",0.105642,,,1
+"AdamW, pilot setting","|change|, rank 633",0.1055,,,1
+"AdamW, pilot setting","|change|, rank 634",0.105326,,,1
+"AdamW, pilot setting","|change|, rank 635",0.105098,,,1
+"AdamW, pilot setting","|change|, rank 636",0.104873,,,1
+"AdamW, pilot setting","|change|, rank 637",0.104789,,,1
+"AdamW, pilot setting","|change|, rank 638",0.104724,,,1
+"AdamW, pilot setting","|change|, rank 639",0.10469,,,1
+"AdamW, pilot setting","|change|, rank 640",0.10466,,,1
+"AdamW, pilot setting","|change|, rank 641",0.104642,,,1
+"AdamW, pilot setting","|change|, rank 642",0.104625,,,1
+"AdamW, pilot setting","|change|, rank 643",0.104618,,,1
+"AdamW, pilot setting","|change|, rank 644",0.104585,,,1
+"AdamW, pilot setting","|change|, rank 645",0.104504,,,1
+"AdamW, pilot setting","|change|, rank 646",0.104496,,,1
+"AdamW, pilot setting","|change|, rank 647",0.104458,,,1
+"AdamW, pilot setting","|change|, rank 648",0.104396,,,1
+"AdamW, pilot setting","|change|, rank 649",0.104327,,,1
+"AdamW, pilot setting","|change|, rank 650",0.104223,,,1
+"AdamW, pilot setting","|change|, rank 651",0.104199,,,1
+"AdamW, pilot setting","|change|, rank 652",0.104174,,,1
+"AdamW, pilot setting","|change|, rank 653",0.104092,,,1
+"AdamW, pilot setting","|change|, rank 654",0.10383,,,1
+"AdamW, pilot setting","|change|, rank 655",0.103795,,,1
+"AdamW, pilot setting","|change|, rank 656",0.10353,,,1
+"AdamW, pilot setting","|change|, rank 657",0.103529,,,1
+"AdamW, pilot setting","|change|, rank 658",0.103527,,,1
+"AdamW, pilot setting","|change|, rank 659",0.103524,,,1
+"AdamW, pilot setting","|change|, rank 660",0.103166,,,1
+"AdamW, pilot setting","|change|, rank 661",0.102955,,,1
+"AdamW, pilot setting","|change|, rank 662",0.102064,,,1
+"AdamW, pilot setting","|change|, rank 663",0.101521,,,1
+"AdamW, pilot setting","|change|, rank 664",0.100744,,,1
+"AdamW, pilot setting","|change|, rank 665",0.100647,,,1
+"AdamW, pilot setting","|change|, rank 666",0.100325,,,1
+"AdamW, pilot setting","|change|, rank 667",0.099664,,,1
+"AdamW, pilot setting","|change|, rank 668",0.0992589,,,1
+"AdamW, pilot setting","|change|, rank 669",0.0992298,,,1
+"AdamW, pilot setting","|change|, rank 670",0.0991549,,,1
+"AdamW, pilot setting","|change|, rank 671",0.0989046,,,1
+"AdamW, pilot setting","|change|, rank 672",0.0987155,,,1
+"AdamW, pilot setting","|change|, rank 673",0.098455,,,1
+"AdamW, pilot setting","|change|, rank 674",0.0970416,,,1
+"AdamW, pilot setting","|change|, rank 675",0.095889,,,1
+"AdamW, pilot setting","|change|, rank 676",0.0958722,,,1
+"AdamW, pilot setting","|change|, rank 677",0.0909979,,,1
+"AdamW, pilot setting","|change|, rank 678",0.0889141,,,1
+"AdamW, pilot setting","|change|, rank 679",0.0887186,,,1
+"AdamW, pilot setting","|change|, rank 680",0.0885187,,,1
+"AdamW, pilot setting","|change|, rank 681",0.0877316,,,1
+"AdamW, pilot setting","|change|, rank 682",0.0868222,,,1
+"AdamW, pilot setting","|change|, rank 683",0.0860422,,,1
+"AdamW, pilot setting","|change|, rank 684",0.0806562,,,1
+"AdamW, pilot setting","|change|, rank 685",0.0790313,,,1
+"AdamW, pilot setting","|change|, rank 686",0.0786568,,,1
+"AdamW, pilot setting","|change|, rank 687",0.078154,,,1
+"AdamW, pilot setting","|change|, rank 688",0.0574826,,,1
+"AdamW, pilot setting","|change|, rank 689",0.0550687,,,1
+"AdamW, pilot setting","|change|, rank 690",0.0532451,,,1
+"AdamW, pilot setting","|change|, rank 691",0.0531229,,,1
+"AdamW, pilot setting","|change|, rank 692",0.0493052,,,1
+"AdamW, pilot setting","|change|, rank 693",0.0477044,,,1
+"AdamW, pilot setting","|change|, rank 694",0.0458262,,,1
+"AdamW, pilot setting","|change|, rank 695",0.0451997,,,1
+"AdamW, pilot setting","|change|, rank 696",0.0449742,,,1
+"AdamW, pilot setting","|change|, rank 697",0.0433285,,,1
+"AdamW, pilot setting","|change|, rank 698",0.0409522,,,1
+"AdamW, pilot setting","|change|, rank 699",0.0398063,,,1
+"AdamW, pilot setting","|change|, rank 700",0.0391091,,,1
+"AdamW, pilot setting","|change|, rank 701",0.0381341,,,1
+"AdamW, pilot setting","|change|, rank 702",0.0378258,,,1
+"AdamW, pilot setting","|change|, rank 703",0.0376453,,,1
+"AdamW, pilot setting","|change|, rank 704",0.0376396,,,1
+"AdamW, pilot setting","|change|, rank 705",0.0359867,,,1
+"AdamW, pilot setting","|change|, rank 706",0.0357373,,,1
+"AdamW, pilot setting","|change|, rank 707",0.0354296,,,1
+"AdamW, pilot setting","|change|, rank 708",0.0344645,,,1
+"AdamW, pilot setting","|change|, rank 709",0.0344178,,,1
+"AdamW, pilot setting","|change|, rank 710",0.0342611,,,1
+"AdamW, pilot setting","|change|, rank 711",0.0341285,,,1
+"AdamW, pilot setting","|change|, rank 712",0.0340747,,,1
+"AdamW, pilot setting","|change|, rank 713",0.034059,,,1
+"AdamW, pilot setting","|change|, rank 714",0.0339198,,,1
+"AdamW, pilot setting","|change|, rank 715",0.0338023,,,1
+"AdamW, pilot setting","|change|, rank 716",0.0322691,,,1
+"AdamW, pilot setting","|change|, rank 717",0.0320852,,,1
+"AdamW, pilot setting","|change|, rank 718",0.031314,,,1
+"AdamW, pilot setting","|change|, rank 719",0.0307376,,,1
+"AdamW, pilot setting","|change|, rank 720",0.0305741,,,1
+"AdamW, pilot setting","|change|, rank 721",0.0304989,,,1
+"AdamW, pilot setting","|change|, rank 722",0.0302888,,,1
+"AdamW, pilot setting","|change|, rank 723",0.0302866,,,1
+"AdamW, pilot setting","|change|, rank 724",0.0302449,,,1
+"AdamW, pilot setting","|change|, rank 725",0.029706,,,1
+"AdamW, pilot setting","|change|, rank 726",0.0296811,,,1
+"AdamW, pilot setting","|change|, rank 727",0.0295387,,,1
+"AdamW, pilot setting","|change|, rank 728",0.029166,,,1
+"AdamW, pilot setting","|change|, rank 729",0.0283507,,,1
+"AdamW, pilot setting","|change|, rank 730",0.0279195,,,1
+"AdamW, pilot setting","|change|, rank 731",0.0259217,,,1
+"AdamW, pilot setting","|change|, rank 732",0.0248537,,,1
+"AdamW, pilot setting","|change|, rank 733",0.0247839,,,1
+"AdamW, pilot setting","|change|, rank 734",0.0245168,,,1
+"AdamW, pilot setting","|change|, rank 735",0.0244303,,,1
+"AdamW, pilot setting","|change|, rank 736",0.0243956,,,1
+"AdamW, pilot setting","|change|, rank 737",0.0242847,,,1
+"AdamW, pilot setting","|change|, rank 738",0.02365,,,1
+"AdamW, pilot setting","|change|, rank 739",0.0229772,,,1
+"AdamW, pilot setting","|change|, rank 740",0.0221891,,,1
+"AdamW, pilot setting","|change|, rank 741",0.02163,,,1
+"AdamW, pilot setting","|change|, rank 742",0.0212674,,,1
+"AdamW, pilot setting","|change|, rank 743",0.0210834,,,1
+"AdamW, pilot setting","|change|, rank 744",0.0210739,,,1
+"AdamW, pilot setting","|change|, rank 745",0.0210377,,,1
+"AdamW, pilot setting","|change|, rank 746",0.0209186,,,1
+"AdamW, pilot setting","|change|, rank 747",0.0208768,,,1
+"AdamW, pilot setting","|change|, rank 748",0.0207679,,,1
+"AdamW, pilot setting","|change|, rank 749",0.0204388,,,1
+"AdamW, pilot setting","|change|, rank 750",0.0200108,,,1
+"AdamW, pilot setting","|change|, rank 751",0.0199029,,,1
+"AdamW, pilot setting","|change|, rank 752",0.0198696,,,1
+"AdamW, pilot setting","|change|, rank 753",0.0197123,,,1
+"AdamW, pilot setting","|change|, rank 754",0.0197046,,,1
+"AdamW, pilot setting","|change|, rank 755",0.0196279,,,1
+"AdamW, pilot setting","|change|, rank 756",0.0192423,,,1
+"AdamW, pilot setting","|change|, rank 757",0.0187609,,,1
+"AdamW, pilot setting","|change|, rank 758",0.0187196,,,1
+"AdamW, pilot setting","|change|, rank 759",0.0187086,,,1
+"AdamW, pilot setting","|change|, rank 760",0.0186539,,,1
+"AdamW, pilot setting","|change|, rank 761",0.0180849,,,1
+"AdamW, pilot setting","|change|, rank 762",0.0173029,,,1
+"AdamW, pilot setting","|change|, rank 763",0.017218,,,1
+"AdamW, pilot setting","|change|, rank 764",0.0171998,,,1
+"AdamW, pilot setting","|change|, rank 765",0.0164863,,,1
+"AdamW, pilot setting","|change|, rank 766",0.0152224,,,1
+"AdamW, pilot setting","|change|, rank 767",0.0120261,,,1
+"AdamW, pilot setting","|change|, rank 768",0.0118252,,,1
+"AdamW, pilot setting","|change|, rank 769",0.0104878,,,1
+"AdamW, pilot setting","|change|, rank 770",0.00973773,,,1
+"AdamW, pilot setting","|change|, rank 771",0.00826812,,,1
+"AdamW, pilot setting","|change|, rank 772",0.00757062,,,1
+"AdamW, pilot setting","|change|, rank 773",0.0075196,,,1
+"AdamW, pilot setting","|change|, rank 774",0.006814,,,1
+"AdamW, pilot setting","|change|, rank 775",0.00641406,,,1
+"AdamW, pilot setting","|change|, rank 776",0.00621247,,,1
+"AdamW, pilot setting","|change|, rank 777",0.00591397,,,1
+"AdamW, pilot setting","|change|, rank 778",0.00576615,,,1
+"AdamW, pilot setting","|change|, rank 779",0.00573027,,,1
+"AdamW, pilot setting","|change|, rank 780",0.0056392,,,1
+"AdamW, pilot setting","|change|, rank 781",0.00559497,,,1
+"AdamW, pilot setting","|change|, rank 782",0.00549376,,,1
+"AdamW, pilot setting","|change|, rank 783",0.00526869,,,1
+"AdamW, pilot setting","|change|, rank 784",0.00507474,,,1
+"AdamW, pilot setting","|change|, rank 785",0.00502336,,,1
+"AdamW, pilot setting","|change|, rank 786",0.00490344,,,1
+"AdamW, pilot setting","|change|, rank 787",0.00488508,,,1
+"AdamW, pilot setting","|change|, rank 788",0.0043993,,,1
+"AdamW, pilot setting","|change|, rank 789",0.00439537,,,1
+"AdamW, pilot setting","|change|, rank 790",0.00439155,,,1
+"AdamW, pilot setting","|change|, rank 791",0.00433314,,,1
+"AdamW, pilot setting","|change|, rank 792",0.0043329,,,1
+"AdamW, pilot setting","|change|, rank 793",0.00433278,,,1
+"AdamW, pilot setting","|change|, rank 794",0.00429463,,,1
+"AdamW, pilot setting","|change|, rank 795",0.00429463,,,1
+"AdamW, pilot setting","|change|, rank 796",0.00428236,,,1
+"AdamW, pilot setting","|change|, rank 797",0.0042361,,,1
+"AdamW, pilot setting","|change|, rank 798",0.0041362,,,1
+"AdamW, pilot setting","|change|, rank 799",0.00411105,,,1
+"AdamW, pilot setting","|change|, rank 800",0.00404632,,,1
+"AdamW, pilot setting","|change|, rank 801",0.00399947,,,1
+"AdamW, pilot setting","|change|, rank 802",0.00378406,,,1
+"AdamW, pilot setting","|change|, rank 803",0.00375932,,,1
+"AdamW, pilot setting","|change|, rank 804",0.00375509,,,1
+"AdamW, pilot setting","|change|, rank 805",0.00347304,,,1
+"AdamW, pilot setting","|change|, rank 806",0.00347185,,,1
+"AdamW, pilot setting","|change|, rank 807",0.00347066,,,1
+"AdamW, pilot setting","|change|, rank 808",0.00347024,,,1
+"AdamW, pilot setting","|change|, rank 809",0.00346512,,,1
+"AdamW, pilot setting","|change|, rank 810",0.00346422,,,1
+"AdamW, pilot setting","|change|, rank 811",0.003438,,,1
+"AdamW, pilot setting","|change|, rank 812",0.00343788,,,1
+"AdamW, pilot setting","|change|, rank 813",0.00343782,,,1
+"AdamW, pilot setting","|change|, rank 814",0.00342816,,,1
+"AdamW, pilot setting","|change|, rank 815",0.0034253,,,1
+"AdamW, pilot setting","|change|, rank 816",0.00342524,,,1
+"AdamW, pilot setting","|change|, rank 817",0.00342512,,,1
+"AdamW, pilot setting","|change|, rank 818",0.00342512,,,1
+"AdamW, pilot setting","|change|, rank 819",0.00342506,,,1
+"AdamW, pilot setting","|change|, rank 820",0.00341809,,,1
+"AdamW, pilot setting","|change|, rank 821",0.00340754,,,1
+"AdamW, pilot setting","|change|, rank 822",0.00339313,,,1
+"AdamW, pilot setting","|change|, rank 823",0.00338674,,,1
+"AdamW, pilot setting","|change|, rank 824",0.00338638,,,1
+"AdamW, pilot setting","|change|, rank 825",0.00337183,,,1
+"AdamW, pilot setting","|change|, rank 826",0.00337178,,,1
+"AdamW, pilot setting","|change|, rank 827",0.00336343,,,1
+"AdamW, pilot setting","|change|, rank 828",0.00336194,,,1
+"AdamW, pilot setting","|change|, rank 829",0.0033378,,,1
+"AdamW, pilot setting","|change|, rank 830",0.00333196,,,1
+"AdamW, pilot setting","|change|, rank 831",0.00332671,,,1
+"AdamW, pilot setting","|change|, rank 832",0.00327069,,,1
+"AdamW, pilot setting","|change|, rank 833",0.00327033,,,1
+"AdamW, pilot setting","|change|, rank 834",0.00322175,,,1
+"AdamW, pilot setting","|change|, rank 835",0.00321829,,,1
+"AdamW, pilot setting","|change|, rank 836",0.00319976,,,1
+"AdamW, pilot setting","|change|, rank 837",0.00319338,,,1
+"AdamW, pilot setting","|change|, rank 838",0.00318152,,,1
+"AdamW, pilot setting","|change|, rank 839",0.0031563,,,1
+"AdamW, pilot setting","|change|, rank 840",0.00315291,,,1
+"AdamW, pilot setting","|change|, rank 841",0.0031386,,,1
+"AdamW, pilot setting","|change|, rank 842",0.00313348,,,1
+"AdamW, pilot setting","|change|, rank 843",0.00312972,,,1
+"AdamW, pilot setting","|change|, rank 844",0.00311172,,,1
+"AdamW, pilot setting","|change|, rank 845",0.00310898,,,1
+"AdamW, pilot setting","|change|, rank 846",0.00310633,,,1
+"AdamW, pilot setting","|change|, rank 847",0.0031051,,,1
+"AdamW, pilot setting","|change|, rank 848",0.00310236,,,1
+"AdamW, pilot setting","|change|, rank 849",0.00310183,,,1
+"AdamW, pilot setting","|change|, rank 850",0.00309318,,,1
+"AdamW, pilot setting","|change|, rank 851",0.003093,,,1
+"AdamW, pilot setting","|change|, rank 852",0.00307208,,,1
+"AdamW, pilot setting","|change|, rank 853",0.00306886,,,1
+"AdamW, pilot setting","|change|, rank 854",0.00304639,,,1
+"AdamW, pilot setting","|change|, rank 855",0.00304401,,,1
+"AdamW, pilot setting","|change|, rank 856",0.00303805,,,1
+"AdamW, pilot setting","|change|, rank 857",0.00302017,,,1
+"AdamW, pilot setting","|change|, rank 858",0.00302017,,,1
+"AdamW, pilot setting","|change|, rank 859",0.00301957,,,1
+"AdamW, pilot setting","|change|, rank 860",0.00296891,,,1
+"AdamW, pilot setting","|change|, rank 861",0.00296831,,,1
+"AdamW, pilot setting","|change|, rank 862",0.00292897,,,1
+"AdamW, pilot setting","|change|, rank 863",0.00291896,,,1
+"AdamW, pilot setting","|change|, rank 864",0.00291348,,,1
+"AdamW, pilot setting","|change|, rank 865",0.00288367,,,1
+"AdamW, pilot setting","|change|, rank 866",0.00286913,,,1
+"AdamW, pilot setting","|change|, rank 867",0.00286746,,,1
+"AdamW, pilot setting","|change|, rank 868",0.00285751,,,1
+"AdamW, pilot setting","|change|, rank 869",0.00285488,,,1
+"AdamW, pilot setting","|change|, rank 870",0.00284141,,,1
+"AdamW, pilot setting","|change|, rank 871",0.00283974,,,1
+"AdamW, pilot setting","|change|, rank 872",0.00283641,,,1
+"AdamW, pilot setting","|change|, rank 873",0.00283343,,,1
+"AdamW, pilot setting","|change|, rank 874",0.00283188,,,1
+"AdamW, pilot setting","|change|, rank 875",0.00283188,,,1
+"AdamW, pilot setting","|change|, rank 876",0.00281948,,,1
+"AdamW, pilot setting","|change|, rank 877",0.00278467,,,1
+"AdamW, pilot setting","|change|, rank 878",0.00278449,,,1
+"AdamW, pilot setting","|change|, rank 879",0.00277364,,,1
+"AdamW, pilot setting","|change|, rank 880",0.00277215,,,1
+"AdamW, pilot setting","|change|, rank 881",0.00276536,,,1
+"AdamW, pilot setting","|change|, rank 882",0.00276411,,,1
+"AdamW, pilot setting","|change|, rank 883",0.00276047,,,1
+"AdamW, pilot setting","|change|, rank 884",0.00274402,,,1
+"AdamW, pilot setting","|change|, rank 885",0.00273669,,,1
+"AdamW, pilot setting","|change|, rank 886",0.00273669,,,1
+"AdamW, pilot setting","|change|, rank 887",0.00273401,,,1
+"AdamW, pilot setting","|change|, rank 888",0.00273228,,,1
+"AdamW, pilot setting","|change|, rank 889",0.00273198,,,1
+"AdamW, pilot setting","|change|, rank 890",0.00272483,,,1
+"AdamW, pilot setting","|change|, rank 891",0.00271714,,,1
+"AdamW, pilot setting","|change|, rank 892",0.00270557,,,1
+"AdamW, pilot setting","|change|, rank 893",0.00270277,,,1
+"AdamW, pilot setting","|change|, rank 894",0.00270069,,,1
+"AdamW, pilot setting","|change|, rank 895",0.00268728,,,1
+"AdamW, pilot setting","|change|, rank 896",0.00265902,,,1
+"AdamW, pilot setting","|change|, rank 897",0.00264549,,,1
+"AdamW, pilot setting","|change|, rank 898",0.00263149,,,1
+"AdamW, pilot setting","|change|, rank 899",0.00259495,,,1
+"AdamW, pilot setting","|change|, rank 900",0.00258738,,,1
+"AdamW, pilot setting","|change|, rank 901",0.00258708,,,1
+"AdamW, pilot setting","|change|, rank 902",0.00256717,,,1
+"AdamW, pilot setting","|change|, rank 903",0.00255883,,,1
+"AdamW, pilot setting","|change|, rank 904",0.00255221,,,1
+"AdamW, pilot setting","|change|, rank 905",0.00251752,,,1
+"AdamW, pilot setting","|change|, rank 906",0.00251013,,,1
+"AdamW, pilot setting","|change|, rank 907",0.00250548,,,1
+"AdamW, pilot setting","|change|, rank 908",0.00250542,,,1
+"AdamW, pilot setting","|change|, rank 909",0.00250542,,,1
+"AdamW, pilot setting","|change|, rank 910",0.0025019,,,1
+"AdamW, pilot setting","|change|, rank 911",0.00250006,,,1
+"AdamW, pilot setting","|change|, rank 912",0.00249875,,,1
+"AdamW, pilot setting","|change|, rank 913",0.00249761,,,1
+"AdamW, pilot setting","|change|, rank 914",0.00249279,,,1
+"AdamW, pilot setting","|change|, rank 915",0.00249267,,,1
+"AdamW, pilot setting","|change|, rank 916",0.00247514,,,1
+"AdamW, pilot setting","|change|, rank 917",0.00246692,,,1
+"AdamW, pilot setting","|change|, rank 918",0.00246608,,,1
+"AdamW, pilot setting","|change|, rank 919",0.00246245,,,1
+"AdamW, pilot setting","|change|, rank 920",0.00246054,,,1
+"AdamW, pilot setting","|change|, rank 921",0.0024575,,,1
+"AdamW, pilot setting","|change|, rank 922",0.00244874,,,1
+"AdamW, pilot setting","|change|, rank 923",0.00244874,,,1
+"AdamW, pilot setting","|change|, rank 924",0.0024479,,,1
+"AdamW, pilot setting","|change|, rank 925",0.00244713,,,1
+"AdamW, pilot setting","|change|, rank 926",0.00243938,,,1
+"AdamW, pilot setting","|change|, rank 927",0.00242913,,,1
+"AdamW, pilot setting","|change|, rank 928",0.00242686,,,1
+"AdamW, pilot setting","|change|, rank 929",0.00240463,,,1
+"AdamW, pilot setting","|change|, rank 930",0.00239706,,,1
+"AdamW, pilot setting","|change|, rank 931",0.00238061,,,1
+"AdamW, pilot setting","|change|, rank 932",0.00237989,,,1
+"AdamW, pilot setting","|change|, rank 933",0.00237989,,,1
+"AdamW, pilot setting","|change|, rank 934",0.00236583,,,1
+"AdamW, pilot setting","|change|, rank 935",0.00236112,,,1
+"AdamW, pilot setting","|change|, rank 936",0.002361,,,1
+"AdamW, pilot setting","|change|, rank 937",0.00232339,,,1
+"AdamW, pilot setting","|change|, rank 938",0.00232214,,,1
+"AdamW, pilot setting","|change|, rank 939",0.00228977,,,1
+"AdamW, pilot setting","|change|, rank 940",0.00228465,,,1
+"AdamW, pilot setting","|change|, rank 941",0.00228268,,,1
+"AdamW, pilot setting","|change|, rank 942",0.00227869,,,1
+"AdamW, pilot setting","|change|, rank 943",0.00225472,,,1
+"AdamW, pilot setting","|change|, rank 944",0.00225353,,,1
+"AdamW, pilot setting","|change|, rank 945",0.002253,,,1
+"AdamW, pilot setting","|change|, rank 946",0.00225258,,,1
+"AdamW, pilot setting","|change|, rank 947",0.00224799,,,1
+"AdamW, pilot setting","|change|, rank 948",0.00224668,,,1
+"AdamW, pilot setting","|change|, rank 949",0.00224042,,,1
+"AdamW, pilot setting","|change|, rank 950",0.00222939,,,1
+"AdamW, pilot setting","|change|, rank 951",0.00217319,,,1
+"AdamW, pilot setting","|change|, rank 952",0.00214261,,,1
+"AdamW, pilot setting","|change|, rank 953",0.00214201,,,1
+"AdamW, pilot setting","|change|, rank 954",0.00214052,,,1
+"AdamW, pilot setting","|change|, rank 955",0.00213629,,,1
+"AdamW, pilot setting","|change|, rank 956",0.00213164,,,1
+"AdamW, pilot setting","|change|, rank 957",0.00212705,,,1
+"AdamW, pilot setting","|change|, rank 958",0.00210845,,,1
+"AdamW, pilot setting","|change|, rank 959",0.0021072,,,1
+"AdamW, pilot setting","|change|, rank 960",0.00210488,,,1
+"AdamW, pilot setting","|change|, rank 961",0.002087,,,1
+"AdamW, pilot setting","|change|, rank 962",0.00208646,,,1
+"AdamW, pilot setting","|change|, rank 963",0.0020861,,,1
+"AdamW, pilot setting","|change|, rank 964",0.00206494,,,1
+"AdamW, pilot setting","|change|, rank 965",0.00205684,,,1
+"AdamW, pilot setting","|change|, rank 966",0.00204962,,,1
+"AdamW, pilot setting","|change|, rank 967",0.00201124,,,1
+"AdamW, pilot setting","|change|, rank 968",0.00197968,,,1
+"AdamW, pilot setting","|change|, rank 969",0.00191829,,,1
+"AdamW, pilot setting","|change|, rank 970",0.00186795,,,1
+"AdamW, pilot setting","|change|, rank 971",0.0018549,,,1
+"AdamW, pilot setting","|change|, rank 972",0.00183123,,,1
+"AdamW, pilot setting","|change|, rank 973",0.00182223,,,1
+"AdamW, pilot setting","|change|, rank 974",0.0018208,,,1
+"AdamW, pilot setting","|change|, rank 975",0.00181982,,,1
+"AdamW, pilot setting","|change|, rank 976",0.00180584,,,1
+"AdamW, pilot setting","|change|, rank 977",0.00180572,,,1
+"AdamW, pilot setting","|change|, rank 978",0.00178927,,,1
+"AdamW, pilot setting","|change|, rank 979",0.00177625,,,1
+"AdamW, pilot setting","|change|, rank 980",0.00175458,,,1
+"AdamW, pilot setting","|change|, rank 981",0.00175378,,,1
+"AdamW, pilot setting","|change|, rank 982",0.0017423,,,1
+"AdamW, pilot setting","|change|, rank 983",0.00173998,,,1
+"AdamW, pilot setting","|change|, rank 984",0.00173768,,,1
+"AdamW, pilot setting","|change|, rank 985",0.0017117,,,1
+"AdamW, pilot setting","|change|, rank 986",0.00171074,,,1
+"AdamW, pilot setting","|change|, rank 987",0.00171015,,,1
+"AdamW, pilot setting","|change|, rank 988",0.00169915,,,1
+"AdamW, pilot setting","|change|, rank 989",0.00169712,,,1
+"AdamW, pilot setting","|change|, rank 990",0.00169677,,,1
+"AdamW, pilot setting","|change|, rank 991",0.00169483,,,1
+"AdamW, pilot setting","|change|, rank 992",0.00167057,,,1
+"AdamW, pilot setting","|change|, rank 993",0.00166601,,,1
+"AdamW, pilot setting","|change|, rank 994",0.00166571,,,1
+"AdamW, pilot setting","|change|, rank 995",0.00166029,,,1
+"AdamW, pilot setting","|change|, rank 996",0.00165156,,,1
+"AdamW, pilot setting","|change|, rank 997",0.00165123,,,1
+"AdamW, pilot setting","|change|, rank 998",0.0016427,,,1
+"AdamW, pilot setting","|change|, rank 999",0.00164258,,,1
+"AdamW, pilot setting","|change|, rank 1000",0.00161275,,,1
+"AdamW, pilot setting","|change|, rank 1001",0.00156254,,,1
+"AdamW, pilot setting","|change|, rank 1002",0.00156203,,,1
+"AdamW, pilot setting","|change|, rank 1003",0.00155133,,,1
+"AdamW, pilot setting","|change|, rank 1004",0.00152886,,,1
+"AdamW, pilot setting","|change|, rank 1005",0.00150174,,,1
+"AdamW, pilot setting","|change|, rank 1006",0.00149816,,,1
+"AdamW, pilot setting","|change|, rank 1007",0.00149548,,,1
+"AdamW, pilot setting","|change|, rank 1008",0.00149131,,,1
+"AdamW, pilot setting","|change|, rank 1009",0.00149101,,,1
+"AdamW, pilot setting","|change|, rank 1010",0.00147671,,,1
+"AdamW, pilot setting","|change|, rank 1011",0.00147372,,,1
+"AdamW, pilot setting","|change|, rank 1012",0.00146985,,,1
+"AdamW, pilot setting","|change|, rank 1013",0.0014652,,,1
+"AdamW, pilot setting","|change|, rank 1014",0.00146413,,,1
+"AdamW, pilot setting","|change|, rank 1015",0.00146058,,,1
+"AdamW, pilot setting","|change|, rank 1016",0.00143775,,,1
+"AdamW, pilot setting","|change|, rank 1017",0.00142992,,,1
+"AdamW, pilot setting","|change|, rank 1018",0.00142962,,,1
+"AdamW, pilot setting","|change|, rank 1019",0.00141045,,,1
+"AdamW, pilot setting","|change|, rank 1020",0.00140846,,,1
+"AdamW, pilot setting","|change|, rank 1021",0.00140536,,,1
+"AdamW, pilot setting","|change|, rank 1022",0.00140381,,,1
+"AdamW, pilot setting","|change|, rank 1023",0.00139931,,,1
+"AdamW, pilot setting","|change|, rank 1024",0.00139275,,,1
+"AdamW, pilot setting","|change|, rank 1025",0.00138898,,,1
+"AdamW, pilot setting","|change|, rank 1026",0.0013859,,,1
+"AdamW, pilot setting","|change|, rank 1027",0.00135022,,,1
+"AdamW, pilot setting","|change|, rank 1028",0.00134605,,,1
+"AdamW, pilot setting","|change|, rank 1029",0.00134587,,,1
+"AdamW, pilot setting","|change|, rank 1030",0.00134566,,,1
+"AdamW, pilot setting","|change|, rank 1031",0.0013386,,,1
+"AdamW, pilot setting","|change|, rank 1032",0.00133649,,,1
+"AdamW, pilot setting","|change|, rank 1033",0.00133535,,,1
+"AdamW, pilot setting","|change|, rank 1034",0.00133508,,,1
+"AdamW, pilot setting","|change|, rank 1035",0.00133467,,,1
+"AdamW, pilot setting","|change|, rank 1036",0.00132719,,,1
+"AdamW, pilot setting","|change|, rank 1037",0.00131893,,,1
+"AdamW, pilot setting","|change|, rank 1038",0.00131878,,,1
+"AdamW, pilot setting","|change|, rank 1039",0.00131786,,,1
+"AdamW, pilot setting","|change|, rank 1040",0.00131401,,,1
+"AdamW, pilot setting","|change|, rank 1041",0.00131389,,,1
+"AdamW, pilot setting","|change|, rank 1042",0.00130975,,,1
+"AdamW, pilot setting","|change|, rank 1043",0.00130951,,,1
+"AdamW, pilot setting","|change|, rank 1044",0.00129989,,,1
+"AdamW, pilot setting","|change|, rank 1045",0.00129882,,,1
+"AdamW, pilot setting","|change|, rank 1046",0.00129107,,,1
+"AdamW, pilot setting","|change|, rank 1047",0.00129035,,,1
+"AdamW, pilot setting","|change|, rank 1048",0.00128299,,,1
+"AdamW, pilot setting","|change|, rank 1049",0.00128189,,,1
+"AdamW, pilot setting","|change|, rank 1050",0.00127923,,,1
+"AdamW, pilot setting","|change|, rank 1051",0.00127771,,,1
+"AdamW, pilot setting","|change|, rank 1052",0.00127149,,,1
+"AdamW, pilot setting","|change|, rank 1053",0.00127077,,,1
+"AdamW, pilot setting","|change|, rank 1054",0.00126955,,,1
+"AdamW, pilot setting","|change|, rank 1055",0.00125808,,,1
+"AdamW, pilot setting","|change|, rank 1056",0.00124657,,,1
+"AdamW, pilot setting","|change|, rank 1057",0.00123718,,,1
+"AdamW, pilot setting","|change|, rank 1058",0.00122538,,,1
+"AdamW, pilot setting","|change|, rank 1059",0.00121638,,,1
+"AdamW, pilot setting","|change|, rank 1060",0.00120732,,,1
+"AdamW, pilot setting","|change|, rank 1061",0.00119817,,,1
+"AdamW, pilot setting","|change|, rank 1062",0.00119686,,,1
+"AdamW, pilot setting","|change|, rank 1063",0.00119579,,,1
+"AdamW, pilot setting","|change|, rank 1064",0.00118592,,,1
+"AdamW, pilot setting","|change|, rank 1065",0.00118577,,,1
+"AdamW, pilot setting","|change|, rank 1066",0.00117898,,,1
+"AdamW, pilot setting","|change|, rank 1067",0.00117257,,,1
+"AdamW, pilot setting","|change|, rank 1068",0.00115544,,,1
+"AdamW, pilot setting","|change|, rank 1069",0.00115177,,,1
+"AdamW, pilot setting","|change|, rank 1070",0.00113168,,,1
+"AdamW, pilot setting","|change|, rank 1071",0.00112951,,,1
+"AdamW, pilot setting","|change|, rank 1072",0.00112748,,,1
+"AdamW, pilot setting","|change|, rank 1073",0.0011231,,,1
+"AdamW, pilot setting","|change|, rank 1074",0.00112212,,,1
+"AdamW, pilot setting","|change|, rank 1075",0.00112107,,,1
+"AdamW, pilot setting","|change|, rank 1076",0.00111827,,,1
+"AdamW, pilot setting","|change|, rank 1077",0.0011161,,,1
+"AdamW, pilot setting","|change|, rank 1078",0.00110388,,,1
+"AdamW, pilot setting","|change|, rank 1079",0.00109959,,,1
+"AdamW, pilot setting","|change|, rank 1080",0.00109014,,,1
+"AdamW, pilot setting","|change|, rank 1081",0.00108236,,,1
+"AdamW, pilot setting","|change|, rank 1082",0.0010812,,,1
+"AdamW, pilot setting","|change|, rank 1083",0.00106615,,,1
+"AdamW, pilot setting","|change|, rank 1084",0.00106573,,,1
+"AdamW, pilot setting","|change|, rank 1085",0.00106013,,,1
+"AdamW, pilot setting","|change|, rank 1086",0.00105458,,,1
+"AdamW, pilot setting","|change|, rank 1087",0.00105122,,,1
+"AdamW, pilot setting","|change|, rank 1088",0.00105029,,,1
+"AdamW, pilot setting","|change|, rank 1089",0.00103825,,,1
+"AdamW, pilot setting","|change|, rank 1090",0.00103799,,,1
+"AdamW, pilot setting","|change|, rank 1091",0.00103784,,,1
+"AdamW, pilot setting","|change|, rank 1092",0.00103393,,,1
+"AdamW, pilot setting","|change|, rank 1093",0.0010255,,,1
+"AdamW, pilot setting","|change|, rank 1094",0.00101864,,,1
+"AdamW, pilot setting","|change|, rank 1095",0.00101158,,,1
+"AdamW, pilot setting","|change|, rank 1096",0.00100991,,,1
+"AdamW, pilot setting","|change|, rank 1097",0.00100821,,,1
+"AdamW, pilot setting","|change|, rank 1098",0.000994205,,,1
+"AdamW, pilot setting","|change|, rank 1099",0.000989139,,,1
+"AdamW, pilot setting","|change|, rank 1100",0.000987977,,,1
+"AdamW, pilot setting","|change|, rank 1101",0.000982687,,,1
+"AdamW, pilot setting","|change|, rank 1102",0.0009799,,,1
+"AdamW, pilot setting","|change|, rank 1103",0.000978038,,,1
+"AdamW, pilot setting","|change|, rank 1104",0.000967234,,,1
+"AdamW, pilot setting","|change|, rank 1105",0.000964075,,,1
+"AdamW, pilot setting","|change|, rank 1106",0.000952899,,,1
+"AdamW, pilot setting","|change|, rank 1107",0.000948548,,,1
+"AdamW, pilot setting","|change|, rank 1108",0.000947401,,,1
+"AdamW, pilot setting","|change|, rank 1109",0.00094676,,,1
+"AdamW, pilot setting","|change|, rank 1110",0.000946239,,,1
+"AdamW, pilot setting","|change|, rank 1111",0.000933409,,,1
+"AdamW, pilot setting","|change|, rank 1112",0.000930101,,,1
+"AdamW, pilot setting","|change|, rank 1113",0.000927523,,,1
+"AdamW, pilot setting","|change|, rank 1114",0.00091514,,,1
+"AdamW, pilot setting","|change|, rank 1115",0.000911415,,,1
+"AdamW, pilot setting","|change|, rank 1116",0.000910223,,,1
+"AdamW, pilot setting","|change|, rank 1117",0.00090979,,,1
+"AdamW, pilot setting","|change|, rank 1118",0.000908077,,,1
+"AdamW, pilot setting","|change|, rank 1119",0.000896305,,,1
+"AdamW, pilot setting","|change|, rank 1120",0.000895232,,,1
+"AdamW, pilot setting","|change|, rank 1121",0.000893265,,,1
+"AdamW, pilot setting","|change|, rank 1122",0.000879541,,,1
+"AdamW, pilot setting","|change|, rank 1123",0.000869825,,,1
+"AdamW, pilot setting","|change|, rank 1124",0.000859931,,,1
+"AdamW, pilot setting","|change|, rank 1125",0.000858098,,,1
+"AdamW, pilot setting","|change|, rank 1126",0.000852302,,,1
+"AdamW, pilot setting","|change|, rank 1127",0.000850976,,,1
+"AdamW, pilot setting","|change|, rank 1128",0.000836983,,,1
+"AdamW, pilot setting","|change|, rank 1129",0.000831798,,,1
+"AdamW, pilot setting","|change|, rank 1130",0.000831306,,,1
+"AdamW, pilot setting","|change|, rank 1131",0.000821531,,,1
+"AdamW, pilot setting","|change|, rank 1132",0.000817731,,,1
+"AdamW, pilot setting","|change|, rank 1133",0.000816777,,,1
+"AdamW, pilot setting","|change|, rank 1134",0.000812635,,,1
+"AdamW, pilot setting","|change|, rank 1135",0.00080736,,,1
+"AdamW, pilot setting","|change|, rank 1136",0.000803217,,,1
+"AdamW, pilot setting","|change|, rank 1137",0.000803158,,,1
+"AdamW, pilot setting","|change|, rank 1138",0.000801608,,,1
+"AdamW, pilot setting","|change|, rank 1139",0.000793263,,,1
+"AdamW, pilot setting","|change|, rank 1140",0.000788033,,,1
+"AdamW, pilot setting","|change|, rank 1141",0.000780612,,,1
+"AdamW, pilot setting","|change|, rank 1142",0.000766069,,,1
+"AdamW, pilot setting","|change|, rank 1143",0.000764295,,,1
+"AdamW, pilot setting","|change|, rank 1144",0.000764042,,,1
+"AdamW, pilot setting","|change|, rank 1145",0.00075385,,,1
+"AdamW, pilot setting","|change|, rank 1146",0.000745207,,,1
+"AdamW, pilot setting","|change|, rank 1147",0.000744909,,,1
+"AdamW, pilot setting","|change|, rank 1148",0.000742078,,,1
+"AdamW, pilot setting","|change|, rank 1149",0.000732988,,,1
+"AdamW, pilot setting","|change|, rank 1150",0.000729114,,,1
+"AdamW, pilot setting","|change|, rank 1151",0.000721127,,,1
+"AdamW, pilot setting","|change|, rank 1152",0.000710383,,,1
+"AdamW, pilot setting","|change|, rank 1153",0.000708729,,,1
+"AdamW, pilot setting","|change|, rank 1154",0.000706017,,,1
+"AdamW, pilot setting","|change|, rank 1155",0.00070338,,,1
+"AdamW, pilot setting","|change|, rank 1156",0.000702113,,,1
+"AdamW, pilot setting","|change|, rank 1157",0.000690401,,,1
+"AdamW, pilot setting","|change|, rank 1158",0.00068517,,,1
+"AdamW, pilot setting","|change|, rank 1159",0.000671998,,,1
+"AdamW, pilot setting","|change|, rank 1160",0.000655547,,,1
+"AdamW, pilot setting","|change|, rank 1161",0.000651032,,,1
+"AdamW, pilot setting","|change|, rank 1162",0.000640348,,,1
+"AdamW, pilot setting","|change|, rank 1163",0.000639454,,,1
+"AdamW, pilot setting","|change|, rank 1164",0.00063391,,,1
+"AdamW, pilot setting","|change|, rank 1165",0.000627995,,,1
+"AdamW, pilot setting","|change|, rank 1166",0.0006264,,,1
+"AdamW, pilot setting","|change|, rank 1167",0.000626206,,,1
+"AdamW, pilot setting","|change|, rank 1168",0.000626087,,,1
+"AdamW, pilot setting","|change|, rank 1169",0.000618666,,,1
+"AdamW, pilot setting","|change|, rank 1170",0.000615269,,,1
+"AdamW, pilot setting","|change|, rank 1171",0.000612825,,,1
+"AdamW, pilot setting","|change|, rank 1172",0.000607848,,,1
+"AdamW, pilot setting","|change|, rank 1173",0.000606716,,,1
+"AdamW, pilot setting","|change|, rank 1174",0.000598967,,,1
+"AdamW, pilot setting","|change|, rank 1175",0.00059247,,,1
+"AdamW, pilot setting","|change|, rank 1176",0.0005797,,,1
+"AdamW, pilot setting","|change|, rank 1177",0.000573307,,,1
+"AdamW, pilot setting","|change|, rank 1178",0.000573114,,,1
+"AdamW, pilot setting","|change|, rank 1179",0.000571802,,,1
+"AdamW, pilot setting","|change|, rank 1180",0.000565842,,,1
+"AdamW, pilot setting","|change|, rank 1181",0.000560805,,,1
+"AdamW, pilot setting","|change|, rank 1182",0.000559643,,,1
+"AdamW, pilot setting","|change|, rank 1183",0.000559092,,,1
+"AdamW, pilot setting","|change|, rank 1184",0.000558719,,,1
+"AdamW, pilot setting","|change|, rank 1185",0.000557542,,,1
+"AdamW, pilot setting","|change|, rank 1186",0.000556782,,,1
+"AdamW, pilot setting","|change|, rank 1187",0.000553384,,,1
+"AdamW, pilot setting","|change|, rank 1188",0.00055179,,,1
+"AdamW, pilot setting","|change|, rank 1189",0.000550672,,,1
+"AdamW, pilot setting","|change|, rank 1190",0.000537425,,,1
+"AdamW, pilot setting","|change|, rank 1191",0.000537425,,,1
+"AdamW, pilot setting","|change|, rank 1192",0.000533357,,,1
+"AdamW, pilot setting","|change|, rank 1193",0.000516787,,,1
+"AdamW, pilot setting","|change|, rank 1194",0.000505909,,,1
+"AdamW, pilot setting","|change|, rank 1195",0.000499532,,,1
+"AdamW, pilot setting","|change|, rank 1196",0.000497349,,,1
+"AdamW, pilot setting","|change|, rank 1197",0.000491552,,,1
+"AdamW, pilot setting","|change|, rank 1198",0.000490151,,,1
+"AdamW, pilot setting","|change|, rank 1199",0.000489518,,,1
+"AdamW, pilot setting","|change|, rank 1200",0.000486329,,,1
+"AdamW, pilot setting","|change|, rank 1201",0.0004839,,,1
+"AdamW, pilot setting","|change|, rank 1202",0.000483654,,,1
+"AdamW, pilot setting","|change|, rank 1203",0.000477709,,,1
+"AdamW, pilot setting","|change|, rank 1204",0.000475794,,,1
+"AdamW, pilot setting","|change|, rank 1205",0.000460267,,,1
+"AdamW, pilot setting","|change|, rank 1206",0.000454873,,,1
+"AdamW, pilot setting","|change|, rank 1207",0.000452876,,,1
+"AdamW, pilot setting","|change|, rank 1208",0.000452362,,,1
+"AdamW, pilot setting","|change|, rank 1209",0.000452116,,,1
+"AdamW, pilot setting","|change|, rank 1210",0.000450768,,,1
+"AdamW, pilot setting","|change|, rank 1211",0.000437625,,,1
+"AdamW, pilot setting","|change|, rank 1212",0.00043419,,,1
+"AdamW, pilot setting","|change|, rank 1213",0.00042849,,,1
+"AdamW, pilot setting","|change|, rank 1214",0.000419907,,,1
+"AdamW, pilot setting","|change|, rank 1215",0.00040821,,,1
+"AdamW, pilot setting","|change|, rank 1216",0.000394918,,,1
+"AdamW, pilot setting","|change|, rank 1217",0.000391044,,,1
+"AdamW, pilot setting","|change|, rank 1218",0.000389926,,,1
+"AdamW, pilot setting","|change|, rank 1219",0.000386685,,,1
+"AdamW, pilot setting","|change|, rank 1220",0.00038185,,,1
+"AdamW, pilot setting","|change|, rank 1221",0.00037916,,,1
+"AdamW, pilot setting","|change|, rank 1222",0.000378564,,,1
+"AdamW, pilot setting","|change|, rank 1223",0.00037767,,,1
+"AdamW, pilot setting","|change|, rank 1224",0.000370517,,,1
+"AdamW, pilot setting","|change|, rank 1225",0.000369027,,,1
+"AdamW, pilot setting","|change|, rank 1226",0.000365824,,,1
+"AdamW, pilot setting","|change|, rank 1227",0.000362918,,,1
+"AdamW, pilot setting","|change|, rank 1228",0.000361279,,,1
+"AdamW, pilot setting","|change|, rank 1229",0.000360951,,,1
+"AdamW, pilot setting","|change|, rank 1230",0.000354677,,,1
+"AdamW, pilot setting","|change|, rank 1231",0.000352129,,,1
+"AdamW, pilot setting","|change|, rank 1232",0.000349373,,,1
+"AdamW, pilot setting","|change|, rank 1233",0.000348181,,,1
+"AdamW, pilot setting","|change|, rank 1234",0.00034678,,,1
+"AdamW, pilot setting","|change|, rank 1235",0.000343509,,,1
+"AdamW, pilot setting","|change|, rank 1236",0.000337593,,,1
+"AdamW, pilot setting","|change|, rank 1237",0.000336878,,,1
+"AdamW, pilot setting","|change|, rank 1238",0.000334643,,,1
+"AdamW, pilot setting","|change|, rank 1239",0.000326976,,,1
+"AdamW, pilot setting","|change|, rank 1240",0.000321582,,,1
+"AdamW, pilot setting","|change|, rank 1241",0.000318706,,,1
+"AdamW, pilot setting","|change|, rank 1242",0.000313163,,,1
+"AdamW, pilot setting","|change|, rank 1243",0.000310451,,,1
+"AdamW, pilot setting","|change|, rank 1244",0.000303626,,,1
+"AdamW, pilot setting","|change|, rank 1245",0.00029695,,,1
+"AdamW, pilot setting","|change|, rank 1246",0.00029476,,,1
+"AdamW, pilot setting","|change|, rank 1247",0.000284903,,,1
+"AdamW, pilot setting","|change|, rank 1248",0.00028374,,,1
+"AdamW, pilot setting","|change|, rank 1249",0.00028342,,,1
+"AdamW, pilot setting","|change|, rank 1250",0.000282302,,,1
+"AdamW, pilot setting","|change|, rank 1251",0.000265785,,,1
+"AdamW, pilot setting","|change|, rank 1252",0.00026346,,,1
+"AdamW, pilot setting","|change|, rank 1253",0.00026235,,,1
+"AdamW, pilot setting","|change|, rank 1254",0.00026191,,,1
+"AdamW, pilot setting","|change|, rank 1255",0.000260353,,,1
+"AdamW, pilot setting","|change|, rank 1256",0.000247013,,,1
+"AdamW, pilot setting","|change|, rank 1257",0.00024654,,,1
+"AdamW, pilot setting","|change|, rank 1258",0.000239711,,,1
+"AdamW, pilot setting","|change|, rank 1259",0.000237439,,,1
+"AdamW, pilot setting","|change|, rank 1260",0.000234444,,,1
+"AdamW, pilot setting","|change|, rank 1261",0.000230528,,,1
+"AdamW, pilot setting","|change|, rank 1262",0.00022351,,,1
+"AdamW, pilot setting","|change|, rank 1263",0.000213962,,,1
+"AdamW, pilot setting","|change|, rank 1264",0.000213806,,,1
+"AdamW, pilot setting","|change|, rank 1265",0.000209134,,,1
+"AdamW, pilot setting","|change|, rank 1266",0.000198398,,,1
+"AdamW, pilot setting","|change|, rank 1267",0.000195924,,,1
+"AdamW, pilot setting","|change|, rank 1268",0.000193529,,,1
+"AdamW, pilot setting","|change|, rank 1269",0.000193045,,,1
+"AdamW, pilot setting","|change|, rank 1270",0.00019161,,,1
+"AdamW, pilot setting","|change|, rank 1271",0.00018701,,,1
+"AdamW, pilot setting","|change|, rank 1272",0.000184104,,,1
+"AdamW, pilot setting","|change|, rank 1273",0.000182949,,,1
+"AdamW, pilot setting","|change|, rank 1274",0.000177439,,,1
+"AdamW, pilot setting","|change|, rank 1275",0.000173882,,,1
+"AdamW, pilot setting","|change|, rank 1276",0.000173129,,,1
+"AdamW, pilot setting","|change|, rank 1277",0.000165783,,,1
+"AdamW, pilot setting","|change|, rank 1278",0.000160631,,,1
+"AdamW, pilot setting","|change|, rank 1279",0.0001566,,,1
+"AdamW, pilot setting","|change|, rank 1280",0.000154443,,,1
+"AdamW, pilot setting","|change|, rank 1281",0.000153687,,,1
+"AdamW, pilot setting","|change|, rank 1282",0.000149742,,,1
+"AdamW, pilot setting","|change|, rank 1283",0.000140816,,,1
+"AdamW, pilot setting","|change|, rank 1284",0.000140075,,,1
+"AdamW, pilot setting","|change|, rank 1285",0.000139512,,,1
+"AdamW, pilot setting","|change|, rank 1286",0.000139315,,,1
+"AdamW, pilot setting","|change|, rank 1287",0.000138443,,,1
+"AdamW, pilot setting","|change|, rank 1288",0.00013832,,,1
+"AdamW, pilot setting","|change|, rank 1289",0.000138197,,,1
+"AdamW, pilot setting","|change|, rank 1290",0.000134327,,,1
+"AdamW, pilot setting","|change|, rank 1291",0.000133246,,,1
+"AdamW, pilot setting","|change|, rank 1292",0.000122873,,,1
+"AdamW, pilot setting","|change|, rank 1293",0.000117641,,,1
+"AdamW, pilot setting","|change|, rank 1294",0.000117561,,,1
+"AdamW, pilot setting","|change|, rank 1295",0.000116801,,,1
+"AdamW, pilot setting","|change|, rank 1296",0.000116564,,,1
+"AdamW, pilot setting","|change|, rank 1297",0.000115326,,,1
+"AdamW, pilot setting","|change|, rank 1298",0.000114808,,,1
+"AdamW, pilot setting","|change|, rank 1299",0.00011245,,,1
+"AdamW, pilot setting","|change|, rank 1300",0.000111092,,,1
+"AdamW, pilot setting","|change|, rank 1301",0.000109298,,,1
+"AdamW, pilot setting","|change|, rank 1302",0.000107421,,,1
+"AdamW, pilot setting","|change|, rank 1303",0.000105027,,,1
+"AdamW, pilot setting","|change|, rank 1304",0.000104427,,,1
+"AdamW, pilot setting","|change|, rank 1305",9.72021e-05,,,1
+"AdamW, pilot setting","|change|, rank 1306",9.45292e-05,,,1
+"AdamW, pilot setting","|change|, rank 1307",9.42871e-05,,,1
+"AdamW, pilot setting","|change|, rank 1308",9.2499e-05,,,1
+"AdamW, pilot setting","|change|, rank 1309",9.08598e-05,,,1
+"AdamW, pilot setting","|change|, rank 1310",8.67024e-05,,,1
+"AdamW, pilot setting","|change|, rank 1311",8.61045e-05,,,1
+"AdamW, pilot setting","|change|, rank 1312",8.60263e-05,,,1
+"AdamW, pilot setting","|change|, rank 1313",7.01379e-05,,,1
+"AdamW, pilot setting","|change|, rank 1314",6.85789e-05,,,1
+"AdamW, pilot setting","|change|, rank 1315",6.8102e-05,,,1
+"AdamW, pilot setting","|change|, rank 1316",6.48275e-05,,,1
+"AdamW, pilot setting","|change|, rank 1317",5.9519e-05,,,1
+"AdamW, pilot setting","|change|, rank 1318",5.90803e-05,,,1
+"AdamW, pilot setting","|change|, rank 1319",5.82011e-05,,,1
+"AdamW, pilot setting","|change|, rank 1320",5.60451e-05,,,1
+"AdamW, pilot setting","|change|, rank 1321",5.18942e-05,,,1
+"AdamW, pilot setting","|change|, rank 1322",4.97783e-05,,,1
+"AdamW, pilot setting","|change|, rank 1323",4.68642e-05,,,1
+"AdamW, pilot setting","|change|, rank 1324",3.67248e-05,,,1
+"AdamW, pilot setting","|change|, rank 1325",3.40911e-05,,,1
+"AdamW, pilot setting","|change|, rank 1326",3.28524e-05,,,1
+"AdamW, pilot setting","|change|, rank 1327",3.26941e-05,,,1
+"AdamW, pilot setting","|change|, rank 1328",3.12566e-05,,,1
+"AdamW, pilot setting","|change|, rank 1329",3.06182e-05,,,1
+"AdamW, pilot setting","|change|, rank 1330",2.98996e-05,,,1
+"AdamW, pilot setting","|change|, rank 1331",2.98596e-05,,,1
+"AdamW, pilot setting","|change|, rank 1332",2.78633e-05,,,1
+"AdamW, pilot setting","|change|, rank 1333",2.73841e-05,,,1
+"AdamW, pilot setting","|change|, rank 1334",2.59071e-05,,,1
+"AdamW, pilot setting","|change|, rank 1335",2.54684e-05,,,1
+"AdamW, pilot setting","|change|, rank 1336",2.51089e-05,,,1
+"AdamW, pilot setting","|change|, rank 1337",2.25147e-05,,,1
+"AdamW, pilot setting","|change|, rank 1338",1.5887e-05,,,1
+"AdamW, pilot setting","|change|, rank 1339",1.46902e-05,,,1
+"AdamW, pilot setting","|change|, rank 1340",1.45705e-05,,,1
+"AdamW, pilot setting","|change|, rank 1341",1.15763e-05,,,1
+"AdamW, pilot setting","|change|, rank 1342",1.0299e-05,,,1
+"AdamW, pilot setting","|change|, rank 1343",8.30297e-06,,,1
+"AdamW, pilot setting","|change|, rank 1344",6.90599e-06,,,1
+"AdamW, pilot setting","|change|, rank 1345",4.31121e-06,,,1
+Editor,"|change|, rank 1",6.01013,,,1
+Editor,"|change|, rank 2",6.01013,,,1
