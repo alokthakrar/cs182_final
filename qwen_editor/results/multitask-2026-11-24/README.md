@@ -20,7 +20,7 @@ Rates pool each case's test inputs. `compare.txt` adds the split by fault type, 
 - `generations/`: raw model output from `qwen_editor/generate.py`, with token counts and seconds.
   - `sft-sonnet-sampled-test.jsonl` holds the samples at temperature 0.8. 27 cases have 8 samples from a first run that ran out of GPU memory; selection used samples 0 to 3 for every case.
   - `sft-sonnet-bo4-chosen-test.jsonl` is the patch `pick_best.py` kept for each case.
-- `training/`: the LoRA config and the trainer's log history for both runs. The adapters themselves (144 MB each) are too large for GitHub and are on Vikram's Mac in `runs_mt/`.
+- `training/`: the LoRA config and the trainer's log history for both runs. The adapters themselves (144 MB each) are too large for GitHub. They are `qwen3.5-4b-lora-sft-sonnet-2026-11-24.zip` and `qwen3.5-4b-lora-sft-oracle-2026-11-24.zip` in the [LoRA weights folder on Google Drive](https://drive.google.com/drive/folders/1vuWZI08hn50pLaJYfocwPtsclIAy7ReC?usp=sharing).
 
 ## Settings
 
