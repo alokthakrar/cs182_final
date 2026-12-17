@@ -103,7 +103,7 @@ Training loss fell from 0.77 to 0.23. Validation loss on 120 held-out prompts (6
 
 - `kshot_table.md` and `kshot_summary.json`: every method by fault family, at 0 and 5 examples.
 - `scores/`: per-case scores for base Qwen, the SFT model and best of 8, plus every baseline at 0, 1, 2, 3 and 5 examples.
-- `training/`: the trainer's log history and the LoRA config. The adapter (144 MB) is on Vikram's Mac in `runs_hard/sft-k05`.
+- `training/`: the trainer's log history and the LoRA config. The adapter (144 MB) is too large for GitHub. It is `qwen3.5-4b-lora-sft-k0-k5-hard-2026-12-05.zip` in the [LoRA weights folder on Google Drive](https://drive.google.com/drive/folders/1vuWZI08hn50pLaJYfocwPtsclIAy7ReC?usp=sharing).
 - `accuracy_vs_examples.*` and `loss_curves.*`: the figures above.
 
 ## Reproduce

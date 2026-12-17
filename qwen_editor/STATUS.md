@@ -122,5 +122,5 @@ These don't depend on the GPU run.
 | Reviewer follow-up results | branch `review-fixes`, `qwen_editor/results/review-2026-12-05/` |
 | New scripts (harder faults, k-example prompts, vLLM, merging) | branch `review-fixes` (local commits, push pending) |
 | Harder-fault results and figures | `qwen_editor/results/hard-2026-12-06/` (README inside) |
-| Earlier Qwen results and adapters | `qwen_editor/results/multitask-2026-11-24/`; adapters on Vikram's Mac in `runs_mt/` |
+| Earlier Qwen results and adapters | `qwen_editor/results/multitask-2026-11-24/`; all three adapters are in the [LoRA weights folder on Google Drive](https://drive.google.com/drive/folders/1vuWZI08hn50pLaJYfocwPtsclIAy7ReC?usp=sharing) |
 | Report draft | the team Google Doc and the PDF (V1) |
